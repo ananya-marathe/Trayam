@@ -1,0 +1,204 @@
+{
+ "generated_by": "data/pdf_extract/enrichment/_scripts/build.py",
+ "documents": [
+  {
+   "document": "62c5aa07e8c7d2a4bf807e88_HDFC_network_hospitals_-_Pune.pdf",
+   "json": "62c5aa07e8c7d2a4bf807e88_HDFC_network_hospitals_-_Pune.json",
+   "document_type": "network_list",
+   "issuer": "HDFC ERGO General Insurance Company Ltd.",
+   "publication_date": null,
+   "hospital_count": 111,
+   "excluded_count": 0,
+   "incomplete_row_count": 0,
+   "key_caveats": [
+    "No facilities/phone/email in source",
+    "Pincode inconsistencies copied as printed (e.g. 380061, 400012)"
+   ]
+  },
+  {
+   "document": "CGHS_O.M._dated_15.04.2015_-_Consolidated_list_of_Empanelled_Hospitals_under_CGHS_Pune.pdf",
+   "json": "CGHS_O.M._dated_15.04.2015_-_Consolidated_list_of_Empanelled_Hospitals_under_CGHS_Pune.json",
+   "document_type": "empanelment",
+   "issuer": "Office of the Additional Director, CGHS Pune (Central Government Health Scheme)",
+   "publication_date": "2015-04-15",
+   "hospital_count": 66,
+   "excluded_count": 0,
+   "incomplete_row_count": 2,
+   "key_caveats": [
+    "2015 historic list (HCOs empanelled w.e.f. 17/11/2014)",
+    "Includes 4 diagnostic labs",
+    "NABH status as of 2015"
+   ]
+  },
+  {
+   "document": "30102026153521_Empanelment-Order-29.6.26_compressed.pdf",
+   "json": "30102026153521_Empanelment-Order-29.6.26_compressed.json",
+   "document_type": "empanelment",
+   "issuer": "Office of the Additional Director, CGHS Pune (Ministry of Health & Family Welfare)",
+   "publication_date": "2026-10-29",
+   "hospital_count": 92,
+   "excluded_count": 0,
+   "incomplete_row_count": 0,
+   "key_caveats": [
+    "Scanned image, manually transcribed",
+    "Per-row 'valid_until' = NABH/NABL validity stated for CGHS",
+    "Eye hospitals list has address+contact only"
+   ]
+  },
+  {
+   "document": "mh_circle_hosp_list.pdf",
+   "json": "mh_circle_hosp_list.json",
+   "document_type": "empanelment",
+   "issuer": "BSNL (Bharat Sanchar Nigam Ltd.) Maharashtra Telecom Circle",
+   "publication_date": "2026-02-18",
+   "hospital_count": 190,
+   "excluded_count": 0,
+   "incomplete_row_count": 23,
+   "key_caveats": [
+    "No facilities listed",
+    "Many agreements expired by validity date",
+    "city = SSA column"
+   ]
+  },
+  {
+   "document": "117354a8-7bea-4ebe-9aa4-560fcb877aa6.pdf",
+   "json": "117354a8-7bea-4ebe-9aa4-560fcb877aa6.json",
+   "document_type": "directory",
+   "issuer": "Pune Municipal Corporation (PMC) - health facility listing (issuer inferred from content: City Name/Zone/Ward columns for Pune)",
+   "publication_date": null,
+   "hospital_count": 683,
+   "excluded_count": 0,
+   "incomplete_row_count": 0,
+   "key_caveats": [
+    "Names truncated in source",
+    "No address/phone",
+    "Bed counts inferred from unlabelled columns",
+    "Dispensaries skipped"
+   ]
+  },
+  {
+   "document": "list-of-network-hospitals_v3.pdf",
+   "json": "list-of-network-hospitals_v3.json",
+   "document_type": "network_list",
+   "issuer": "ITGI (insurer name not expanded in document)",
+   "publication_date": "2026-11-15",
+   "hospital_count": 1917,
+   "excluded_count": 0,
+   "incomplete_row_count": 46,
+   "key_caveats": [
+    "Maharashtra-only subset of 12083 national rows",
+    "No facilities listed",
+    "** = preferred provider flag"
+   ]
+  },
+  {
+   "document": "ICICI_Lombard.Updated.pdf",
+   "json": "ICICI_Lombard.Updated.json",
+   "document_type": "network_list",
+   "issuer": "ICICI Lombard General Insurance Company Ltd.",
+   "publication_date": "2025-07-06",
+   "hospital_count": 2280,
+   "excluded_count": 0,
+   "incomplete_row_count": 2,
+   "key_caveats": [
+    "Maharashtra-only subset of ~10743 national hospital blocks",
+    "No phone/facilities in source",
+    "Last updated 06/07/2025"
+   ]
+  },
+  {
+   "document": "EXCLUDE_LIST_OF_HDFC_ERGO_AS_DATED_30_09_2026_e5c9e3766c.pdf",
+   "json": "EXCLUDE_LIST_OF_HDFC_ERGO_AS_DATED_30_09_2026_e5c9e3766c.json",
+   "document_type": "exclusion_list",
+   "issuer": "HDFC ERGO General Insurance Company Ltd.",
+   "publication_date": "2026-09-30",
+   "hospital_count": 349,
+   "excluded_count": 349,
+   "incomplete_row_count": 0,
+   "key_caveats": [
+    "EXCLUSION list - Maharashtra subset of 1929 rows",
+    "excluded=true for all",
+    "bottom-aligned multi-line cells; verify names"
+   ]
+  },
+  {
+   "document": "H-2020-0723_5th_Edition_Revised.pdf",
+   "json": "H-2020-0723_5th_Edition_Revised.json",
+   "document_type": "other",
+   "issuer": "National Accreditation Board for Hospitals & Healthcare Providers (NABH), New Delhi",
+   "publication_date": "2023-07-20",
+   "hospital_count": 1,
+   "excluded_count": 0,
+   "incomplete_row_count": 0,
+   "key_caveats": [
+    "NABH certificate (single hospital), not a list",
+    "Scope parsed from 3-column layout"
+   ]
+  },
+  {
+   "document": "H-2023-1260_5th_Edition.pdf",
+   "json": "H-2023-1260_5th_Edition.json",
+   "document_type": "other",
+   "issuer": "National Accreditation Board for Hospitals & Healthcare Providers (NABH), New Delhi",
+   "publication_date": "2023-10-26",
+   "hospital_count": 1,
+   "excluded_count": 0,
+   "incomplete_row_count": 0,
+   "key_caveats": [
+    "NABH certificate (single hospital), not a list"
+   ]
+  },
+  {
+   "document": "Annual-Report-2024-25_compressed.pdf",
+   "json": "Annual-Report-2024-25_compressed.json",
+   "document_type": "annual_report",
+   "issuer": "Jupiter Life Line Hospitals Limited",
+   "publication_date": "2025-07-11 (AGM date; annual report FY 2024-25 for year ended 31 March 2025)",
+   "hospital_count": 6,
+   "excluded_count": 0,
+   "incomplete_row_count": 0,
+   "key_caveats": [
+    "Only explicit report statements; per-hospital facilities limited",
+    "Includes upcoming hospitals flagged",
+    "Indore is Madhya Pradesh"
+   ]
+  },
+  {
+   "document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+   "json": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.json",
+   "document_type": "empanelment",
+   "issuer": "SRO Pune (organisation expansion not printed; hospital emails reference ESIC)",
+   "publication_date": "2026-01-13",
+   "hospital_count": 154,
+   "excluded_count": 0,
+   "incomplete_row_count": 5,
+   "key_caveats": [
+    "Names split heuristically (raw cell kept)",
+    "Specialty and SST investigations separated"
+   ]
+  },
+  {
+   "document": "List_of_SST_Hospitals_under_SRO_Pune_as_on_31_08_2025_1752061649.pdf",
+   "json": "List_of_SST_Hospitals_under_SRO_Pune_as_on_31_08_2025_1752061649.json",
+   "document_type": "empanelment",
+   "issuer": "SRO Pune (organisation expansion not printed; hospital emails reference ESIC)",
+   "publication_date": "2025-07-01",
+   "hospital_count": 37,
+   "excluded_count": 0,
+   "incomplete_row_count": 1,
+   "key_caveats": [
+    "Heading date 01.07.2025 vs filename 31_08_2025",
+    "Some validity dates already lapsed"
+   ]
+  }
+ ],
+ "skipped_duplicates": [
+  "30102026153521_Empanelment-Order-29.6.26_compressed_1.pdf (identical md5)",
+  "CGHS_O.M._dated_15.04.2015_-_Consolidated_list_of_Empanelled_Hospitals_under_CGHS_Pune_1.pdf (identical md5)"
+ ],
+ "general_caveats": [
+  "Facilities are copied only where explicit text exists; most insurer network lists carry no facility info.",
+  "Exclusion list rows are excluded=true and must not be used as acceptance.",
+  "Raw pdfplumber dumps in _raw/ can be deleted; they are intermediate files."
+ ]
+}

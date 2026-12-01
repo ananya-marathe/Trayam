@@ -1,0 +1,100 @@
+[
+  {
+    "id": "pune",
+    "en": "Pune",
+    "hi": "पुणे",
+    "areas": [
+      {
+        "id": "baner",
+        "en": "Baner",
+        "hi": "बाणेर",
+        "lat": 18.559,
+        "lng": 73.78
+      },
+      {
+        "id": "aundh",
+        "en": "Aundh",
+        "hi": "औंध",
+        "lat": 18.562,
+        "lng": 73.808
+      },
+      {
+        "id": "balewadi",
+        "en": "Balewadi",
+        "hi": "बालेवाडी",
+        "lat": 18.575,
+        "lng": 73.774
+      },
+      {
+        "id": "wakad",
+        "en": "Wakad",
+        "hi": "वाकड",
+        "lat": 18.599,
+        "lng": 73.762
+      },
+      {
+        "id": "hinjewadi",
+        "en": "Hinjewadi",
+        "hi": "हिंजवडी",
+        "lat": 18.591,
+        "lng": 73.738
+      }
+    ]
+  },
+  {
+    "id": "mumbai",
+    "en": "Mumbai",
+    "hi": "मुंबई",
+    "areas": [
+      {
+        "id": "andheri",
+        "en": "Andheri",
+        "hi": "अंधेरी",
+        "lat": 19.119,
+        "lng": 72.847
+      },
+      {
+        "id": "bandra",
+        "en": "Bandra",
+        "hi": "बांद्रा",
+        "lat": 19.055,
+        "lng": 72.84
+      },
+      {
+        "id": "powai",
+        "en": "Powai",
+        "hi": "पवई",
+        "lat": 19.117,
+        "lng": 72.905
+      }
+    ]
+  },
+  {
+    "id": "delhi",
+    "en": "Delhi",
+    "hi": "दिल्ली",
+    "areas": [
+      {
+        "id": "saket",
+        "en": "Saket",
+        "hi": "साकेत",
+        "lat": 28.522,
+        "lng": 77.21
+      },
+      {
+        "id": "rajinder",
+        "en": "Rajinder Nagar",
+        "hi": "राजिंदर नगर",
+        "lat": 28.638,
+        "lng": 77.188
+      },
+      {
+        "id": "ansari",
+        "en": "Ansari Nagar",
+        "hi": "अंसारी नगर",
+        "lat": 28.567,
+        "lng": 77.21
+      }
+    ]
+  }
+]

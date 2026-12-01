@@ -1,0 +1,54 @@
+{
+  "before": {
+    "hospitals": 429,
+    "facilities": 23,
+    "hospital_facilities": 510,
+    "insurers": 40,
+    "hospital_insurers": 337
+  },
+  "after": {
+    "hospitals": 429,
+    "facilities": 23,
+    "hospital_facilities": 510,
+    "insurers": 40,
+    "hospital_insurers": 536
+  },
+  "delta": {
+    "hospitals": 0,
+    "facilities": 0,
+    "hospital_facilities": 0,
+    "insurers": 0,
+    "hospital_insurers": 199
+  },
+  "stats": {
+    "icici_unmatched": 1566,
+    "icici_link_ok": 142,
+    "icici_link_skip": 511,
+    "icici_ambiguous": 61,
+    "itgi_unmatched": 1350,
+    "itgi_link_skip": 486,
+    "itgi_link_ok": 33,
+    "itgi_ambiguous": 48,
+    "emp_cghs_ok": 24,
+    "emp_updates": 36,
+    "emp_cghs_skip": 23,
+    "emp_unmatched": 41,
+    "emp_name_repairs": 9,
+    "emp_ambiguous": 4,
+    "nabh_hf_skip": 17,
+    "exclusion_mh_rows": 349,
+    "exclusion_matched_existing": 113,
+    "exclusion_links_removed": 0
+  },
+  "untouched": {
+    "allergies": 0,
+    "emergency_contacts": 1,
+    "emergency_types": 7,
+    "health_profiles": 1,
+    "insurance_policies": 1,
+    "medications": 1,
+    "emergency_facilities": 35
+  },
+  "finished": "2026-11-24T13:40:18.838148+00:00",
+  "note": "Supplemental pass from PDF extraction agent JSON; exclusion list not applied as deletes; PMC truncated names not inserted"
+}

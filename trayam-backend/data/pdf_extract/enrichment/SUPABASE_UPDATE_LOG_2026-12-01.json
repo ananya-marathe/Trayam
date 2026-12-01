@@ -1,0 +1,558 @@
+{
+  "started_at": "2026-12-01T07:16:03.120798+00:00",
+  "hospital_updates": [
+    {
+      "hospital_id": 30719,
+      "name": "Bharati Hospital And Research Centre",
+      "updated": {
+        "phone": "020-40555555",
+        "emergency_phone": "020-40555555",
+        "mobile": "+919561600555",
+        "email": "admin@bharatihospital.com",
+        "website": "https://bharatihospital.com/",
+        "facilities_text": "24x7 Emergency; Critical Care ICU (~60 beds, ECMO, ICU dialysis); CT/MRI/PET; NICU; Blood Bank"
+      },
+      "note": "official bharatihospital.com + ESI SST 19.02.2026"
+    },
+    {
+      "hospital_id": 30492,
+      "name": "BHARATI HOSPITAL & RESEARCH CENTRE S NO 27 U NO 9 SATARA ROAD DHANKAVADI PUNE",
+      "updated": {
+        "phone": "020-40555555",
+        "emergency_phone": "020-40555555"
+      },
+      "note": "align phone with official Bharati"
+    },
+    {
+      "hospital_id": 30715,
+      "name": "Inlaks And Budhrani Hospital(Sadhu Vaswani Missions Medical Complex)",
+      "updated": {
+        "phone": "020-66099999",
+        "emergency_phone": "020-66099719",
+        "ambulance_phone": "020-66099717",
+        "email": "inlaksadmin@svmmc.org",
+        "website": "https://svmmc.org/"
+      },
+      "note": "svmmc.org Contacts"
+    },
+    {
+      "hospital_id": 30712,
+      "name": "Sancheti Hospital For Orthopaedics and Rehabilitation",
+      "updated": {
+        "phone": "8888808845",
+        "emergency_phone": "020-28999108",
+        "website": "https://sanchetihospital.org/",
+        "email": "appointment@sanchetihospital.org"
+      },
+      "note": "sanchetihospital.org"
+    },
+    {
+      "hospital_id": 30507,
+      "name": "SANCHETI INSTITUTE FOR ORTHOPEDICS& REHABILIATIONS SHIVAJINAGAR PUNE 5",
+      "updated": {
+        "emergency_phone": "020-28999108"
+      },
+      "note": "Sancheti emergency from official site"
+    },
+    {
+      "hospital_id": 30711,
+      "name": "Sahyadri Super Speciality Hospital, Hadapsar",
+      "updated": {
+        "phone": "8888822222",
+        "emergency_phone": "8888822222",
+        "website": "https://sahyadrihospital.com/hadapsar/"
+      },
+      "note": "sahyadrihospital.com"
+    },
+    {
+      "hospital_id": 30710,
+      "name": "Sahyadri Super Speciality Hospital, Nagar Road",
+      "updated": {
+        "phone": "8888822222",
+        "emergency_phone": "8888822222",
+        "website": "https://sahyadrihospital.com/contact/"
+      },
+      "note": "sahyadrihospital.com shared emergency line"
+    },
+    {
+      "hospital_id": 30708,
+      "name": "Lmmfs Deenanath Mangeshkar Hospital Pune",
+      "updated": {
+        "phone": "020-40151000",
+        "telephone": "020-49153000",
+        "emergency_phone": "020-40151024",
+        "ambulance_phone": "020-40151540",
+        "email": "info@dmhospital.org",
+        "website": "https://dmhospital.org/",
+        "facilities_text": "ICU; PICU; NICU; Blood Bank; 2 Cath Labs; 24x7 Emergency"
+      },
+      "note": "dmhospital.org"
+    },
+    {
+      "hospital_id": 30713,
+      "name": "Healing Hands Clinic",
+      "updated": {
+        "phone": "8888288884",
+        "mobile": "7411951943",
+        "website": "https://www.healinghandsclinic.co.in/"
+      },
+      "note": "healinghandsclinic.co.in — proctology clinic, no ICU/trauma tags"
+    },
+    {
+      "hospital_id": 30717,
+      "name": "Crescent India Medical Education Trust Inamdar Hospital",
+      "updated": {
+        "phone": "020-66812333",
+        "emergency_phone": "020-66812333",
+        "ambulance_phone": "9372619219",
+        "mobile": "9090902222",
+        "email": "info@inamdarhospital.com",
+        "website": "https://inamdarhospital.com/"
+      },
+      "note": "inamdarhospital.com"
+    },
+    {
+      "hospital_id": 30720,
+      "name": "Lokmanya Hospital",
+      "updated": {
+        "phone": "9307076767",
+        "emergency_phone": "1066",
+        "mobile": "9881985453",
+        "website": "https://lokmanyahospitals.com/",
+        "email": "care@lokmanyahospitals.com"
+      },
+      "note": "lokmanyahospitals.com — branch ambiguous (Chinchwad/Nigdi/SB Road)"
+    },
+    {
+      "hospital_id": 30716,
+      "name": "Oyster And Pearl Hospital Pvt. Ltd.",
+      "updated": {
+        "phone": "020-67216600",
+        "mobile": "8055636600",
+        "ambulance_phone": "7777881212",
+        "website": "https://onphospitals.com/",
+        "email": "website@onphospital.org"
+      },
+      "note": "onphospitals.com"
+    },
+    {
+      "hospital_id": 30701,
+      "name": "Surya Hospital",
+      "updated": {
+        "phone": "020-67915455",
+        "emergency_phone": "020-67915426",
+        "telephone": "020-27405400",
+        "mobile": "8828828100",
+        "email": "info@suryahospitals.com",
+        "website": "https://suryahospitals.com/hospital/surya-hospitals-wakad-pune",
+        "facilities_text": "Mother & Child superspeciality; NICU; PICU; paediatric emergency"
+      },
+      "note": "suryahospitals.com Wakad"
+    },
+    {
+      "hospital_id": 30723,
+      "name": "Surya Mother And Child Care Pvt Ltd",
+      "updated": {
+        "phone": "020-67915455",
+        "emergency_phone": "020-67915426",
+        "telephone": "020-27405400",
+        "mobile": "8828828100",
+        "email": "info@suryahospitals.com",
+        "website": "https://suryahospitals.com/hospital/surya-hospitals-wakad-pune",
+        "facilities_text": "Mother & Child superspeciality; NICU; PICU; paediatric emergency"
+      },
+      "note": "suryahospitals.com Wakad"
+    },
+    {
+      "hospital_id": 30714,
+      "name": "Ruby Hall Clinic - Wanowarie",
+      "updated": {
+        "phone": "020-66494949",
+        "emergency_phone": "020-66999888",
+        "ambulance_phone": "7057700700",
+        "email": "wanowarie@rubyhall.com",
+        "website": "https://wanowrie.rubyhall.com/"
+      },
+      "note": "wanowrie.rubyhall.com"
+    },
+    {
+      "hospital_id": 30485,
+      "name": "Jehangir Hospital",
+      "updated": {
+        "emergency_phone": "020-66811066",
+        "mobile": "8888881066",
+        "website": "https://www.jehangirhospital.com/"
+      },
+      "note": "jehangirhospital.com emergency"
+    },
+    {
+      "hospital_id": 30707,
+      "name": "Manipal Hospital Baner",
+      "updated": {
+        "phone": "020-68138888",
+        "emergency_phone": "18002109888",
+        "ambulance_phone": "18002109888",
+        "email": "info@manipalhospitals.com",
+        "website": "https://www.manipalhospitals.com/baner/"
+      },
+      "note": "manipalhospitals.com/baner"
+    },
+    {
+      "hospital_id": 30706,
+      "name": "Jupiter Lifeline Hospitals Ltd.",
+      "updated": {
+        "phone": "020-27992799",
+        "telephone": "020-66375555",
+        "emergency_phone": "020-27992799",
+        "email": "enquiry.pune@jupiterhospital.com",
+        "website": "https://www.jupiterhospital.com/pune/"
+      },
+      "note": "jupiterhospital.com/pune"
+    },
+    {
+      "hospital_id": 30541,
+      "name": "KEM HOSPITAL PUNE",
+      "updated": {
+        "phone": "020-26217300",
+        "telephone": "020-66037300",
+        "emergency_phone": "020-26217305",
+        "ambulance_phone": "9421018970",
+        "email": "info@kemhospital.org",
+        "website": "https://www.kemhospitalpune.org/"
+      },
+      "note": "kemhospitalpune.org official numbers"
+    },
+    {
+      "hospital_id": 30484,
+      "name": "Ruby Hall Clinic",
+      "updated": {
+        "emergency_phone": "020-66455150",
+        "ambulance_phone": "7057700700",
+        "website": "https://rubyhall.com/"
+      },
+      "note": "rubyhall.com"
+    }
+  ],
+  "facility_links": [
+    {
+      "hospital_id": 30719,
+      "added": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        12,
+        20,
+        21,
+        22,
+        19,
+        13,
+        3
+      ],
+      "source_url": "https://bharatihospital.com/center-of-excellence/icu-department-of-critical-care/"
+    },
+    {
+      "hospital_id": 30715,
+      "added": [
+        1,
+        20,
+        6,
+        7,
+        13,
+        21
+      ],
+      "source_url": "https://svmmc.org/index.php/Contacts"
+    },
+    {
+      "hospital_id": 30712,
+      "added": [
+        9,
+        11,
+        1,
+        10,
+        20
+      ],
+      "source_url": "https://sanchetihospital.org/services/24x7-emergency-trauma/"
+    },
+    {
+      "hospital_id": 30711,
+      "added": [
+        1,
+        5,
+        20,
+        21,
+        6,
+        7
+      ],
+      "source_url": "https://sahyadrihospital.com/hadapsar/"
+    },
+    {
+      "hospital_id": 30710,
+      "added": [
+        1,
+        20
+      ],
+      "source_url": "https://sahyadrihospital.com/contact/"
+    },
+    {
+      "hospital_id": 30708,
+      "added": [
+        1,
+        2,
+        3,
+        5,
+        23,
+        19,
+        13,
+        6,
+        7,
+        21,
+        20
+      ],
+      "source_url": "https://dmhospital.org/contact-us"
+    },
+    {
+      "hospital_id": 30717,
+      "added": [
+        1,
+        9,
+        2,
+        6,
+        22,
+        21,
+        20
+      ],
+      "source_url": "https://inamdarhospital.com/"
+    },
+    {
+      "hospital_id": 30720,
+      "added": [
+        1,
+        5,
+        9,
+        20
+      ],
+      "source_url": "https://lokmanyahospitals.com/trauma-and-critical-care"
+    },
+    {
+      "hospital_id": 30716,
+      "added": [
+        1,
+        20,
+        5
+      ],
+      "source_url": "https://onphospitals.com/contact/"
+    },
+    {
+      "hospital_id": 30701,
+      "added": [
+        19,
+        23,
+        1,
+        20,
+        21
+      ],
+      "source_url": "https://suryahospitals.com/hospital/surya-hospitals-wakad-pune"
+    },
+    {
+      "hospital_id": 30723,
+      "added": [
+        19,
+        23,
+        1,
+        20,
+        21
+      ],
+      "source_url": "https://suryahospitals.com/hospital/surya-hospitals-wakad-pune"
+    },
+    {
+      "hospital_id": 30714,
+      "added": [
+        1,
+        21,
+        13,
+        6,
+        7,
+        20
+      ],
+      "source_url": "https://wanowrie.rubyhall.com/facilities"
+    },
+    {
+      "hospital_id": 30485,
+      "added": [
+        1,
+        9,
+        2,
+        3,
+        5,
+        20,
+        21
+      ],
+      "source_url": "https://www.jehangirhospital.com/emergency-and-trauma-coe/"
+    },
+    {
+      "hospital_id": 30541,
+      "added": [
+        1,
+        5,
+        2,
+        22,
+        13,
+        21,
+        20
+      ],
+      "source_url": "https://www.kemhospitalpune.org/specialities/adult-critical-care/"
+    },
+    {
+      "hospital_id": 30484,
+      "added": [
+        1,
+        2,
+        5,
+        21,
+        13,
+        20
+      ],
+      "source_url": "https://rubyhall.com/contact-us/"
+    },
+    {
+      "hospital_id": 30724,
+      "added": [
+        2,
+        8,
+        12,
+        22,
+        19,
+        6,
+        7,
+        21
+      ],
+      "source_url": "ESI SST MH 19.02.2026"
+    }
+  ],
+  "insurer_links": [
+    {
+      "hospital_id": 30719,
+      "added": [
+        37,
+        42,
+        45
+      ],
+      "source_url": "ESI SST MH 19.02.2026 + Care/Star network lists"
+    },
+    {
+      "hospital_id": 30492,
+      "added": [
+        45
+      ],
+      "source_url": "ESI SST MH 19.02.2026"
+    },
+    {
+      "hospital_id": 30715,
+      "added": [
+        42
+      ],
+      "source_url": "Star Health network list"
+    },
+    {
+      "hospital_id": 30711,
+      "added": [
+        42
+      ],
+      "source_url": "https://www.starhealth.in/network-hospitals/star-health-network-hospitals-in-pune-maharashtra/"
+    },
+    {
+      "hospital_id": 30708,
+      "added": [
+        37,
+        42
+      ],
+      "source_url": "Care Health PDF + Star official Pune page"
+    },
+    {
+      "hospital_id": 30713,
+      "added": [
+        42
+      ],
+      "source_url": "Star Health network dump"
+    },
+    {
+      "hospital_id": 30717,
+      "added": [
+        42
+      ],
+      "source_url": "Star Health network list"
+    },
+    {
+      "hospital_id": 30720,
+      "added": [
+        37
+      ],
+      "source_url": "Care Health network PDF"
+    },
+    {
+      "hospital_id": 30716,
+      "added": [
+        37
+      ],
+      "source_url": "Care Health network PDF"
+    },
+    {
+      "hospital_id": 30714,
+      "added": [
+        37
+      ],
+      "source_url": "Care Health network PDF"
+    },
+    {
+      "hospital_id": 30485,
+      "added": [
+        37,
+        42
+      ],
+      "source_url": "Care PDF + Star network list"
+    },
+    {
+      "hospital_id": 30311,
+      "added": [
+        37,
+        42
+      ],
+      "source_url": "Care PDF + Star network list"
+    },
+    {
+      "hospital_id": 30707,
+      "added": [
+        37,
+        42
+      ],
+      "source_url": "Care PDF + Star network list"
+    },
+    {
+      "hospital_id": 30706,
+      "added": [
+        37,
+        42
+      ],
+      "source_url": "Care PDF + Star network list"
+    },
+    {
+      "hospital_id": 30724,
+      "added": [
+        45
+      ],
+      "source_url": "ESI SST MH 19.02.2026"
+    }
+  ],
+  "inserts": [
+    {
+      "hospital_id": 30724,
+      "name": "Dr. Bhausaheb Sardesai Talegaon Rural Hospital"
+    }
+  ],
+  "skipped": [],
+  "errors": [],
+  "finished_at": "2026-12-01T07:16:12.357108+00:00"
+}

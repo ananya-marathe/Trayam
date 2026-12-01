@@ -1,0 +1,42 @@
+{
+  "started": "2026-11-24T13:53:18.500134+00:00",
+  "before": {
+    "hospitals": 429,
+    "hospital_insurers": 536
+  },
+  "after": {
+    "hospitals": 429,
+    "hospital_insurers": 640
+  },
+  "delta": {
+    "hospitals": 0,
+    "hospital_insurers": 104
+  },
+  "stats": {
+    "digit_link_ok": 9,
+    "digit_rohini_stored": 15,
+    "digit_link_skip": 6,
+    "digit_unmatched": 10,
+    "digit_insert_skipped_no_match": 10,
+    "gic_27_ok": 19,
+    "gic_22_ok": 19,
+    "gic_30_ok": 19,
+    "gic_31_ok": 19,
+    "gic_32_ok": 19,
+    "gic_unmatched": 143,
+    "gic_27_skip": 24,
+    "gic_22_skip": 24,
+    "gic_30_skip": 24,
+    "gic_31_skip": 24,
+    "gic_32_skip": 24
+  },
+  "digit_count": 25,
+  "gic_mh_count": 186,
+  "notes": [
+    "Go Digit Pune table includes Rohini IDs; stored in hospitals.source_record.rohini_id (no schema change)",
+    "GIC Common Hospital List Sep 2026 from SBI General portal linked to SBI General + PSU insurers (National, New India, Oriental, United India)",
+    "Network membership \u2260 guaranteed coverage for every policy",
+    "Interactive portals (Star/Niva/Care/etc.) require further API/browser extraction",
+    "IFFCO quality parameters page had no usable static hospital table; existing ITGI PDF already ingested"
+  ]
+}

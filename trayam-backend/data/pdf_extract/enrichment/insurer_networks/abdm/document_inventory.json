@@ -1,0 +1,53 @@
+{
+  "source_page": "https://abdm.gov.in/resources/documents/health-facilities",
+  "finding": "Page contains ABDM outreach/brochure PDFs for health facilities onboarding (HFR/HPR/ABHA). It does NOT publish a bulk hospital directory CSV/XLSX. Facility master data lives in Health Facility Registry (NHPR/HFR) behind login + authenticated APIs.",
+  "hfr_portal": "https://facility.abdm.gov.in/ (redirects to https://nhpr.abdm.gov.in/nhpr/v4/home)",
+  "api_note": "Facility search requires bearer token (ABDM M4 FacilityManagement API). No unauthenticated bulk export found.",
+  "documents": [
+    {
+      "title": "Ayushman Bharat Digital Mission Brochure",
+      "url": "https://abdm.gov.in/strapicms/uploads/ABDM_3_fold_brochure_Oct_2023_2774e777d0.pdf",
+      "type": "brochure"
+    },
+    {
+      "title": "Revised Digital Health Scheme Pamphlet",
+      "url": "https://abdm.gov.in/strapicms/uploads/Revised_DHIS_Brochure_c441ff7e39.pdf",
+      "type": "brochure"
+    },
+    {
+      "title": "ABDM for Citizens Brochure",
+      "url": "https://abdm.gov.in/strapicms/uploads/ABDM_for_Citizens_Brochure_4_0_b5f5bb4844.pdf",
+      "type": "brochure"
+    },
+    {
+      "title": "Flyer for Lab on HFR",
+      "url": "https://abdm.gov.in/strapicms/uploads/Flyer_for_Lab_Reivew_5_bedfced2a4.pdf",
+      "type": "outreach"
+    },
+    {
+      "title": "Poster ABDM English",
+      "url": "https://abdm.gov.in/strapicms/uploads/ABDM_Potser_POL_1_V1_Review_3_36e0aaaccf.pdf",
+      "type": "outreach"
+    },
+    {
+      "title": "ABDM Standee for Labs",
+      "url": "https://abdm.gov.in/strapicms/uploads/ABDM_Standee_for_labs_STL_1_V1_93b3279e97.pdf",
+      "type": "outreach"
+    },
+    {
+      "title": "Slide Deck on ABDM Overview",
+      "url": "https://abdm.gov.in/strapicms/uploads/Slide_Deck_ABDM_Overview_85d96fd75d.pdf",
+      "type": "overview"
+    },
+    {
+      "title": "Standee HPR Registration",
+      "url": "https://abdm.gov.in/strapicms/uploads/Standee_HPR_Registration_STD_1_V1_e08c1cd36b.pdf",
+      "type": "outreach"
+    },
+    {
+      "title": "HFR Consultation Paper",
+      "url": "https://abdm.gov.in/strapicms/uploads/Consultation_Paper_on_Health_Facility_Registry_be118825ff.pdf",
+      "type": "policy"
+    }
+  ]
+}

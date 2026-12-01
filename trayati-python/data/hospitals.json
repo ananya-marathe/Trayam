@@ -1,0 +1,600 @@
+[
+  {
+    "id": "jupiter",
+    "name": "Jupiter Hospital",
+    "cityId": "pune",
+    "area": "Baner",
+    "lat": 18.559,
+    "lng": 73.783,
+    "phone": "+912071013000",
+    "rating": 4.6,
+    "beds": 12,
+    "tone": "#1D4ED8",
+    "fac": [
+      "cathLab",
+      "icu",
+      "traumaCentre",
+      "strokeUnit",
+      "ctScan",
+      "neuro",
+      "picu",
+      "nicu",
+      "maternity",
+      "ventilator",
+      "pulmonology",
+      "bloodBank",
+      "dialysis"
+    ],
+    "ins": [
+      "star",
+      "hdfc",
+      "icici",
+      "ayushman",
+      "mjpjay"
+    ],
+    "hours": "24×7 Emergency · OPD 8am–9pm",
+    "depts": [
+      "Cardiology",
+      "Neurosurgery",
+      "Trauma & Emergency",
+      "Paediatrics",
+      "Obs & Gynae",
+      "Pulmonology",
+      "Nephrology"
+    ]
+  },
+  {
+    "id": "manipal",
+    "name": "Manipal Hospital, Baner",
+    "cityId": "pune",
+    "area": "Baner–Pashan",
+    "lat": 18.545,
+    "lng": 73.792,
+    "phone": "+912041004100",
+    "rating": 4.5,
+    "beds": 7,
+    "tone": "#0891B2",
+    "fac": [
+      "cathLab",
+      "icu",
+      "ctScan",
+      "neuro",
+      "strokeUnit",
+      "ventilator",
+      "pulmonology",
+      "bloodBank",
+      "dialysis",
+      "nicu",
+      "maternity"
+    ],
+    "ins": [
+      "star",
+      "hdfc",
+      "niva",
+      "ayushman"
+    ],
+    "hours": "24×7 Emergency · OPD 9am–8pm",
+    "depts": [
+      "Cardiology",
+      "Neurology",
+      "Internal Medicine",
+      "Obs & Gynae",
+      "Pulmonology",
+      "Nephrology"
+    ]
+  },
+  {
+    "id": "adityabirla",
+    "name": "Aditya Birla Memorial Hospital",
+    "cityId": "pune",
+    "area": "Chinchwad (near Wakad)",
+    "lat": 18.628,
+    "lng": 73.8,
+    "phone": "+912030717500",
+    "rating": 4.4,
+    "beds": 20,
+    "tone": "#7C3AED",
+    "fac": [
+      "cathLab",
+      "traumaCentre",
+      "icu",
+      "burnsUnit",
+      "strokeUnit",
+      "ctScan",
+      "neuro",
+      "picu",
+      "nicu",
+      "maternity",
+      "ventilator",
+      "pulmonology",
+      "bloodBank",
+      "toxicology",
+      "antivenom",
+      "dialysis"
+    ],
+    "ins": [
+      "star",
+      "icici",
+      "newindia",
+      "ayushman",
+      "mjpjay"
+    ],
+    "hours": "24×7 Emergency · Level-1 Trauma",
+    "depts": [
+      "Cardiac Sciences",
+      "Trauma & Burns",
+      "Neurosciences",
+      "Paediatrics",
+      "Obs & Gynae",
+      "Toxicology",
+      "Nephrology"
+    ]
+  },
+  {
+    "id": "lifepoint",
+    "name": "Lifepoint Multispeciality",
+    "cityId": "pune",
+    "area": "Wakad",
+    "lat": 18.599,
+    "lng": 73.762,
+    "phone": "+912067211000",
+    "rating": 4.3,
+    "beds": 9,
+    "tone": "#2563EB",
+    "fac": [
+      "cathLab",
+      "icu",
+      "traumaCentre",
+      "ctScan",
+      "strokeUnit",
+      "neuro",
+      "ventilator",
+      "pulmonology",
+      "bloodBank",
+      "picu",
+      "nicu",
+      "maternity"
+    ],
+    "ins": [
+      "star",
+      "icici",
+      "niva",
+      "ayushman"
+    ],
+    "hours": "24×7 Emergency · OPD 8am–10pm",
+    "depts": [
+      "Cardiology",
+      "Emergency & Trauma",
+      "Neurology",
+      "Paediatrics",
+      "Obs & Gynae",
+      "Pulmonology"
+    ]
+  },
+  {
+    "id": "sahyadri",
+    "name": "Sahyadri Hospital",
+    "cityId": "pune",
+    "area": "Hinjewadi",
+    "lat": 18.591,
+    "lng": 73.738,
+    "phone": "+912067215100",
+    "rating": 4.4,
+    "beds": 6,
+    "tone": "#059669",
+    "fac": [
+      "cathLab",
+      "icu",
+      "ctScan",
+      "strokeUnit",
+      "neuro",
+      "ventilator",
+      "pulmonology",
+      "nicu",
+      "maternity",
+      "bloodBank",
+      "dialysis"
+    ],
+    "ins": [
+      "hdfc",
+      "icici",
+      "newindia",
+      "ayushman"
+    ],
+    "hours": "24×7 Emergency · OPD 9am–8pm",
+    "depts": [
+      "Cardiology",
+      "Neurology",
+      "Internal Medicine",
+      "Obs & Gynae",
+      "Nephrology"
+    ]
+  },
+  {
+    "id": "cloudnine",
+    "name": "Cloudnine Hospital",
+    "cityId": "pune",
+    "area": "Wakad",
+    "lat": 18.6,
+    "lng": 73.759,
+    "phone": "+919999999001",
+    "rating": 4.7,
+    "beds": 8,
+    "tone": "#DB2777",
+    "fac": [
+      "maternity",
+      "nicu",
+      "picu",
+      "icu",
+      "ventilator"
+    ],
+    "ins": [
+      "star",
+      "hdfc",
+      "niva"
+    ],
+    "hours": "24×7 Maternity & Child Emergency",
+    "depts": [
+      "Obstetrics",
+      "Neonatology (NICU)",
+      "Paediatrics",
+      "Fertility"
+    ]
+  },
+  {
+    "id": "surya",
+    "name": "Surya Mother & Child",
+    "cityId": "pune",
+    "area": "Aundh",
+    "lat": 18.563,
+    "lng": 73.81,
+    "phone": "+919999999002",
+    "rating": 4.5,
+    "beds": 5,
+    "tone": "#DB2777",
+    "fac": [
+      "maternity",
+      "nicu",
+      "picu"
+    ],
+    "ins": [
+      "hdfc",
+      "niva"
+    ],
+    "hours": "24×7 Maternity · Paediatric OPD 9am–7pm",
+    "depts": [
+      "Obstetrics",
+      "Neonatology",
+      "Paediatrics"
+    ]
+  },
+  {
+    "id": "ojas",
+    "name": "Ojas Multispeciality",
+    "cityId": "pune",
+    "area": "Balewadi",
+    "lat": 18.575,
+    "lng": 73.771,
+    "phone": "+919999999003",
+    "rating": 4.1,
+    "beds": 4,
+    "tone": "#0891B2",
+    "fac": [
+      "icu",
+      "ctScan",
+      "ventilator",
+      "pulmonology",
+      "bloodBank",
+      "maternity",
+      "nicu"
+    ],
+    "ins": [
+      "star",
+      "ayushman",
+      "mjpjay"
+    ],
+    "hours": "24×7 Emergency · OPD 9am–9pm",
+    "depts": [
+      "Internal Medicine",
+      "Pulmonology",
+      "Obs & Gynae",
+      "General Surgery"
+    ]
+  },
+  {
+    "id": "banerclinic",
+    "name": "Baner Emergency Care Clinic",
+    "cityId": "pune",
+    "area": "Baner",
+    "lat": 18.556,
+    "lng": 73.786,
+    "phone": "+919999999004",
+    "rating": 3.9,
+    "beds": 2,
+    "tone": "#64748B",
+    "fac": [
+      "icu",
+      "ventilator",
+      "ctScan"
+    ],
+    "ins": [
+      "star"
+    ],
+    "hours": "24×7 Stabilisation & Referral",
+    "depts": [
+      "Emergency Stabilisation",
+      "General Medicine"
+    ]
+  },
+  {
+    "id": "sanjeevan",
+    "name": "Sanjeevan Hospital",
+    "cityId": "pune",
+    "area": "Aundh",
+    "lat": 18.56,
+    "lng": 73.807,
+    "phone": "+919999999005",
+    "rating": 4.2,
+    "beds": 6,
+    "tone": "#1D4ED8",
+    "fac": [
+      "icu",
+      "ctScan",
+      "ventilator",
+      "pulmonology",
+      "maternity",
+      "nicu",
+      "bloodBank"
+    ],
+    "ins": [
+      "star",
+      "hdfc"
+    ],
+    "hours": "24×7 Emergency · OPD 8am–8pm",
+    "depts": [
+      "Internal Medicine",
+      "Pulmonology",
+      "Obs & Gynae",
+      "General Surgery"
+    ]
+  },
+  {
+    "id": "kokilaben",
+    "name": "Kokilaben Dhirubhai Ambani Hospital",
+    "cityId": "mumbai",
+    "area": "Andheri",
+    "lat": 19.131,
+    "lng": 72.826,
+    "phone": "+912242696969",
+    "rating": 4.5,
+    "beds": 18,
+    "tone": "#1D4ED8",
+    "fac": [
+      "cathLab",
+      "traumaCentre",
+      "icu",
+      "burnsUnit",
+      "strokeUnit",
+      "ctScan",
+      "neuro",
+      "picu",
+      "nicu",
+      "maternity",
+      "ventilator",
+      "pulmonology",
+      "bloodBank",
+      "toxicology",
+      "antivenom",
+      "dialysis"
+    ],
+    "ins": [
+      "star",
+      "hdfc",
+      "icici",
+      "niva",
+      "ayushman"
+    ],
+    "hours": "24×7 Emergency · Level-1 Trauma",
+    "depts": [
+      "Cardiac Sciences",
+      "Trauma & Burns",
+      "Neurosciences",
+      "Paediatrics",
+      "Obs & Gynae",
+      "Toxicology"
+    ]
+  },
+  {
+    "id": "lilavati",
+    "name": "Lilavati Hospital",
+    "cityId": "mumbai",
+    "area": "Bandra",
+    "lat": 19.051,
+    "lng": 72.83,
+    "phone": "+912226751000",
+    "rating": 4.4,
+    "beds": 9,
+    "tone": "#7C3AED",
+    "fac": [
+      "cathLab",
+      "icu",
+      "strokeUnit",
+      "neuro",
+      "ctScan",
+      "nicu",
+      "maternity",
+      "pulmonology",
+      "bloodBank",
+      "dialysis"
+    ],
+    "ins": [
+      "star",
+      "hdfc",
+      "icici",
+      "niva"
+    ],
+    "hours": "24×7 Emergency · OPD 9am–9pm",
+    "depts": [
+      "Cardiology",
+      "Neurology",
+      "Obs & Gynae",
+      "Pulmonology",
+      "Nephrology"
+    ]
+  },
+  {
+    "id": "hiranandani",
+    "name": "Hiranandani Hospital",
+    "cityId": "mumbai",
+    "area": "Powai",
+    "lat": 19.12,
+    "lng": 72.906,
+    "phone": "+912225763300",
+    "rating": 4.3,
+    "beds": 7,
+    "tone": "#0891B2",
+    "fac": [
+      "cathLab",
+      "icu",
+      "ctScan",
+      "strokeUnit",
+      "maternity",
+      "nicu",
+      "ventilator",
+      "bloodBank"
+    ],
+    "ins": [
+      "hdfc",
+      "icici",
+      "niva",
+      "ayushman"
+    ],
+    "hours": "24×7 Emergency · OPD 8am–8pm",
+    "depts": [
+      "Cardiology",
+      "Neurology",
+      "Obs & Gynae",
+      "Paediatrics"
+    ]
+  },
+  {
+    "id": "aiims",
+    "name": "AIIMS Delhi",
+    "cityId": "delhi",
+    "area": "Ansari Nagar",
+    "lat": 28.567,
+    "lng": 77.21,
+    "phone": "+911126588500",
+    "rating": 4.2,
+    "beds": 25,
+    "tone": "#059669",
+    "fac": [
+      "cathLab",
+      "traumaCentre",
+      "icu",
+      "burnsUnit",
+      "strokeUnit",
+      "ctScan",
+      "neuro",
+      "picu",
+      "nicu",
+      "maternity",
+      "ventilator",
+      "pulmonology",
+      "bloodBank",
+      "toxicology",
+      "antivenom",
+      "dialysis"
+    ],
+    "ins": [
+      "ayushman",
+      "mjpjay"
+    ],
+    "hours": "24×7 Emergency · Apex Trauma Centre",
+    "depts": [
+      "Cardiology",
+      "Trauma & Burns",
+      "Neurosciences",
+      "Paediatrics",
+      "Obs & Gynae",
+      "Toxicology"
+    ]
+  },
+  {
+    "id": "maxsaket",
+    "name": "Max Super Speciality, Saket",
+    "cityId": "delhi",
+    "area": "Saket",
+    "lat": 28.528,
+    "lng": 77.213,
+    "phone": "+911126515050",
+    "rating": 4.4,
+    "beds": 11,
+    "tone": "#1D4ED8",
+    "fac": [
+      "cathLab",
+      "icu",
+      "strokeUnit",
+      "neuro",
+      "ctScan",
+      "burnsUnit",
+      "nicu",
+      "maternity",
+      "ventilator",
+      "bloodBank",
+      "dialysis"
+    ],
+    "ins": [
+      "star",
+      "hdfc",
+      "icici",
+      "niva",
+      "ayushman"
+    ],
+    "hours": "24×7 Emergency · OPD 8am–8pm",
+    "depts": [
+      "Cardiac Sciences",
+      "Neurosciences",
+      "Burns & Plastic",
+      "Obs & Gynae",
+      "Nephrology"
+    ]
+  },
+  {
+    "id": "gangaram",
+    "name": "Sir Ganga Ram Hospital",
+    "cityId": "delhi",
+    "area": "Rajinder Nagar",
+    "lat": 28.638,
+    "lng": 77.189,
+    "phone": "+911142251111",
+    "rating": 4.3,
+    "beds": 8,
+    "tone": "#7C3AED",
+    "fac": [
+      "cathLab",
+      "icu",
+      "strokeUnit",
+      "ctScan",
+      "nicu",
+      "maternity",
+      "pulmonology",
+      "bloodBank",
+      "dialysis"
+    ],
+    "ins": [
+      "star",
+      "hdfc",
+      "icici",
+      "ayushman"
+    ],
+    "hours": "24×7 Emergency · OPD 8am–9pm",
+    "depts": [
+      "Cardiology",
+      "Neurology",
+      "Obs & Gynae",
+      "Pulmonology",
+      "Nephrology"
+    ]
+  }
+]

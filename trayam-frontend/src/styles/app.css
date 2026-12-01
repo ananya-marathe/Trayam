@@ -1,0 +1,147 @@
+@import "./variables.css";
+
+.app-shell {
+  min-height: 100vh;
+  min-height: 100dvh;
+  width: 100%;
+  background: var(--bg);
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  padding: 0;
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+/* Full-viewport app surface (no phone mockup chrome). */
+.phone-frame {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: 100dvh;
+  background: var(--bg);
+  border-radius: 0;
+  box-shadow: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  margin: 0 auto;
+}
+
+.screen {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  padding-bottom: calc(var(--nav-height) + var(--safe-bottom) + 12px);
+}
+
+.screen.no-nav {
+  padding-bottom: calc(18px + var(--safe-bottom));
+}
+
+.screen-pad {
+  padding: 24px 20px 8px;
+  padding-top: max(24px, env(safe-area-inset-top, 0px));
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* When a sticky navy header is the first child, let it own the top inset. */
+.screen-pad:has(> .app-header:first-child) {
+  padding-top: 0;
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+
+.h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.55rem, 5.2vw, 1.875rem);
+  line-height: 1.15;
+  font-weight: 600;
+  color: var(--navy-deep);
+  margin: 0;
+}
+
+.h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 4.6vw, 1.625rem);
+  line-height: 1.2;
+  font-weight: 600;
+  color: var(--navy-deep);
+  margin: 0;
+}
+
+.sub {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 15.5px;
+  line-height: 1.4;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.center {
+  text-align: center;
+}
+
+.demo-note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--faint);
+  text-align: center;
+}
+
+/* Wider phones / small tablets: still single-column app width. */
+@media (min-width: 481px) {
+  .phone-frame {
+    max-width: 520px;
+  }
+
+  .screen-pad {
+    max-width: 520px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .app-header {
+    margin-left: -24px;
+    margin-right: -24px;
+  }
+}
+
+/* Desktop / large screens: content column stays readable, no outer stage. */
+@media (min-width: 900px) {
+  .phone-frame {
+    max-width: 560px;
+  }
+
+  .screen-pad {
+    max-width: 560px;
+  }
+}

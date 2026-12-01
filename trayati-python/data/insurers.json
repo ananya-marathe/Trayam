@@ -1,0 +1,30 @@
+[
+  {
+    "id": "star",
+    "name": "Star Health"
+  },
+  {
+    "id": "hdfc",
+    "name": "HDFC ERGO"
+  },
+  {
+    "id": "icici",
+    "name": "ICICI Lombard"
+  },
+  {
+    "id": "niva",
+    "name": "Niva Bupa"
+  },
+  {
+    "id": "newindia",
+    "name": "New India Assurance"
+  },
+  {
+    "id": "ayushman",
+    "name": "Ayushman Bharat"
+  },
+  {
+    "id": "mjpjay",
+    "name": "MJPJAY (Maharashtra)"
+  }
+]

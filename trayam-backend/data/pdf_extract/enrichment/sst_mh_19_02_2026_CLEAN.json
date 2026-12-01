@@ -1,0 +1,412 @@
+{
+  "document": "Updated_List_of_SST_tie_up_Hospital_in_Maharashtra_Region_on_19_02_2026_Reg_1771561448.pdf",
+  "issuer": "ESIC SST Maharashtra Region",
+  "publication_date": "2026-02-19",
+  "document_type": "empanelment",
+  "statewide_hospital_count": 164,
+  "prior_jan2026_count": 154,
+  "delta_statewide": "+10 hospitals vs 13.01.2026 list",
+  "pune_hospitals": [
+    {
+      "sr": 112,
+      "name": "Pawana Hospital",
+      "address": "Gat No. 167, Somatane Phata, Taluka Maval, Pune - 410506",
+      "phone": "02114-221076/77; 9822056717; 9960232100; 9960623889",
+      "email": [
+        "director@pawanahospital.com",
+        "pawanabilling@gmail.com",
+        "pawanaesic@gmail.com"
+      ],
+      "specialties": [
+        "Cardiology",
+        "CTVS",
+        "Neurology",
+        "Neurosurgery",
+        "Urology",
+        "Nephrology",
+        "Dialysis",
+        "Gastroenterology",
+        "Plastic Surgery",
+        "Burns",
+        "Reconstructive Surgery",
+        "Vitreous Retinal",
+        "Level-2 Ultrasound",
+        "Blood Bank"
+      ],
+      "investigations": [
+        "CT",
+        "MRI",
+        "PET",
+        "Echo",
+        "TMT"
+      ],
+      "valid_from": "27.09.2021",
+      "valid_upto": "06.01.2027",
+      "status": "unchanged_vs_jan2026"
+    },
+    {
+      "sr": 113,
+      "name": "Global Hospital & Research Centre",
+      "address": "577/2, Near Dattawadi Police Chowki, Off Sinhgad Road, Dattawadi, Pune-411030",
+      "phone": "7774016902; 9225593332; 7774016905",
+      "email": [
+        "admin@globalhospitalpune.com",
+        "marketing@globalhospitalpune.com"
+      ],
+      "specialties": [
+        "Cardiology",
+        "CTVS",
+        "Neurology",
+        "Oncology",
+        "Nephrology",
+        "Dialysis",
+        "NICU Level-3"
+      ],
+      "investigations": [
+        "CT",
+        "Echo",
+        "TMT"
+      ],
+      "valid_from": "27.09.2021",
+      "valid_upto": "30.01.2027",
+      "status": "unchanged_vs_jan2026"
+    },
+    {
+      "sr": 114,
+      "name": "Attharva Accident Hospital",
+      "address": "Plot No. 153, 154, CS No. 3004/1, Near Nutan Maharashtra Engg. College, Talegaon Dabhade, Tal Maval",
+      "phone": "02114-224466; 9921330989; 8308018000",
+      "email": [
+        "attharva.hospital@gmail.com"
+      ],
+      "specialties": [
+        "Neurology",
+        "Neurosurgery",
+        "Pediatric Surgery",
+        "Medical Oncology",
+        "Onco Surgery",
+        "Urology",
+        "Nephrology"
+      ],
+      "investigations": [
+        "Echo",
+        "TMT"
+      ],
+      "valid_from": "27.09.2021",
+      "valid_upto": "13.05.2027",
+      "status": "unchanged_vs_jan2026"
+    },
+    {
+      "sr": 115,
+      "name": "Yogeshwari Hospital & ICU",
+      "address": "(from prior list / page 12)",
+      "phone": "8806717010; 9226837010",
+      "email": [
+        "hospitalyogeshwari@gmail.com"
+      ],
+      "specialties": [
+        "Cardiology",
+        "ICU",
+        "Oncology"
+      ],
+      "investigations": [
+        "CT",
+        "MRI"
+      ],
+      "valid_from": "24.02.2025",
+      "valid_upto": "23.02.2027",
+      "status": "unchanged_vs_jan2026"
+    },
+    {
+      "sr": 116,
+      "name": "ASG Hospital Pvt Ltd (Pimpri)",
+      "address": "Pimpri",
+      "phone": "0574-2380911 / see prior",
+      "email": [
+        "pimpri@asgeyehospital.com"
+      ],
+      "specialties": [
+        "Ophthalmology / vitreoretinal (eye)"
+      ],
+      "investigations": [],
+      "valid_from": "10.03.2025",
+      "valid_upto": "09.03.2027",
+      "status": "unchanged_vs_jan2026"
+    },
+    {
+      "sr": 117,
+      "name": "Niramaya Super Speciality Hospital and Cancer Care Center",
+      "phone": "9637068395; 8600216593",
+      "email": [],
+      "specialties": [
+        "Cardiology",
+        "Neurology",
+        "Neurosurgery",
+        "Oncology",
+        "Urology",
+        "Nephrology",
+        "Dialysis",
+        "Gastro",
+        "Burns"
+      ],
+      "investigations": [
+        "CT"
+      ],
+      "valid_from": "26.03.2025",
+      "valid_upto": "25.03.2027",
+      "status": "unchanged_vs_jan2026"
+    },
+    {
+      "sr": 118,
+      "name": "ASG Hospital Pvt Ltd (Pune)",
+      "phone": "020-29806222; 29806221",
+      "email": [
+        "pune@asgeyehospital.com"
+      ],
+      "specialties": [
+        "Ophthalmology"
+      ],
+      "investigations": [],
+      "valid_from": "23.04.2025",
+      "valid_upto": "22.04.2027",
+      "status": "unchanged_vs_jan2026"
+    },
+    {
+      "sr": 119,
+      "name": "Jeevanjyoti Hospital",
+      "address": "GH Sapphire, Near Kokane Chowk, Pimple Saudagar, Pune 411017",
+      "phone": "8237571026",
+      "email": [
+        "mediclaimsjeevanjyoti@gmail.com"
+      ],
+      "specialties": [
+        "Cardiology",
+        "Gastro",
+        "Nephrology",
+        "Neurology",
+        "Neurosurgery",
+        "Oncology",
+        "Plastic/Reconstructive",
+        "Paediatric Surgery",
+        "Urology incl dialysis/lithotripsy"
+      ],
+      "investigations": [],
+      "valid_from": "24.04.2025",
+      "valid_upto": "23.04.2027",
+      "status": "unchanged_vs_jan2026"
+    },
+    {
+      "sr": 120,
+      "name": "Dr. D. Y. Patil Medical College, Hospital and Research Centre",
+      "address": "Sant Tukaram Nagar, Pimpri Pune 411018",
+      "phone": "91-20-27420605; 9881664567",
+      "email": [
+        "ms.medical@dpu.edu.in",
+        "cghs.hospital@dpu.edu.in"
+      ],
+      "specialties": [
+        "Cardiology",
+        "CTVS",
+        "Neurology",
+        "Neurosurgery",
+        "Pediatric Surgery",
+        "Oncology",
+        "Urology",
+        "Nephrology",
+        "Dialysis",
+        "Gastro",
+        "Endocrine",
+        "Burns/Plastic",
+        "Organ Transplant",
+        "Vitreoretinal",
+        "NICU Level-3",
+        "Blood Bank"
+      ],
+      "investigations": [
+        "CT",
+        "MRI",
+        "Echo",
+        "TMT",
+        "Level-2 USG"
+      ],
+      "valid_from": "30.05.2025",
+      "valid_upto": "29.05.2027",
+      "status": "unchanged_vs_jan2026"
+    },
+    {
+      "sr": 121,
+      "name": "Max Neuro Hospital Pvt Ltd",
+      "address": "Opp Alfa Laval, Mumbai Pune Highway, Kasarwadi, Pune 411034",
+      "phone": "020-67333666; 9850001155",
+      "email": [
+        "tpamaxneuro@gmail.com"
+      ],
+      "specialties": [
+        "Neurology",
+        "Neurosurgery",
+        "Blood Bank"
+      ],
+      "investigations": [
+        "CT",
+        "MRI"
+      ],
+      "valid_from": "23.06.2025",
+      "valid_upto": "22.06.2027",
+      "status": "unchanged_vs_jan2026"
+    },
+    {
+      "sr": 122,
+      "name": "Kulkarni Medical Foundation's Pyramid Hospital",
+      "address": "Sahakar Chowk, Kurkumbh Road, Taluka Daund, Dist Pune 413801",
+      "phone": "9326444168; 9422312145; 9423579075",
+      "email": [
+        "pyramidhospital@hotmail.com",
+        "pyramidhospital@gmail.com"
+      ],
+      "specialties": [
+        "Cardiology",
+        "Neurology",
+        "Neurosurgery",
+        "Oncology",
+        "Urology",
+        "Nephrology",
+        "Dialysis",
+        "Gastro",
+        "Endocrine",
+        "Burns/Plastic",
+        "Blood Bank"
+      ],
+      "investigations": [
+        "CT",
+        "MRI",
+        "Echo",
+        "TMT"
+      ],
+      "valid_from": "27.11.2025",
+      "valid_upto": "26.11.2027",
+      "status": "unchanged_vs_jan2026"
+    },
+    {
+      "sr": 123,
+      "name": "Bharati Hospital & Research Centre",
+      "address": "26/27, Pune Satara Road, Katraj, Dhankawadi, Pune 411043",
+      "phone": "020-40555555; 24371116; 24372789; 24375182",
+      "email": [
+        "bhrc.mediclaim@bharatihospital.com",
+        "prj.accounts@gmail.com",
+        "admin@bharatihospital.com"
+      ],
+      "specialties": [
+        "Cardiology",
+        "CTVS",
+        "Neurology",
+        "Neurosurgery",
+        "Pediatric Surgery",
+        "Oncology",
+        "Urology",
+        "Nephrology",
+        "Dialysis",
+        "Gastro",
+        "Endocrine",
+        "Plastic/Reconstructive",
+        "NICU Level-3",
+        "Level-2 USG",
+        "Blood Bank"
+      ],
+      "investigations": [
+        "CT",
+        "MRI",
+        "PET",
+        "Echo",
+        "TMT"
+      ],
+      "valid_from": "17.12.2025",
+      "valid_upto": "16.12.2027",
+      "status": "unchanged_vs_jan2026_confirms_phone_facilities"
+    },
+    {
+      "sr": 124,
+      "name": "Dr. Bhausaheb Sardesai Talegaon Rural Hospital",
+      "address": "Talegaon Dabhade, Tal. Maval, Dist Pune 410507",
+      "phone": "9881108842; 7387105362",
+      "email": [
+        "ms@mitmimer.com",
+        "info@mitmimer.com",
+        "1hmc2000@gmail.com",
+        "principal@mitmimer.com"
+      ],
+      "specialties": [
+        "Cardiology",
+        "Neurology",
+        "Neurosurgery",
+        "Pediatric Surgery",
+        "Oncology",
+        "Urology",
+        "Nephrology",
+        "Dialysis",
+        "Gastro",
+        "NICU Level-3",
+        "Level-2 USG"
+      ],
+      "investigations": [
+        "CT",
+        "MRI",
+        "Echo",
+        "TMT"
+      ],
+      "valid_from": "06.02.2026",
+      "valid_upto": "05.02.2028",
+      "status": "NEW_vs_jan2026"
+    }
+  ],
+  "pune_new": [
+    {
+      "sr": 124,
+      "name": "Dr. Bhausaheb Sardesai Talegaon Rural Hospital",
+      "address": "Talegaon Dabhade, Tal. Maval, Dist Pune 410507",
+      "phone": "9881108842; 7387105362",
+      "email": [
+        "ms@mitmimer.com",
+        "info@mitmimer.com",
+        "1hmc2000@gmail.com",
+        "principal@mitmimer.com"
+      ],
+      "specialties": [
+        "Cardiology",
+        "Neurology",
+        "Neurosurgery",
+        "Pediatric Surgery",
+        "Oncology",
+        "Urology",
+        "Nephrology",
+        "Dialysis",
+        "Gastro",
+        "NICU Level-3",
+        "Level-2 USG"
+      ],
+      "investigations": [
+        "CT",
+        "MRI",
+        "Echo",
+        "TMT"
+      ],
+      "valid_from": "06.02.2026",
+      "valid_upto": "05.02.2028",
+      "status": "NEW_vs_jan2026"
+    }
+  ],
+  "duplicates_ignored_from_this_upload": [
+    "List_of_SST_Hospitals_under_SRO_Pune..._1.pdf",
+    "13_01_2026_Updated_list..._1.pdf",
+    "H-2020-0723..._1.pdf",
+    "H-2023-1260..._1.pdf",
+    "HDFC_network..._1.pdf",
+    "EXCLUDE_LIST_HDFC..._1.pdf",
+    "ICICI_Lombard.Updated_1.pdf",
+    "30102026..._compressed_2.pdf",
+    "CGHS..._2.pdf",
+    "mh_circle_hosp_list_1.pdf",
+    "list-of-network-hospitals_v3_1.pdf"
+  ],
+  "note": "No Supabase writes performed."
+}

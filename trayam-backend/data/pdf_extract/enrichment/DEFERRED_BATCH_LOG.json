@@ -1,0 +1,25 @@
+{
+  "icici": {
+    "ok": 10,
+    "skip": 36,
+    "unmatched_or_ambiguous": 711,
+    "source": "ICICI_Lombard.Updated.pdf",
+    "insurer_id": 16
+  },
+  "itgi": {
+    "ok": 103,
+    "skip": 371,
+    "unmatched_or_ambiguous": 1443,
+    "source": "list-of-network-hospitals_v3.pdf",
+    "insurer_id": 17
+  },
+  "icici_candidates": 757,
+  "itgi_candidates": 1917,
+  "after": {
+    "hospitals": 429,
+    "facilities": 23,
+    "hospital_facilities": 510,
+    "insurers": 40,
+    "hospital_insurers": 337
+  }
+}

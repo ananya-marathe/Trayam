@@ -1,0 +1,66 @@
+{
+  "cathLab": {
+    "en": "Cath Lab",
+    "hi": "कैथ लैब"
+  },
+  "icu": {
+    "en": "ICU",
+    "hi": "आईसीयू"
+  },
+  "traumaCentre": {
+    "en": "Trauma Centre",
+    "hi": "ट्रॉमा सेंटर"
+  },
+  "burnsUnit": {
+    "en": "Burns Unit",
+    "hi": "बर्न्स यूनिट"
+  },
+  "strokeUnit": {
+    "en": "Stroke Unit",
+    "hi": "स्ट्रोक यूनिट"
+  },
+  "neuro": {
+    "en": "Neurology",
+    "hi": "न्यूरोलॉजी"
+  },
+  "ctScan": {
+    "en": "CT Scan 24×7",
+    "hi": "सीटी स्कैन 24×7"
+  },
+  "picu": {
+    "en": "Paediatric ICU",
+    "hi": "बाल आईसीयू"
+  },
+  "nicu": {
+    "en": "NICU",
+    "hi": "एनआईसीयू"
+  },
+  "maternity": {
+    "en": "Maternity & Labour",
+    "hi": "प्रसूति व प्रसव"
+  },
+  "toxicology": {
+    "en": "Toxicology",
+    "hi": "विष विज्ञान"
+  },
+  "antivenom": {
+    "en": "Anti-venom Stock",
+    "hi": "एंटी-वेनम"
+  },
+  "ventilator": {
+    "en": "Ventilator",
+    "hi": "वेंटिलेटर"
+  },
+  "pulmonology": {
+    "en": "Pulmonology",
+    "hi": "पल्मोनोलॉजी"
+  },
+  "bloodBank": {
+    "en": "Blood Bank",
+    "hi": "ब्लड बैंक"
+  },
+  "dialysis": {
+    "en": "Dialysis",
+    "hi": "डायलिसिस"
+  }
+}

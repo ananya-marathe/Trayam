@@ -1,0 +1,783 @@
+City Name Zone NameWard NameZone No. Ward No. Facility NamType (Hospi Class : (PubLevel (PrimaPharmacy ANumber of BNumber of BNumber of DNumber of NNumber of MAverage MoAmbulance SCount of Ambulance
+Pune kasba - vishrAmbil Odha 5NA Late MatoshHospital (MaPublic Tertiary Yes 0 10 2 4 1 4500Yes 1
+Pune Aundh - BanAundh 2NA Aundh Kuti MHospital (MaPublic Tertiary Yes 0 14 2 5 2 2500Yes 1
+Pune Aundh - BanBopodi 2NA Late DraupaHospital (MaPublic Tertiary Yes 0 16 2 4 9 1900Yes 1
+Pune Ghole Road Shivaji Naga 2NA Dr. Dalvi, PMHospital (MaPublic Tertiary Yes 0 30 4 7 9 2400Yes 2
+Pune Hadapsar - MHadapsar 4NA Late Anna SaHospital (MaPublic Tertiary Yes 0 20 2 3 6 4500Yes 1
+Pune Ghole Road Health Camp 2NA Dr. Homi J. BHospital (MaPublic Tertiary Yes 0 16 2 6 6 4000Yes 2
+Pune Kothrud - BaGujrath Colo 2NA Late JayabaiHospital (MaPublic Tertiary Yes 0 10 4 7 6 5000Yes 4
+Pune Hadapsar - MMundhwa 4NA Late SakharaHospital (MaPublic Tertiary Yes 0 8 2 6 5 3500Yes 1
+Pune Aundh - BanPashan Gao 2NA Late SahadeHospital (MaPublic Tertiary Yes 0 16 2 3 5 1800Yes 1
+Pune Bhawani PetBhawani Pet 5NA Late ChanduHospital (MaPublic Tertiary Yes 0 86 5 12 9 5500Yes 2
+Pune Wanowrie - Wanowrie 4NA Late NamedHospital (MaPublic Tertiary Yes 0 10 1 4 4 1900Yes 1
+Pune SangamwadYerawada 1NA BharatratnaHospital (MaPublic Tertiary Yes 0 180 4 18 10 8000Yes 2
+Pune Bhawani PetGuruwar Pet 5NA Late SavitribHospital (MaPublic Tertiary Yes 0 10 2 2 4 3500Yes 1
+Pune Kondhwa - YKondhwa 4NA Late MinataHospital (MaPublic Tertiary Yes 0 10 2 6 0 2600Yes 1
+Pune kasba - vishrGadikhana, 5NA Late Malti KaHospital (MaPublic Tertiary Yes 0 20 2 1 5 2500Yes 2
+Pune kasba - vishrMitramanda 5NA Rajmata JijaHospital (MaPublic Tertiary Yes 0 20 2 3 3 50Yes 1
+Pune Kondhwa - YBalaji Nagar 4NA Late KashinaHospital (MaPublic Tertiary Yes 0 20 2 2 3 1200Yes 1
+Pune SangamwadMaharashtr 1NA Chatrpati ShHospital (MaPublic Tertiary Yes 0 10 1 2 4 2000No 0
+Pune Bhawani PetSomwar Pet 5NA Kamla NehruHospital (GePublic Tertiary Yes 0 450 10 64 23 18000Yes 3
+Pune Dhole Patil RPune Station 1NA Dr. Naidu InHospital (InfPublic Tertiary Yes 0 200 4 7 13 4000Yes 3
+Pune Warje - KarvErandwane 3NA Late. TharkuDispensary (Public Primary Yes 0 0 1 0 1 1400No 0
+Pune Bhawani PetBhawani Pet 5NA Bai Bhikaji PDispensary (Public Primary Yes 0 0 1 0 1 1100No 0
+Pune Sinhagad RoDattawadi NA NA Late AnandibDispensary (Public Primary Yes 0 0 1 0 1 2100No 0
+Pune Bhawani PetGanjpeth 5NA Late Balaji RDispensary (Public Primary Yes 0 0 1 0 1 2500No 0
+Pune Warje - KarvHingne 3NA Late VijayabDispensary (Public Primary Yes 0 0 1 0 1 1100No 0
+Pune kasba - vishrMitramanda 5NA Hindu SamraDispensary (Public Primary Yes 0 0 1 0 1 5000No 0
+Pune Bhawani PetMangalwar P 5NA Late Dada SaDispensary (Public Primary Yes 0 0 1 0 1 1200No 0
+Pune NA Narayan PetNA NA Late KalawatDispensary (Public Primary Yes 0 0 1 0 1 2200No 0
+Pune Bhawani PetNana Peth NA NA Late Mama SDispensary (Public Primary Yes 0 0 1 0 1 1300No 0
+Pune NA Ravivar PethNA NA Hutatama BDispensary (Public Primary Yes 0 0 1 0 1 1200No 0
+Pune NA VishrantwadNA NA Siddharth DDispensary (Public Primary Yes 0 0 1 0 2 2900No 0
+Pune Sahakar NagSahakar NagNA NA Late ShivshaDispensary (Public Primary Yes 0 0 2 2 1 10000No 1
+Pune NA Shaniwar PeNA NA Late MukunDispensary (Public Primary Yes 0 0 1 0 2 1800No 0
+Pune NA PMC BhavanNA NA Late JangalraDispensary (Public Primary Yes 0 0 1 0 1 2800No 0
+Pune NA Aundh RoadNA NA Late BaburaDispensary (Public Primary Yes 0 0 1 0 1 2200No 0
+Pune NA Ganesh PethNA NA Late RohidasDispensary (Public Primary Yes 0 0 1 0 1 1100No 0
+Pune NA Kalyani NagaNA NA Late DamodDispensary (Public Primary Yes 0 0 1 0 2 2100No 1
+Pune NA Lohagaon NA NA Christ Rock EDispensary (Public Primary Yes 0 0 1 0 1 1100No 0
+Pune NA Maharshi NaNA NA Ga.Bha. InduDispensary (Public Primary Yes 0 0 1 0 1 2400No 0
+Pune NA Bhim nagarNA NA Rajashree ShDispensary (Public Primary Yes 0 0 1 0 1 1100No 0
+Pune NA Kelewadi NA NA Late SundarDispensary (Public Primary Yes 0 0 1 1 1 900No 0
+Pune NA Gandhi NagaNA NA Late LokshahDispensary (Public Primary Yes 0 0 1 0 2 1300No 0
+Pune NA Gadikhana, NA NA Dr. Kotnis HDispensary (Public Primary Yes 0 0 4 1 1 2500No 0
+Pune NA Koregaon PaNA NA Late Bapu SaDispensary (Public Primary Yes 0 0 1 0 1 1400No 0
+Pune NA Kalas NA NA Kalas DispenDispensary (Public Primary Yes 0 0 1 0 3 3000No 1
+Pune NA Dias Plot NA NA BharatratnaDispensary (Public Primary Yes 0 0 1 0 1 1800No 0
+Pune NA MohammadNA NA Late DashratDispensary (Public Primary Yes 0 0 1 0 1 1400No 0
+Pune Wanowrie - Kedari NagaNA NA Chatrapati SDispensary (Public Primary Yes 0 0 1 0 1 700No 1
+Pune NA Atul Nagar NA NA Late BartakkDispensary (Public Primary Yes 0 0 1 0 1 3000No 1
+Pune NA Janta vasahaNA NA Janta VasahDispensary (Public Primary Yes 0 0 1 0 1 800No 0
+Pune NA Upper BibweNA NA Yug Purush Dispensary (Public Primary Yes 0 0 1 0 1 2500No 0
+Pune Kothrud - BaGosavi WastNA NA Late Bindu MDispensary (Public Primary Yes 0 0 1 0 1 900No 0
+
+=====PAGE=====
+
+Pune Sinhagad RoVadgaon NA NA PMC VadagaDispensary (Public Primary Yes 0 0 1 0 1 2200No 0
+Pune Sahakar NagDhankawadNA NA Late VilasraoDispensary (Public Primary Yes 0 0 2 1 1 6800No 0
+Pune Warje - KarvRamnagar, WNA NA Late PruthakDispensary (Public Primary Yes 0 0 1 0 2 2100No 0
+Pune NA Somwar Peth NA Late KalawatDispensary (Public Primary Yes 0 0 1 0 1 1100No 0
+Pune Sahakar NagSukh Sagar NNA NA Ward No.76Dispensary (Public Primary Yes 0 0 1 0 1 2800No 0
+Pune NA Bibwewadi NA NA Shri. SadgurDispensary (Public Primary Yes 0 0 1 0 2 2100No 0
+Pune NA Guruwar PetNA NA Swatantrya Dispensary (Public Primary Yes 0 0 1 0 1 90No 0
+Pune Sinhagad RoDhayari NA NA Late MurlidhDispensary (Public Primary Yes 0 0 1 0 1 600No 0
+Pune SangamwadYerawada NA NA Swargiya Se Dispensary (Public Primary Yes 0 0 1 0 1 700No 0
+Pune Kondhwa - YKondhwa NA NA PMC DispenDispensary (Public Primary Yes 0 0 1 0 1 1800No 0
+Pune NA Upper IndiraNA NA Late PremchDispensary (Public Primary Yes 0 0 1 0 1 1200No 0
+Pune NA Sai nagar NA NA PMC DispenDispensary (Public Primary Yes 0 0 1 0 1 300No 0
+Pune NA WadgaonshNA NA Late Meena Dispensary (Public Primary Yes 0 0 1 0 1 3600No 1
+Pune NA Kharadi NA NA PMC DispenDispensary (Public Primary Yes 0 0 1 0 2 1500No 0
+Pune NA Mitha NagarNA NA Hazrat KhwaDispensary (Public Primary Yes 0 0 1 0 1 3900No 0
+Pune Kothrud - BaLaxmi NagarNA NA E - Health CeDispensary (Public Primary Yes 0 0 1 0 1NA No 0
+Pune Wanowrie - Ramtekdi 4NA E - Health CeDispensary (Public Primary Yes 0 0 1 0 1NA No 0
+Pune Aundh - BanBaner 2NA Smart Clinic,Dispensary (Public Primary Yes 0 0 1 0 1NA No 0
+Pune NA Narayan Peth NA ImmunizatioDispensary (Public Primary Yes 0 0 1 0 3 2200No 0
+Pune NA NA NA NA Old Firta DisDispensary (Public Primary Yes 0 0 1 0 1 900Yes 1
+Pune NA NA NA NA Navin Firta DDispensary (Public Primary Yes 0 0 1 0 1 400Yes 1
+Pune Kondhwa - YKatraj 4NA PMC Firta DDispensary (Public Primary Yes 0 0 1 0 1 1200Yes 1
+1156 116 171 192 181640 40
+PUNE MUNICIPAL CORPORATION, HEALTH LICENSE DEPARTMENT, LIST OF REGISTERED PRIVATE HOSPITALS /NURSING HOMES UPTO JAN-2019
+Sr.No. City Name zone Name/ward NameWard NumbFacility NamType Class (publicLevel (primePharmacy ANumber of Number of BNumber of DNumber OfNumber of Average MoAmbu- lanceCount of Ambu lance
+1Pune 2SHIVAJINAGN.A Mahrashtraspeciality private N.A. YES N.A. 98N.A. N.A. N.A. N.A. YES N.A.
+2Pune 2SHIVAJINAGN.A Sathe HospiMAT+GEN private N.A. N.A. N.A. 17N.A. N.A. N.A. N.A. N.A. N.A.
+3Pune 5KASBA-VISHN.A Dr. Tarabai LMATERNITYprivate N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+4Pune 5KASBA-VISHN.A Dr. ParanjpeMATERNITYprivate N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+5Pune 3WARJE-KARVN.A Nanal HospiMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+6Pune 5KASBA-VISHN.A Dr. DeshmuMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+7Pune 2SHIVAJINAGN.A Hrishikesh HGENERAL private N.A. YES N.A. 30N.A. N.A. N.A. N.A. N.A. N.A.
+8Pune 5KASBA-VISHN.A Colony NursMATERNITYprivate N.A. N.A. N.A. 100N.A. N.A. N.A. N.A. N.A. N.A.
+9Pune 5KASBA-VISHN.A Dr. PurandaMATERNITYprivate N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+10Pune 3WARJE-KARVN.A Lokmanya HMAT+GEN private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+11Pune 2SHIVAJINAGN.A Dr. Karve"s Hpediatric private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+12Pune 3SAHAKARNAN.A Yashshree MMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+13Pune 2SHIVAJINAGN.A Sushrut Hosortho. private N.A. YES N.A. 120N.A. N.A. N.A. N.A. YES N.A.
+14Pune 5KASBA-VISHN.A Harjeevan HMAT+GEN private N.A. YES N.A. 19N.A. N.A. N.A. N.A. YES N.A.
+15Pune 5KASBA-VISHN.A Manoj ClinicGENERAL private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+16Pune 2SHIVAJINAGN.A Sanjeevan SGENERAL private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+17Pune 3SINGHARD RN.A Nerlikars HoGENERAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+18Pune 1YERAWADA-N.A Katariya HosMAT+GEN private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+19Pune 1DHOLE-PATIN.A Dr. Todkar HMAT+GEN private N.A. N.A. N.A. 29N.A. N.A. N.A. N.A. N.A. N.A.
+20Pune 3SAHAKARNAN.A Marathe Hoortho. private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+21Pune 3SAHAKARNAN.A Dr. Purohit MMAT+GEN private N.A. N.A. N.A. 18N.A. N.A. N.A. N.A. N.A. N.A.
+22Pune 3WARJE-KARVN.A Dwidal NursMAT+GEN private N.A. N.A. N.A. 18N.A. N.A. N.A. N.A. N.A. N.A.
+23Pune 5BIBEWADI N.A Gultekdi NurMAT+GEN private N.A. N.A. N.A. 12N.A. N.A. N.A. N.A. N.A. N.A.
+24Pune 3SAHAKARNAN.A Sushrusha HMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+25Pune 5BIBEWADI N.A Poona AdvaMAT+GEN private N.A. N.A. N.A. 90N.A. N.A. N.A. N.A. N.A. N.A.
+26Pune 5BHAVANI PEN.A Aliance MunMAT+GEN private N.A. N.A. N.A. 33N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+27Pune 5BHAVANI PEN.A Sharada Clinortho. private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+28Pune 5KASBA-VISHN.A Anand NursiMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+29Pune 5KASBA-VISHN.A Sharada Clinpediatric private N.A. N.A. N.A. 100N.A. N.A. N.A. N.A. N.A. N.A.
+30Pune 3SAHAKARNAN.A ENT HospitaENT private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+31Pune 5KASBA-VISHN.A Surgical NurGENERAL private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+32Pune 5KASBA-VISHN.A Sutika Seva MATERNITYprivate N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+33Pune 5KASBA-VISHN.A Naik Orthoportho. private N.A. N.A. N.A. 40N.A. N.A. N.A. N.A. N.A. N.A.
+34Pune 4HADAPSAR-MN.A Ratnadeep GENERAL private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+35Pune 5BHAVANI PEN.A Kering Hosportho. private N.A. N.A. N.A. 17N.A. N.A. N.A. N.A. N.A. N.A.
+36Pune 5KASBA-VISHN.A Mahatma GGENERAL private N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+37Pune 5KASBA-VISHN.A Dr.PatankarMAT+GEN private N.A. YES N.A. 40N.A. N.A. N.A. N.A. N.A. N.A.
+38Pune 2SHIVAJINAGN.A Deshmukh HMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+39Pune 5KASBA-VISHN.A Jijamata HosMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+40Pune 2SHIVAJINAGN.A Mulanche Npediatric private N.A. N.A. N.A. 13N.A. N.A. N.A. N.A. N.A. N.A.
+41Pune 2SHIVAJINAGN.A Shreeyash HGENERAL private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+42Pune 5BIBEWADI N.A Yashraj NursGENERAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+43Pune 5KASBA-VISHN.A Wagdarikar MAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+44Pune 3WARJE-KARVN.A Vartak HealtMAT+GEN private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+45Pune 3WARJE-KARVN.A Madhavrao speciality private N.A. YES N.A. 50N.A. N.A. N.A. N.A. YES N.A.
+46Pune 5KASBA-VISHN.A Anand MateMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+47Pune 5KASBA-VISHN.A Gokhale Hosortho. private N.A. N.A. N.A. 11N.A. N.A. N.A. N.A. N.A. N.A.
+48Pune 2KOTHRUD-BN.A Suyash HospMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+49Pune 3SAHAKARNAN.A Pooja NursinGENERAL private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+50Pune 5KASBA-VISHN.A Dr. Ranade HMATERNITYprivate N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+51Pune 3SAHAKARNAN.A Asha NursinGENERAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+52Pune 5KASBA-VISHN.A Lathi HospitMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+53Pune 1DHOLE-PATIN.A Kalekar HospMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+54Pune 5KASBA-VISHN.A Godbole HoGENERAL private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+55Pune 1DHOLE-PATIN.A Matruseva HMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+56Pune 4WANADI-RAN.A Shanta ClinicMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+57Pune 3WARJE-KARVN.A Nachiket HoGENERAL private N.A. N.A. N.A. 14N.A. N.A. N.A. N.A. N.A. N.A.
+58Pune 5KASBA-VISHN.A Surya Hospispeciality private N.A. YES N.A. 71N.A. N.A. N.A. N.A. YES N.A.
+59Pune 5KASBA-VISHN.A Kelkar Pediapediatric private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+60Pune 3WARJE-KARVN.A Dhodu Mamspeciality private N.A. YES N.A. 100N.A. N.A. N.A. N.A. YES N.A.
+61Pune 2SHIVAJINAGN.A Sancheti Insortho. private N.A. YES N.A. 100N.A. N.A. N.A. N.A. YES N.A.
+62Pune 2SHIVAJINAGN.A Bapat HospiMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+63Pune 5KASBA-VISHN.A Shintre HospMATERNITYprivate N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+64Pune 5KASBA-VISHN.A Nursing HomMAT+GEN private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+65Pune 2KOTHRUD-BN.A DhanwantarMAT+ GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+66Pune 1YERAWADA-N.A Vinayak HosMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+67Pune 5KASBA-VISHN.A Amey NursinMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+68Pune 5KASBA-VISHN.A Poona Hospspeciality private N.A. YES N.A. 300N.A. N.A. N.A. N.A. YES N.A.
+69Pune 2SHIVAJINAGN.A Deodhar EyeOPTHALMOprivate N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+70Pune 2KOTHRUD-BN.A Devyani Hosspeciality private N.A. N.A. N.A. 14N.A. N.A. N.A. N.A. N.A. N.A.
+71Pune 3WARJE-KARVN.A Niramay NurGENERAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+72Pune 5KASBA-VISHN.A Dr. Khurd MMATERNITYprivate N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+73Pune 4HADAPSAR-MN.A Sanjeevani NMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+74Pune 1YERAWADA-N.A Mamata MaMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+75Pune 2KOTHRUD-BN.A Maher CLINIMAT+ GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+76Pune 1DHOLE-PATIN.A Jehangir Hosspeciality private N.A. YES N.A. 335N.A. N.A. N.A. N.A. YES N.A.
+77Pune 2KOTHRUD-BN.A Phadnis HosMATERNITYprivate N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+78Pune 2SHIVAJINAGN.A Deendayal Mspeciality private N.A. YES N.A. 48N.A. N.A. N.A. N.A. YES N.A.
+79Pune 3WARJE-KARVN.A Sahwas HosGENERAL private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+80Pune 1YERAWADA-N.A Komal NursMAT+GEN private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+81Pune 5KASBA-VISHN.A Asha Kiran HMAT+GEN private N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+82Pune 5SAHAKARNAN.A Kothari Hosportho. private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+83Pune 5BHAVANI PEN.A Bora NursingMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+84Pune 2SHIVAJINAGN.A Suraj HospitGENERAL private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+85Pune 2SHIVAJINAGN.A Suman PolyMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+86Pune 4HADAPSAR-MN.A Tupe HospitGENERAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+87Pune 1DHOLE-PATIN.A Sadhu Vaswspeciality private N.A. YES N.A. 369N.A. N.A. N.A. N.A. YES N.A.
+88Pune 1DHOLE-PATIN.A N.M.WadiyaCARDIOLOGprivate N.A. YES N.A. 57N.A. N.A. N.A. N.A. YES N.A.
+89Pune 2SHIVAJINAGN.A Sardesai HosENT private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+90Pune 4HADAPSAR-MN.A Dr. Vaidya HGENERAL private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+91Pune 2SHIVAJINAGN.A Dabake MatMAT+ GEN private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+92Pune 2SHIVAJINAGN.A Krishna Hosspeciality private N.A. YES N.A. 40N.A. N.A. N.A. N.A. YES N.A.
+93Pune 2SHIVAJINAGN.A Nursing HomGENERAL private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+94Pune 2SHIVAJINAGN.A Ghaisas ENTENT private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+95Pune 5KASBA-VISHN.A Sarswati VilaOPTHALMOprivate N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+96Pune 5BIBEWADI N.A Rukhmini HoMAT+GEN private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+97Pune 5BIBEWADI N.A Dr. KhanadeMATERNITYprivate N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+98Pune 2SHIVAJINAGN.A Swanand MMAT+GEN private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+99Pune 3WARJE-KARVN.A Childrens Hopediatric private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+100Pune 2SHIVAJINAGN.A Om HospitaGENERAL private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+101Pune 3SAHAKARNAN.A Mahajan NuMAT+ GENprivate N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+102Pune 2SHIVAJINAGN.A Sant Clinic GMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+103Pune 2KOTHRUD-BN.A Rode HospitMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+104Pune 3SINGHARD RN.A Potdar MateMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+105Pune 3SAHAKARNAN.A Zanwar Eye OPTHALMOprivate N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+106Pune 3SAHAKARNAN.A Chinmay NuMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+107Pune 3WARJE-KARVN.A Shreyas MatMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+108Pune 2KOTHRUD-BN.A Marathe NuMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+109Pune 2SHIVAJINAGN.A Gupte hospiMATERNITYprivate N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+110Pune 4HADAPSAR-MN.A Sadhana HoMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+111Pune 5BIBEWADI N.A Kamal NursiMAT+GEN private N.A. N.A. N.A. 19N.A. N.A. N.A. N.A. N.A. N.A.
+112Pune 5BIBEWADI N.A Joshi HospitMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+113Pune 5KASBA-VISHN.A Akshay NursMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+114Pune 4WANADI-RAN.A Chaitanya NGENERAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+115Pune 2SHIVAJINAGN.A Maharashtrspeciality private N.A. YES N.A. 102N.A. N.A. N.A. N.A. YES N.A.
+116Pune 2KOTHRUD-BN.A Kamal NetraOPTHALMOprivate N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+117Pune 4HADAPSAR-MN.A Deodhar NuGENERAL private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+118Pune 4HADAPSAR-MN.A Deodhar NuMAT+GEN private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+119Pune 2KOTHRUD-BN.A Sushrut NarMAT+GEN private N.A. N.A. N.A. 11N.A. N.A. N.A. N.A. N.A. N.A.
+120Pune 5BIBEWADI N.A Anand HospGENERAL private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+121Pune 5KASBA-VISHN.A Bhide Hospipediatric private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+122Pune 1NAGAR ROAN.A Krushna HosMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+123Pune 3WARJE-KARVN.A Agarwal NurGENERAL private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+124Pune 3WARJE-KARVN.A Ashwini NurMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+125Pune 4HADAPSAR-MN.A Manu Eye HOPTHALMOprivate N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+126Pune 3WARJE-KARVN.A Shri. P.P.LokGENERAL private N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+127Pune 3SAHAKARNAN.A Shraddha HoGENERAL private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+128Pune 2AUNDH-BANN.A Kotbagi HosMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+129Pune 4HADAPSAR-MN.A Dr. GaikwadMAT+GEN private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+130Pune 2SHIVAJINAGN.A Kushte NursMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+131Pune 1NAGAR ROAN.A Shri HospitaMAT+GEN private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+132Pune 3SAHAKARNAN.A Suman SargGENERAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+133Pune 5BIBEWADI N.A Kale HospitaMAT+GEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+134Pune 4HADAPSAR-MN.A DhanwantarGENERAL private N.A. N.A. N.A. 12N.A. N.A. N.A. N.A. N.A. N.A.
+135Pune 1DHOLE-PATIN.A Shaikh HospMATERNITYprivate N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+136Pune 5BIBEWADI N.A Dr. Purohit NMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+137Pune 1NAGAR ROAN.A Dr. Nenes HoGENERAL private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+138Pune 3SINGHARD RN.A Vastalya NurMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+139Pune 2SHIVAJINAGN.A Deep Eye ClOPTHALMOprivate N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+140Pune 5KASBA-VISHN.A Yogesh Hosportho. private N.A. N.A. N.A. 11N.A. N.A. N.A. N.A. N.A. N.A.
+141Pune 2AUNDH-BANN.A Shreyash MMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+142Pune 3WARJE-KARVN.A Omkar NursMATERNITYprivate N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+143Pune 2SHIVAJINAGN.A Walvekar HoMATERNITYprivate N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+144Pune 2SHIVAJINAGN.A Kelkar HospOPTHALMOprivate N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+145Pune 2AUNDH-BANN.A Latkar HospGENERAL private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+146Pune 5BIBEWADI N.A Siddharth HMAT+GEN private N.A. N.A. N.A. 23N.A. N.A. N.A. N.A. N.A. N.A.
+147Pune 5BIBEWADI N.A Shri J. HospiMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+148Pune 4WANADI-RAN.A Orthopedic ortho. private N.A. N.A. N.A. 14N.A. N.A. N.A. N.A. N.A. N.A.
+149Pune 2SHIVAJINAGN.A Dr. WachasuENT private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+150Pune 1NAGAR ROAN.A PETELS HOSGENERAL private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+151Pune 2KOTHRUD-BN.A Indira NursinMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+152Pune 2KOTHRUD-BN.A Dr. Sabane PMATERNITYprivate N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+153Pune 3SINGHARD RN.A Anup HospitGENERAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+154Pune 2SHIVAJINAGN.A Kelkar NursiOPTHALMOprivate N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+155Pune 4HADAPSAR-MN.A Nirmal MemGENERAL private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+156Pune 5KASBA-VISHN.A Umarji HospMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+157Pune 3SAHAKARNAN.A Bhave NursiGENERAL private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+158Pune 1YERAWADA-N.A Mathura HoMAT+GEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+159Pune 3SAHAKARNAN.A Date HospitaMAT+GEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+160Pune 2SHIVAJINAGN.A Phadke HosMAT+GEN private N.A. N.A. N.A. 30N.A. N.A. N.A. N.A. N.A. N.A.
+161Pune 4HADAPSAR-MN.A Remedy HosGENERAL private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+162Pune 4KONDHWA-YN.A Purunanda SGENERAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+163Pune 4HADAPSAR-MN.A Navjeevan HGENERAL private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+164Pune 5BIBEWADI N.A Parasnis HosMATERNITYprivate N.A. N.A. N.A. 24N.A. N.A. N.A. N.A. N.A. N.A.
+165Pune 3WARJE-KARVN.A Aarogya SevUROLOGY private N.A. N.A. N.A. 35N.A. N.A. N.A. N.A. N.A. N.A.
+166Pune 5KASBA-VISHN.A Gandhi AccidGENERAL+ Oprivate N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+167Pune 4HADAPSAR-MN.A Gaikwad HoGENRAL private N.A. N.A. N.A. 11N.A. N.A. N.A. N.A. N.A. N.A.
+168Pune 1NAGAR ROAN.A Shushrut HoGENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+169Pune 2SHIVAJINAGN.A Sakhi Clinic GENRAL private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+170Pune 2KOTHRUD-BN.A Sarpotdar EyGENRAL private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+171Pune 3WARJE-KARVN.A Akshay HospGENRAL private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+172Pune 2KOTHRUD-BN.A Kulkarni EndGENRAL private N.A. N.A. N.A. 21N.A. N.A. N.A. N.A. N.A. N.A.
+173Pune 3WARJE-KARVN.A Srujan MateMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+174Pune 2SHIVAJINAGN.A Joglekar HosMAT+GEN private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+175Pune 5BIBEWADI N.A Karne Hospiortho. private N.A. N.A. N.A. 23N.A. N.A. N.A. N.A. N.A. N.A.
+176Pune 3SAHAKARNAN.A Dr. Pai HospGENRAL private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+177Pune 2SHIVAJINAGN.A Pramodini UMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+178Pune 3SAHAKARNAN.A Siddhant MaMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+179Pune 5BIBEWADI N.A Dr. TekwadeOPTHALMOprivate N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+180Pune 5KASBA-VISHN.A Date HospitaMAT+GEN private N.A. N.A. N.A. 14N.A. N.A. N.A. N.A. N.A. N.A.
+181Pune 5BHAVANI PEN.A Swyam CliniMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+182Pune 5KASBA-VISHN.A Kulkarni HosMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+183Pune 2KOTHRUD-BN.A SuryaprabhaMAT+GEN private N.A. N.A. N.A. 11N.A. N.A. N.A. N.A. N.A. N.A.
+184Pune 5KASBA-VISHN.A Chandak HoGENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+185Pune 3SAHAKARNAN.A Dr. PatwardMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+186Pune 1YERAWADA-N.A Dr. Talesara GENRAL private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+187Pune 2KOTHRUD-BN.A Anand MediMAT+GEN private N.A. N.A. N.A. 40N.A. N.A. N.A. N.A. N.A. N.A.
+188Pune 4KONDHWA-YN.A Satyanand HMAT+GEN private N.A. N.A. N.A. 36N.A. N.A. N.A. N.A. N.A. N.A.
+189Pune 5KASBA-VISHN.A Aashtang AyGENRAL private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+190Pune 1YERAWADA-N.A Vaibhav GenGENRAL private N.A. N.A. N.A. 13N.A. N.A. N.A. N.A. N.A. N.A.
+191Pune 4KONDHWA-YN.A Dr. Telang HMATERNITYprivate N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+192Pune 3SAHAKARNAN.A Mother HomMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+193Pune 3WARJE-KARVN.A Vivekanand MAT+GEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+194Pune 5BIBEWADI N.A Dr. Bhagli Clortho. private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+195Pune 5BIBEWADI N.A Dr. Bhagli NuGENRAL private N.A. N.A. N.A. 12N.A. N.A. N.A. N.A. N.A. N.A.
+196Pune 3SAHAKARNAN.A Shatau HospMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+197Pune 1NAGAR ROAN.A Niramay HosMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+198Pune 3WARJE-KARVN.A Sneha ENT HENT private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+199Pune 3WARJE-KARVN.A Sayali NursinMATERNITYprivate N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+200Pune 3SINGHARD RN.A Kamla Devi MMAT+GEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+201Pune 4KONDHWA-YN.A Vimal NursinMAT+GEN private N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+202Pune 4KONDHWA-YN.A Pawar Multispeciality private N.A. YES N.A. 53N.A. N.A. N.A. N.A. YES N.A.
+203Pune 3SINGHARD RN.A Madhukar GMAT+GEN private N.A. N.A. N.A. 24N.A. N.A. N.A. N.A. N.A. N.A.
+204Pune 1DHOLE-PATIN.A Mulye HospGENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+205Pune 5BHAVANI PEN.A Todkar HospMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+206Pune 5KASBA-VISHN.A Parvati NetrOPTHALMOprivate N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+207Pune 3SAHAKARNAN.A Yashwant HoMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+208Pune 2KOTHRUD-BN.A Suyash HospMAT+GEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+209Pune 2KOTHRUD-BN.A Kamat ClinicGENERAL private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+210Pune 3SINGHARD RN.A Jagtap HospMAT+GEN private N.A. YES N.A. 38N.A. N.A. N.A. N.A. YES N.A.
+211Pune 5BHAVANI PEN.A Manohar PrMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+212Pune 1DHOLE-PATIN.A Modern ENTENT private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+213Pune 2SHIVAJINAGN.A Gadkari Eye OPTHALMOprivate N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+214Pune 2SHIVAJINAGN.A Dhadfale NuGENRAL private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+215Pune 5KASBA-VISHN.A Dhruvis ClinGENRAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+216Pune 3WARJE-KARVN.A Joshi MaternMATERNITYprivate N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+217Pune 3SINGHARD RN.A Bhandari MaMAT+GEN private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+218Pune 3SINGHARD RN.A Adate GenerMAT+GEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+219Pune 2KOTHRUD-BN.A Sathe MaterMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+220Pune 5KASBA-VISHN.A Deshmukh NMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+221Pune 4WANADI-RAN.A Kamal NursiMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+222Pune 2SHIVAJINAGN.A Prakash EyeOPTHALMOprivate N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+223Pune 3WARJE-KARVN.A Sanjeevani HMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+224Pune 1NAGAR ROAN.A ENT & Eyes HOPTHALMOprivate N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+225Pune 1NAGAR ROAN.A Aawari HospMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+226Pune 2KOTHRUD-BN.A Kidny & DialUROLOGY private N.A. N.A. N.A. 12N.A. N.A. N.A. N.A. N.A. N.A.
+227Pune 3SINGHARD RN.A Sham NursinMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+228Pune 4HADAPSAR-MN.A DharmadhikMAT+GEN private N.A. N.A. N.A. 12N.A. N.A. N.A. N.A. N.A. N.A.
+229Pune 5KASBA-VISHN.A Eye HospitalOPTHALMOprivate N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+230Pune 5BHAVANI PEN.A K.E.M. Hospspeciality private N.A. YES N.A. 568N.A. N.A. N.A. N.A. YES N.A.
+231Pune 2KOTHRUD-BN.A vatsal HospiGENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+232Pune 4HADAPSAR-MN.A Samarth HoGENERAL private N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+233Pune 4KONDHWA-YN.A Shri Sai SnehMAT+GEN private N.A. N.A. N.A. 31N.A. N.A. N.A. N.A. N.A. N.A.
+234Pune 4HADAPSAR-MN.A Maher NursMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+235Pune 5KASBA-VISHN.A N.M.Wadia speciality private N.A. N.A. N.A. 70N.A. N.A. N.A. N.A. N.A. N.A.
+236Pune 3SAHAKARNAN.A Chaitanya NMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+237Pune 1YERAWADA-N.A Belsare ENT ENT private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+238Pune 4HADAPSAR-MN.A Bhalerao PraMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+239Pune 5KASBA-VISHN.A Dr. S.D.PatilOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+240Pune 2KOTHRUD-BN.A Suvidha NurMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+241Pune 1DHOLE-PATIN.A Kumbhare HMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+242Pune 2KOTHRUD-BN.A Kurtkoti NurMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+243Pune 5BIBEWADI N.A Dr. KashyapMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+244Pune 3SAHAKARNAN.A Purohit HosMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+245Pune 1DHOLE-PATIN.A Panchsheel MAT+GEN private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+246Pune 3SAHAKARNAN.A Paras NursinMAT+GEN private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+247Pune 3SAHAKARNAN.A Dr. Parkhi NMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+248Pune 2KOTHRUD-BN.A Vyanketesh MAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+249Pune 1DHOLE-PATIN.A Modern HosGENRAL private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+250Pune 4KONDHWA-YN.A G.M.BabubhMAT+GEN private N.A. N.A. N.A. 14N.A. N.A. N.A. N.A. N.A. N.A.
+251Pune 5BIBEWADI N.A Ranka Medispeciality private N.A. YES N.A. 101N.A. N.A. N.A. N.A. N.A. N.A.
+252Pune 1NAGAR ROAN.A Salunke HosMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+253Pune 2AUNDH-BANN.A Sanjeev MatMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+254Pune 1NAGAR ROAN.A Kedarnath NMAT+GEN private N.A. N.A. N.A. 24N.A. N.A. N.A. N.A. N.A. N.A.
+255Pune 1DHOLE-PATIN.A Kirad HospitGENRAL private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+256Pune 2AUNDH-BANN.A Jeevan DeepMAT+GEN private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+257Pune 1YERAWADA-N.A Shri SamrathMATERNITYprivate N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+258Pune 4HADAPSAR-MN.A PBMAS H.V.OPTHLM private N.A. N.A. N.A. 95N.A. N.A. N.A. N.A. N.A. N.A.
+259Pune 5KASBA-VISHN.A PrabhudesaOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+260Pune 3WARJE-KARVN.A Bhagirathi Cpediatric private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+261Pune 1NAGAR ROAN.A Inam HospitMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+262Pune 5KASBA-VISHN.A Dr. Gujrathi MAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+263Pune 4HADAPSAR-MN.A Usha Kiran HMAT+GEN private N.A. N.A. N.A. 28N.A. N.A. N.A. N.A. N.A. N.A.
+264Pune 3SINGHARD RN.A Sadguru NurMAT+GEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+265Pune 3WARJE-KARVN.A Patil HospitaMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+266Pune 2SHIVAJINAGN.A Family PlannGENERAL private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+267Pune 3SINGHARD RN.A M/s. PrachitGENRAL private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+268Pune 3WARJE-KARVN.A Deenannathspeciality private N.A. YES N.A. 812N.A. N.A. N.A. N.A. YES N.A.
+269Pune 2KOTHRUD-BN.A Girija NursinMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+270Pune 4WANADI-RAN.A Anusaya HoMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+271Pune 3SINGHARD RN.A Yashwant HoMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+272Pune 5KASBA-VISHN.A Chinmay NuMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+273Pune 2KOTHRUD-BN.A Bakshi HospMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+274Pune 3WARJE-KARVN.A Gayatri HospMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+275Pune 2KOTHRUD-BN.A Ashwini NurMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+276Pune 1YERAWADA-N.A Dr. Konkar NMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+277Pune 4HADAPSAR-MN.A Nande HospGENRAL private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+278Pune 2AUNDH-BANN.A Ajinkya NursMAT+GEN private N.A. N.A. N.A. 12N.A. N.A. N.A. N.A. N.A. N.A.
+279Pune 2SHIVAJINAGN.A Pandit ClinicGENRAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+280Pune 4HADAPSAR-MN.A Alatkar HospMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+281Pune 4KONDHWA-YN.A Wankhede HMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+282Pune 1YERAWADA-N.A Shah Accideortho. private N.A. N.A. N.A. 40N.A. N.A. N.A. N.A. N.A. N.A.
+283Pune 2AUNDH-BANN.A Life Line HosMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+284Pune 5BIBEWADI N.A Sangam HosMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+285Pune 5KASBA-VISHN.A Children HosMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+286Pune 2SHIVAJINAGN.A Bidkar NursiGENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+287Pune 3SINGHARD RN.A Patil HospitaGENERAL private N.A. N.A. N.A. 45N.A. N.A. N.A. N.A. N.A. N.A.
+288Pune 3WARJE-KARVN.A Padalkar Pedpediatric private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+289Pune 1DHOLE-PATIN.A Todmal NursMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+290Pune 2AUNDH-BANN.A Yashoda NuMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+291Pune 5BIBEWADI N.A Harsh HospiGENRAL private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+292Pune 2SHIVAJINAGN.A Polyclinic & GENRAL private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+293Pune 2AUNDH-BANN.A Medipoint Hspeciality private N.A. YES N.A. 102N.A. N.A. N.A. N.A. N.A. N.A.
+294Pune 1YERAWADA-N.A Kasturba Spspeciality private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+295Pune 4BIBEWADI N.A Mother CareGENRAL private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+296Pune 1NAGAR ROAN.A Dharma Ortortho. private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+297Pune 1DHOLE-PATIN.A Badve MateMATERNITYprivate N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+298Pune 5KASBA-VISHN.A Niranjan NuMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+299Pune 3WARJE-KARVN.A Kulkarni HosGENRAL private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+300Pune 1NAGAR ROAN.A Bumb NursinMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+301Pune 3WARJE-KARVN.A Mantri HospGENRAL private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+302Pune 2SHIVAJINAGN.A Nayan Jyot EGENRAL private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+303Pune 1YERAWADA-N.A Amit HospitaGENRAL private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+304Pune 3WARJE-KARVN.A Pramila CareGENRAL private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+305Pune 5KASBA-VISHN.A Shahade HoGENRAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+306Pune 3SINGHARD RN.A Trimurti HosMAT+GEN private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+307Pune 1NAGAR ROAN.A Aadarsh NurMATERNITYprivate N.A. N.A. N.A. 12N.A. N.A. N.A. N.A. N.A. N.A.
+308Pune 3KOTHRUD-BN.A Senses ENT HENT private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+309Pune 1NAGAR ROAN.A Agarwal MatMAT+GEN private N.A. N.A. N.A. 17N.A. N.A. N.A. N.A. N.A. N.A.
+310Pune 4KONDHWA-YN.A Nobal HospiMAT+GEN private N.A. YES N.A. 8N.A. N.A. N.A. N.A. YES N.A.
+311Pune 1NAGAR ROAN.A Rakshak HosGENRAL private N.A. YES N.A. 60N.A. N.A. N.A. N.A. N.A. N.A.
+312Pune 3SAHAKARNAN.A Chaitanya HMAT+GEN private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+313Pune 2AUNDH-BANN.A Surya NetralOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+314Pune 5BHAVANI PEN.A Vimal HospitMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+315Pune 3SINGHARD RN.A Chaitanya HGENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+316Pune 2AUNDH-BANN.A Dr. Sarode NGENRAL private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+317Pune 4HADAPSAR-MN.A Birajdar NurMATERNITYprivate N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+318Pune 2SHIVAJINAGN.A Sandip WagOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+319Pune 2SHIVAJINAGN.A C.D.C. & CenGENRAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+320Pune 3SAHAKARNAN.A Shri SainathMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+321Pune 3WA N.A Eye Care CenOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+322Pune 4HADAPSAR-MN.A Sanjeevani NMAT+GEN private N.A. N.A. N.A. 30N.A. N.A. N.A. N.A. N.A. N.A.
+323Pune 1YERAWADA-N.A Sirin HospitMAT+GEN private N.A. N.A. N.A. 26N.A. N.A. N.A. N.A. N.A. N.A.
+324Pune 4HADAPSAR-MN.A Sunita NursiMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+325Pune 5KASBA-VISHN.A Day Care Orortho. private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+326Pune 2KOTHRUD-BN.A Prakash NurGENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+327Pune 3SAHAKARNAN.A Disha NursinGENRAL private N.A. N.A. N.A. 11N.A. N.A. N.A. N.A. N.A. N.A.
+328Pune 3WARJE-KARVN.A Chaitanya HMAT+GEN private N.A. N.A. N.A. 18N.A. N.A. N.A. N.A. N.A. N.A.
+329Pune 3SINGHARD RN.A Capital PolycGENRAL private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+330Pune 2SHIVAJINAGN.A Kaluskar HoMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+331Pune 1DHOLE-PATIN.A Shri SamrathGENRAL private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+332Pune 2KOTHRUD-BN.A Borse NursinMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+333Pune 4HADAPSAR-MN.A Vaibhavi HoMAT+GEN private N.A. N.A. N.A. 30N.A. N.A. N.A. N.A. N.A. N.A.
+334Pune 4KONDHWA-YN.A Unity Orthoortho. private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+335Pune 1NAGAR ROAN.A High-Line HoGENRAL private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+336Pune 2KOTHRUD-BN.A Machve HosMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+337Pune 5BIBEWADI N.A Mehta NursMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+338Pune 1DHOLE-PATIN.A Ganga NursiMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+339Pune 2SHIVAJINAGN.A Konkan Mitrspeciality private N.A. YES N.A. 202N.A. N.A. N.A. N.A. YES N.A.
+340Pune 2SHIVAJINAGN.A Paranjpe EyGENRAL private N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+341Pune 2KOTHRUD-BN.A Sindhu NursGENRAL private N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+342Pune 1YERAWADA-N.A Sai nursing HMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+343Pune 3SINGHARD RN.A Ashirwad HoMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+344Pune 2SHIVAJINAGN.A Accurate DiaMAT+GEN private N.A. N.A. N.A. 40N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+345Pune 2KOTHRUD-BN.A Suyash NursMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+346Pune 1NAGAR ROAN.A Shri Datta HGENRAL private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+347Pune 2AUNDH-BANN.A Divya ClinicMAT+GEN private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+348Pune 3SINGHARD RN.A Gurukrupa MMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+349Pune 5BIBEWADI N.A Dugad HospMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+350Pune 3SAHAKARNAN.A Bharti Hospispeciality private N.A. YES N.A. 831N.A. N.A. N.A. N.A. YES N.A.
+351Pune 1NAGAR ROAN.A Nikhil polyclMAT+GEN private N.A. N.A. N.A. 12N.A. N.A. N.A. N.A. N.A. N.A.
+352Pune 1YERAWADA-N.A Anand eye cOPTHLM private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+353Pune 1SAHAKARNAN.A Shri SainathGENRAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+354Pune 4KONDHWA-YN.A Aadarsh HosMAT+GEN private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+355Pune 2AUNDH-BANN.A Parmar HospMAT+GEN private N.A. N.A. N.A. 22N.A. N.A. N.A. N.A. N.A. N.A.
+356Pune 3SAHAKARNAN.A Shrisai PrasaGENRAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+357Pune 4HADAPSAR-MN.A Londhe HosMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+358Pune 5BIBEWADI N.A Chintamani GENRAL private N.A. YES N.A. 44N.A. N.A. N.A. N.A. N.A. N.A.
+359Pune 1YERAWADA-N.A Rutu AnandMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+360Pune 4KONDHWA-YN.A Yashraj NursMAT+GEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+361Pune 5KASBA-VISHN.A Bidaye HospMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+362Pune 3SINGHARD RN.A Mankar childpediatric private N.A. N.A. N.A. 12N.A. N.A. N.A. N.A. N.A. N.A.
+363Pune 2SHIVAJINAGN.A Deccan CentGENRAL private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+364Pune 3SAHAKARNAN.A anand hospGENRAL private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+365Pune 1DHOLE-PATIN.A Dr. Gogate eOPTHLM private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+366Pune 2KOTHRUD-BN.A vinayak netrOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+367Pune 5BHAVANI PEN.A City hospitaMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+368Pune 1NAGAR ROAN.A Dr. jadhav eOPTHLM private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+369Pune 2SHIVAJINAGN.A khare eye inOPTHLM private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+370Pune 2KOTHRUD-BN.A sahyadri hosspeciality private N.A. YES N.A. 30N.A. N.A. N.A. N.A. YES N.A.
+371Pune 5BIBEWADI N.A Dr. bande hoMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+372Pune 2SHIVAJINAGN.A prashant hoMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+373Pune 2KOTHRUD-BN.A sunny nursiMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+374Pune 1YERAWADA-N.A saideep eye OPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+375Pune 5BIBEWADI N.A Trimal HospMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+376Pune 5KASBA-VISHN.A dr. pabalkarMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+377Pune 4WANADI-RAN.A vatsalya chipediatric private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+378Pune 2AUNDH-BANN.A Healthplus nMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+379Pune 1NAGAR ROAN.A Shraddha HoMATERNITYprivate N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+380Pune 2SHIVAJINAGN.A pratibha nurGENRAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+381Pune 1DHOLE-PATIN.A Mantri HospGENRAL private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+382Pune 4HADAPSAR-MN.A Nobel Hospspeciality private N.A. YES N.A. 250N.A. N.A. N.A. N.A. YES N.A.
+383Pune 5KASBA-VISHN.A chavan nursMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+384Pune 2SHIVAJINAGN.A punrvasu chAURVEDIC private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+385Pune 5BIBEWADI N.A suraj hospitGENRAL private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+386Pune 2KOTHRUD-BN.A shashwat heMAT+GEN private N.A. YES N.A. 56N.A. N.A. N.A. N.A. YES N.A.
+387Pune 3WARJE-KARVN.A Anand hospMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+388Pune 1NAGAR ROAN.A k.k. hospitalGENRAL private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+389Pune 1DHOLE-PATIN.A amrut hospiGENRAL private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+390Pune 4HADAPSAR-MN.A sane guruji aMAT+GEN private N.A. YES N.A. 250N.A. N.A. N.A. N.A. YES N.A.
+391Pune 1YERAWADA-N.A shushurt muMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+392Pune 1DHOLE-PATIN.A kumbhare hGENRAL private N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+393Pune 3SAHAKARNAN.A yashwant eyOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+394Pune 3SAHAKARNAN.A sapna clinicGENRAL private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+395Pune 5BIBEWADI N.A chandralok hMAT+GEN private N.A. N.A. N.A. 18N.A. N.A. N.A. N.A. N.A. N.A.
+396Pune 5KONDHWA-YN.A The eye founOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+397Pune 2SHIVAJINAGN.A Oyster & peMATERNITYprivate N.A. YES N.A. 107N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+398Pune 4WANADI-RAN.A Ayodhya chaGENRAL private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+399Pune 5BHAVANI PEN.A indian red crGENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+400Pune 5KASBA-VISHN.A RamkrishnaGENRAL private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+401Pune 2SHIVAJINAGN.A center for joortho. private N.A. YES N.A. 54N.A. N.A. N.A. N.A. YES N.A.
+402Pune 2SHIVAJINAGN.A Rakhi nursinMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+403Pune 1DHOLE-PATIN.A Samarth HoMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+404Pune 3SAHAKARNAN.A Mohan ent cENT private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+405Pune 2KOTHRUD-BN.A medileser - vOPTHLM private N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+406Pune 5BIBEWADI N.A Rahi health cGENRAL private N.A. N.A. N.A. 12N.A. N.A. N.A. N.A. N.A. N.A.
+407Pune 5BIBEWADI N.A sahydri hospspeciality private N.A. YES N.A. 37N.A. N.A. N.A. N.A. YES N.A.
+408Pune 2AUNDH-BANN.A ManswardhGENRAL private N.A. N.A. N.A. 40N.A. N.A. N.A. N.A. N.A. N.A.
+409Pune 4HADAPSAR-MN.A varadvinayaGENRAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+410Pune 5BIBEWADI N.A shri balaji eyOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+411Pune 5BHAVANI PEN.A DhanwantarGENRAL private N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+412Pune 5BIBEWADI N.A yashashree MATERNITYprivate N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+413Pune 5BHAVANI PEN.A Meera hospGENRAL private N.A. N.A. N.A. 50N.A. N.A. N.A. N.A. N.A. N.A.
+414Pune 5BIBEWADI N.A Vinayak HosGENRAL private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+415Pune 4WANADI-RAN.A inamdar hosspeciality private N.A. YES N.A. 46N.A. N.A. N.A. N.A. YES N.A.
+416Pune 1DHOLE-PATIN.A Bliz fertility cMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+417Pune 4HADAPSAR-MN.A aabane hospGENRAL private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+418Pune 4WANADI-RAN.A aakankashaOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+419Pune 5BIBEWADI N.A Dr. Sada muMAT+GEN private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+420Pune 3WARJE-KARVN.A Lata Mangesspeciality private N.A. YES N.A. 45N.A. N.A. N.A. N.A. YES N.A.
+421Pune 3SAHAKARNAN.A Apurva pancAURVEDIC private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+422Pune 3SAHAKARNAN.A shotri nursinGENRAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+423Pune 4KONDHWA-YN.A prathmesh AGENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+424Pune 5KASBA-VISHN.A s.p.deshpanOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+425Pune 2AUNDH-BANN.A om hopital MAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+426Pune 5KASBA-VISHN.A Dr. chitale enENT private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+427Pune 3SINGHARD RN.A omkar hospGENRAL private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+428Pune 1NAGAR ROAN.A ganga materMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+429Pune 2AUNDH-BANN.A Renu hospitGENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+430Pune 2SHIVAJINAGN.A Oyster & peGENRAL private N.A. YES N.A. 104N.A. N.A. N.A. N.A. N.A. N.A.
+431Pune 5BIBEWADI N.A Gujar childrepediatric private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+432Pune 5KASBA-VISHN.A vibhute hosGENRAL private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+433Pune 1DHOLE-PATIN.A skin citi hospGENRAL private N.A. N.A. N.A. 18N.A. N.A. N.A. N.A. N.A. N.A.
+434Pune 1DHOLE-PATIN.A Medipoint hMAT+GEN private N.A. N.A. N.A. 37N.A. N.A. N.A. N.A. N.A. N.A.
+435Pune 3WARJE-KARVN.A ayris eye carOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+436Pune 2AUNDH-BANN.A prakash netOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+437Pune 3WARJE-KARVN.A shri materniGENRAL private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+438Pune 1NAGAR ROAN.A kohkade hoMAT+GEN private N.A. N.A. N.A. 51N.A. N.A. N.A. N.A. N.A. N.A.
+439Pune 5KASBA-VISHN.A parvati geneMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+440Pune 1YERAWADA-N.A vinod memoMAT+GEN private N.A. YES N.A. 51N.A. N.A. N.A. N.A. N.A. N.A.
+441Pune 3SINGHARD RN.A chinchnikar MAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+442Pune 4KONDHWA-YN.A Lifeline multMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+443Pune 5KASBA-VISHN.A Bhide hospitortho. private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+444Pune 3SINGHARD RN.A Rakshak muGENRAL private N.A. N.A. N.A. 27N.A. N.A. N.A. N.A. N.A. N.A.
+445Pune 5KASBA-VISHN.A universal hoMAT+GEN private N.A. N.A. N.A. 30N.A. N.A. N.A. N.A. N.A. N.A.
+446Pune 5BIBEWADI N.A vardhman eOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+447Pune 5KASBA-VISHN.A LOC HEALTHCANSER private N.A. N.A. N.A. 50N.A. N.A. N.A. N.A. N.A. N.A.
+448Pune 5KASBA-VISHN.A netra seva kOPTHLM private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+449Pune 5BIBEWADI N.A rao nursing speciality private N.A. YES N.A. 123N.A. N.A. N.A. N.A. YES N.A.
+450Pune 3SINGHARD RN.A shendkar hespeciality private N.A. YES N.A. 108N.A. N.A. N.A. N.A. YES N.A.
+
+=====PAGE=====
+
+451Pune 2AUNDH-BANN.A adkar hospitortho. private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+452Pune 2SHIVAJINAGN.A shri eye & deOPTHLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+453Pune 3SAHAKARNAN.A Naik nimbalkOPTHLM private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+454Pune 1DHOLE-PATIN.A kumbhare cMAT+GEN private N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+455Pune 2SHIVAJINAGN.A emrald endoGENRAL private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+456Pune 1DHOLE-PATIN.A Grant medicspeciality private N.A. YES N.A. 553N.A. N.A. N.A. N.A. YES N.A.
+457Pune 3WARJE-KARVN.A galaxcy carespeciality private N.A. YES N.A. 100N.A. N.A. N.A. N.A. YES N.A.
+458Pune 3KONDHWA-YN.A shivneri hosGENRAL private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+459Pune 2SHIVAJINAGN.A dr. manoharMAT+GEN private N.A. YES N.A. 50N.A. N.A. N.A. N.A. N.A. N.A.
+460Pune 5BIBEWADI N.A Ishwar krupGENRAL private N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+461Pune 4KONDHWA-YN.A sidhhi hospiMAT+GEN private N.A. YES N.A. 49N.A. N.A. N.A. N.A. YES N.A.
+462Pune 3SINGHARD RN.A wadekar nurMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+463Pune 2AUNDH-BANN.A Aims hospitaspeciality private N.A. YES N.A. 101N.A. N.A. N.A. N.A. YES N.A.
+464Pune 4KONDHWA-YN.A kala clinic & MATERNITYprivate N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+465Pune 2AUNDH-BANN.A shaswat hosMAT+GEN private N.A. YES N.A. 61N.A. N.A. N.A. N.A. YES N.A.
+466Pune 1NAGAR ROAN.A Dyandeep gMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+467Pune 3SAHAKARNAN.A Devshri HosMAT+GEN private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+468Pune 3SAHAKARNAN.A Suyog NarsinMAT+GEN private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+469Pune 2KOTHRUD-BN.A Parivartan AAURVEDIC private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+470Pune 4WANADI-RAN.A Grant medicspeciality private N.A. YES N.A. 120N.A. N.A. N.A. N.A. YES N.A.
+471Pune 5KASBA-VISHN.A Ashswin HosMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+472Pune 4HADAPSAR-MN.A Ashirvad ENMAT+ENT private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+473Pune 1NAGAR ROAN.A Chandan NaGENRAL private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+474Pune 5KASBA-VISHN.A Saikrupa NaMATERNITYprivate N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+475Pune 5KASBA-VISHN.A Yashda HospGENRAL private N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+476Pune 5SAHAKARNAN.A Parvati GanrMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+477Pune 2KOTHRUD-BN.A Famili PlaninGENRAL private N.A. N.A. N.A. 11N.A. N.A. N.A. N.A. N.A. N.A.
+478Pune 3KOTHRUD-BN.A Contacare EOPTHLM private N.A. N.A. N.A. 14N.A. N.A. N.A. N.A. N.A. N.A.
+479Pune 4HADAPSAR-MN.A shivam hospMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+480Pune 4HADAPSAR-MN.A Life Care HosMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+481Pune 1NAGAR ROAN.A Kolambia Asspeciality private N.A. YES N.A. 100N.A. N.A. N.A. N.A. YES N.A.
+482Pune 3WARJE-KARVN.A Devyani Muspeciality private N.A. YES N.A. 120N.A. N.A. N.A. N.A. YES N.A.
+483Pune 4KONDHWA-YN.A DhanwantarMATERNITYprivate N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+484Pune 1NAGAR ROAN.A Sahyadri Hospeciality private N.A. YES N.A. 161N.A. N.A. N.A. N.A. YES N.A.
+485Pune 5KASBA-VISHN.A Kalyani HospGENRAL private N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+486Pune 5KASBA-VISHN.A Chandrama MAT+GEN private N.A. YES N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+487Pune 3WARJE-KARVN.A Lodha HospMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+488Pune 2KOTHRUD-BN.A nayantara eOPTHALM private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+489Pune 3SINGHARD RN.A pharande eyOPTHALM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+490Pune 5BHAVANI PEN.A sheth tarachAURVEDIC private N.A. N.A. N.A. 236N.A. N.A. N.A. N.A. N.A. N.A.
+491Pune 3SAHAKARNAN.A bharti ayurvAURVEDIC private N.A. N.A. N.A. 100N.A. N.A. N.A. N.A. N.A. N.A.
+492Pune 2AUNDH-BANN.A Datar HospitMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+493Pune 2SHIVAJINAGN.A Vision next OPTHOLM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+494Pune 2KOTHRUD-BN.A Vision Eye COPTHALM private N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+495Pune 2KOTHRUD-BN.A Janani NursiMATERNITYprivate N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+496Pune 4HADAPSAR-MN.A Chhaya HosMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+497Pune 3SINGHARD RN.A Gurdeo NursMAT+GEN private N.A. N.A. N.A. 12N.A. N.A. N.A. N.A. N.A. N.A.
+498Pune 3WARJE-KARVN.A MatruchayaMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+499Pune 3SAHAKARNAN.A Aadhar HospMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+500Pune 4HADAPSAR-MN.A Contacare EOPTHALM private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+501Pune 3SAHAKARNAN.A Bharti HomeHOMEOPATprivate N.A. N.A. N.A. 100N.A. N.A. N.A. N.A. N.A. N.A.
+502Pune 4HADAPSAR-MN.A Alatkar HospMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+503Pune 1YERAWADA-N.A DhanwantarMAT+GEN private N.A. N.A. N.A. 17N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+504Pune 3SAHAKARNAN.A Lokmanya hortho. private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+505Pune 4HADAPSAR-MN.A Shatayu NurMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+506Pune 4HADAPSAR-MN.A Meera MatrMAT+GEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+507Pune 2SHIVAJINAGN.A Atharv HospMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+508Pune 4KONDHWA-YN.A Sarwat HospMATERNITYprivate N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+509Pune 4HADAPSAR-MN.A Navjeevan NMATERNITYprivate N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+510Pune 4HADAPSAR-MN.A Tanmay NurMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+511Pune 5KASBA-VISHN.A ShantalaxmiGENRAL private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+512Pune 5KASBA-VISHN.A Dr. Bhange'sOPTHALM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+513Pune 1NAGAR ROAN.A Gold Rush HMAT+GEN private N.A. N.A. N.A. 23N.A. N.A. N.A. N.A. N.A. N.A.
+514Pune 3SAHAKARNAN.A Modi Clinic GENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+515Pune 1NAGAR ROAN.A MrunmayeeMAT+GEN private N.A. N.A. N.A. 30N.A. N.A. N.A. N.A. N.A. N.A.
+516Pune 3SINGHARD RN.A Sharad HospMAT+ORTHOprivate N.A. N.A. N.A. 27N.A. N.A. N.A. N.A. N.A. N.A.
+517Pune 2SHIVAJINAGN.A Pearl womenMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+518Pune 3SAHAKARNAN.A Samarth NuGENRAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+519Pune 3WARJE-KARVN.A Vinayak HosMAT+GEN private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+520Pune 3SAHAKARNAN.A Samarth NuMAT+GEN private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+521Pune 1NAGAR ROAN.A Anup NursinMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+522Pune 3KOTHRUD-BN.A PrabhudesaOPTHAL private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+523Pune 4HADAPSAR-MN.A Adnya ClinicMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+524Pune 4HADAPSAR-MN.A Lotus HospitGENRAL private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+525Pune 3KOTHRUD-BN.A Gems HospiMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+526Pune 3WARJE-KARVN.A Shree NursnMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+527Pune 4HADAPSAR-MN.A Zed Plus AccMAT+GEN private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+528Pune 4HADAPSAR-MN.A Shree GurudMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+529Pune 4KONDHWA-YN.A Siddiqua HoMATERNITYprivate N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+530Pune 2SHIVAJINAGN.A Pioneer MedOPTHALM private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+531Pune 2AUNDH-BANN.A Pune NetrayOPTHALM private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+532Pune 5KASBA-VISHN.A Vastalya HosMATERNITYprivate N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+533Pune 4KONDHWA-YN.A Om HospitaGENRAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+534Pune 1YERAWADA-N.A CT Nursing HGENRAL private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+535Pune 1NAGAR ROAN.A Kalyani NursGEN private N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+536Pune 5KASBA-VISHN.A Nova Pluse IGEN private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+537Pune 1YERAWADA-N.A Ameya NursGEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+538Pune 3SAHAKARNAN.A SUMITRA PAGEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+539Pune 3WARJE-KARVN.A Poona LeasaOPTAHL private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+540Pune 5KASBA-VISHN.A Neo HospitaGEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+541Pune 4HADAPSAR-MN.A Noble Hospispeciality private N.A. N.A. N.A. 80N.A. N.A. N.A. N.A. N.A. N.A.
+542Pune 3SINGHARD RN.A Shraddha NuMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+543Pune 3SINGHARD RN.A Om NursingMAT+GEN private N.A. N.A. N.A. 11N.A. N.A. N.A. N.A. N.A. N.A.
+544Pune 3SAHAKARNAN.A Sai Netralay OPTHALM private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+545Pune 2SHIVAJINAGN.A kids clinic (I)MATERNITYprivate N.A. YES N.A. 49N.A. N.A. N.A. N.A. N.A. N.A.
+546Pune 1DHOLE-PATIN.A Hope NursinGEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+547Pune 2KOTHRUD-BN.A Speciality DaGEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+548Pune 4HADAPSAR-MN.A Zenith MediGEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+549Pune 1NAGAR ROAN.A Kirad NursinMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+550Pune 5KASBA-VISHN.A KamalnayanGEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+551Pune 1NAGAR ROAN.A shree Hospitspeciality private N.A. YES N.A. 72N.A. N.A. N.A. N.A. YES N.A.
+552Pune 5KASBA-VISHN.A Chaitanya EyOPTHALM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+553Pune 5KASBA-VISHN.A Apolo Speciaspeciality private N.A. N.A. N.A. 34N.A. N.A. N.A. N.A. N.A. N.A.
+554Pune 4HADAPSAR-MN.A Welfare MedMAT+GEN private N.A. YES N.A. 59N.A. N.A. N.A. N.A. YES N.A.
+555Pune 1YERAWADA-N.A Indira IVF HoMAT+GEN private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+556Pune 2AUNDH-BANN.A Ashwini HosMATERNITYprivate N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+557Pune 1DHOLE-PATIN.A Bansal MediGEN private N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+558Pune 5KASBA-VISHN.A Healing HanGEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+559Pune 5KASBA-VISHN.A Ashtang AyuMATERNITYprivate N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+560Pune 2SHIVAJINAGN.A Asthetic MeGEN private N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+561Pune 2AUNDH-BANN.A Umarji mothMAT+GEN private N.A. N.A. N.A. 35N.A. N.A. N.A. N.A. N.A. N.A.
+562Pune 2AUNDH-BANN.A Sanjivan HoMATERNITYprivate N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+563Pune 5BIBEWADI N.A VighnahartaMAT+GEN private N.A. N.A. N.A. 22N.A. N.A. N.A. N.A. N.A. N.A.
+564Pune 2KOTHRUD-BN.A Bavdhan meMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+565Pune 2AUNDH-BANN.A ELPIS IVF & MMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+566Pune 2AUNDH-BANN.A Unity HospitMAT+GEN private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+567Pune 2AUNDH-BANN.A National InsOPTHALM private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+568Pune 1NAGAR ROAN.A Sagar NursinMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+569Pune 2AUNDH-BANN.A Vimal NursinMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+570Pune 3SINGHARD RN.A Eva Nursing MAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.
+571Pune 4KONDHWA-YN.A Moraya NurMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+572Pune 1DHOLE-PATIN.A Healing HanGEN private N.A. N.A. N.A. 17N.A. N.A. N.A. N.A. N.A. N.A.
+573Pune 1NAGAR ROAN.A Balaji HospitGEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+574Pune 4KONDHWA-YN.A Prerana NurMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+575Pune 1NAGAR ROAN.A Kids clinic (I)GEN private N.A. YES N.A. 37N.A. N.A. N.A. N.A. N.A. N.A.
+576Pune 1NAGAR ROAN.A Kurkute HosMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+577Pune 2SHIVAJINAGN.A Dr. Tepan MMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+578Pune 3WARJE-KARVN.A Siddharth NMAT+GEN private N.A. YES N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+579Pune 1NAGAR ROAN.A Sai nursing HMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+580Pune 4KONDHWA-YN.A Chandra NuMAT+GEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+581Pune 4KONDHWA-YN.A SiddhivinayaMAT+GEN private N.A. N.A. N.A. 27N.A. N.A. N.A. N.A. N.A. N.A.
+582Pune 1DHOLE-PATIN.A Aisan Eye HoOPTAHLM private N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+583Pune 4HADAPSAR-MN.A Maheshwarspeciality private N.A. N.A. N.A. 50N.A. N.A. N.A. N.A. N.A. N.A.
+584Pune 1YERAWADA-N.A CT Nursing HMAT+GEN private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+585Pune 2AUNDH-BANN.A DhanwantarMAT+GEN private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+586Pune 4HADAPSAR-MN.A Usha MaternMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+587Pune 3SAHAKARNAN.A Patil MultispMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+588Pune 1NAGAR ROAN.A Akash Eye COPTHALM private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+589Pune 1NAGAR ROAN.A Dr. Damale sGEN private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+590Pune 2SHIVAJINAGN.A Dr. NakhareGEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+591Pune 2AUNDH-BANN.A Adakar Hosportho. private N.A. N.A. N.A. 30N.A. N.A. N.A. N.A. N.A. N.A.
+592Pune 1NAGAR ROAN.A Kamat hospGEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+593Pune 1NAGAR ROAN.A Dr. Jadhav kpediatric private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+594Pune 4HADAPSAR-MN.A APS NursingMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+595Pune 4HADAPSAR-MN.A Prakash HosMAT+GEN private N.A. N.A. N.A. 17N.A. N.A. N.A. N.A. N.A. N.A.
+596Pune 2KOTHRUD-BN.A shashwat HoGEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+597Pune 5BHAVANI PEN.A "18.52 NorthGEN private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+598Pune 2AUNDH-BANN.A Nucare HospMAT+GEN private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+599Pune 1YERAWADA-N.A OM Eye CareOPTHAL private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+600Pune 2KOTHRUD-BN.A Axix Eye ClinOPTHAL private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+601Pune 2AUNDH-BANN.A Jupiter Lifelinspeciality private N.A. YES N.A. 178N.A. N.A. N.A. N.A. YES N.A.
+602Pune 1NAGAR ROAN.A Rising Medicspeciality private N.A. YES N.A. 104N.A. N.A. N.A. N.A. YES N.A.
+603Pune 4KONDHWA-YN.A New Pune HMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+604Pune 2KOTHRUD-BN.A Dhande HosMAT+GEN private N.A. N.A. N.A. 7N.A. N.A. N.A. N.A. N.A. N.A.
+605Pune 1YERAWADA-N.A Vaibhav NurMAT+GEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+606Pune 3WARJE-KARVN.A Ingale womeMATERNITYprivate N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+607Pune 3SAHAKARNAN.A Walimbe Eyeopthalm private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+608Pune 1NAGAR ROAN.A Chintamani MAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+609Pune 3SINGHARD RN.A Shri NursingMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+610Pune 4HADAPSAR-MN.A Gandhi HospGEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+611Pune 3SAHAKARNAN.A Sanjivani NuMATERNITYprivate N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+612Pune 2SHIVAJINAGN.A Poona Eye COPTHALM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+613Pune 5BHAVANI PEN.A Namtra NursGEN private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+614Pune 4KONDHWA-YN.A chordiya nuMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+615Pune 4KONDHWA-YN.A Royal HospitGEN private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+616Pune 2AUNDH-BANN.A Zanwar FelicGEN private N.A. N.A. N.A. 17N.A. N.A. N.A. N.A. N.A. N.A.
+617Pune 2SHIVAJINAGN.A Blossoms WMATERNITYprivate N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+618Pune 5KASBA-VISHN.A Laxmi ClinicMAT+GEN private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+619Pune 4HADAPSAR-MN.A Glam-x AesthGEN private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+620Pune 4KONDHWA-YN.A New Sofiya HGEN private N.A. N.A. N.A. 11N.A. N.A. N.A. N.A. N.A. N.A.
+621Pune 4KONDHWA-YN.A Hi-Tech Eye OPTHALM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+622Pune 4KONDHWA-YN.A National HosMAT+GEN private N.A. N.A. N.A. 27N.A. N.A. N.A. N.A. N.A. N.A.
+623Pune 3SAHAKARNAN.A Krishna PrabGEN private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+624Pune 1NAGAR ROAN.A Ashwini NurMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+625Pune 2SHIVAJINAGN.A Pune FertilitGEN private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+626Pune 4HADAPSAR-MN.A Pawar Surgicsergical private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+627Pune 5KASBA-VISHN.A Om Eye Clinopth. private N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+628Pune 4HADAPSAR-MN.A Dr. Mhaske Gen private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+629Pune 3SINGHARD RN.A Shinde HospMAT+GEN private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+630Pune 2SHIVAJINAGN.A Khade Chinlpediatric private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+631Pune 5BIBEWADI N.A Shreeram EyOPTHALM private N.A. N.A. N.A. 1N.A. N.A. N.A. N.A. N.A. N.A.
+632Pune 3SINGHARD RN.A Samarth EyeOPTHALM private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+633Pune 2KOTHRUD-BN.A Jehangir SpeSpecility Botprivate N.A. YES N.A. 31N.A. N.A. N.A. N.A. YES N.A.
+634Pune 2KOTHRUD-BN.A Yash Eye Clinopth. private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+635Pune 4HADAPSAR-MN.A Navjeevan NBoth private N.A. N.A. N.A. 25N.A. N.A. N.A. N.A. N.A. N.A.
+636Pune 3SINGHARD RN.A Anuja HospiGen private N.A. N.A. N.A. 6N.A. N.A. N.A. N.A. N.A. N.A.
+637Pune 3WARJE-KARVN.A Borikar HospGen private N.A. N.A. N.A. 24N.A. N.A. N.A. N.A. N.A. N.A.
+638Pune 2KOTHRUD-BN.A Divya Jyot Hopth. private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+639Pune 4HADAPSAR-MN.A sahyadri Hospeciality private N.A. YES N.A. 138N.A. N.A. N.A. N.A. YES N.A.
+640Pune 1YERAWADA-N.A Bhimrao TidMAT+GEN private N.A. N.A. N.A. 35N.A. N.A. N.A. N.A. N.A. N.A.
+641Pune 3SAHAKARNAN.A Poona Prevecardiologistprivate N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+642Pune 2AUNDH-BANN.A Embrio IVF CIVF private N.A. N.A. N.A. 4N.A. N.A. N.A. N.A. N.A. N.A.
+643Pune 3SINGHARD RN.A Dr. Dudhbhaopth. private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+644Pune 3SINGHARD RN.A Shatayu HosMAT+GEN private N.A. N.A. N.A. 16N.A. N.A. N.A. N.A. N.A. N.A.
+645Pune 2SHIVAJINAGN.A Dr. Ketkar NGEN private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+646Pune 2KOTHRUD-BN.A Deshpande opth. private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+647Pune 4KONDHWA-YN.A Aadhar HospMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+648Pune 1NAGAR ROAN.A Shree Ayurvayurved & pprivate N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+649Pune 1DHOLE-PATIN.A Healing HanGEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+650Pune 1NAGAR ROAN.A Motherhoodmaternity private N.A. N.A. N.A. 32N.A. N.A. N.A. N.A. N.A. N.A.
+651Pune 4KONDHWA-YN.A Jivandhara MGEN private N.A. N.A. N.A. 9N.A. N.A. N.A. N.A. N.A. N.A.
+652Pune 5BIBEWADI N.A Jeevan sparsOPTHALM private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+653Pune 5BHAVANI PEN.A Shinde NursMAT+GEN private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+654Pune 1NAGAR ROAN.A Vatsalya hoMAT+GEN private N.A. N.A. N.A. 18N.A. N.A. N.A. N.A. N.A. N.A.
+655Pune 2AUNDH-BANN.A Dr. Agarwal"GENERAL private N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+656Pune 1NAGAR ROAN.A Horizon HosGENERAL private N.A. N.A. N.A. 5N.A. N.A. N.A. N.A. N.A. N.A.
+657Pune 3SINGHARD RN.A Siver Birch MMAT+GEN private N.A. N.A. N.A. 48N.A. N.A. N.A. N.A. N.A. N.A.
+658Pune 1NAGAR ROAN.A City Care HoMAT+GEN private N.A. N.A. N.A. 15N.A. N.A. N.A. N.A. N.A. N.A.
+659Pune 1DHOLE-PATIN.A NityashraddGENERAL private N.A. N.A. N.A. 20N.A. N.A. N.A. N.A. N.A. N.A.
+660Pune 1NAGAR ROAN.A Jeevnjyot NuGENERAL private N.A. N.A. N.A. 10N.A. N.A. N.A. N.A. N.A. N.A.
+661Pune 3SINGHARD RN.A Dr. Pathak EOPTHALMOprivate N.A. N.A. N.A. 2N.A. N.A. N.A. N.A. N.A. N.A.
+662Pune 1DHOLE-PATIN.A Bliz fertility cGENERAL private N.A. N.A. N.A. 3N.A. N.A. N.A. N.A. N.A. N.A.
+
+=====PAGE=====
+
+663Pune 4HADAPSAR-MN.A Shree SamarMAT+GEN private N.A. N.A. N.A. 8N.A. N.A. N.A. N.A. N.A. N.A.

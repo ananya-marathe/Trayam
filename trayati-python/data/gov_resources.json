@@ -1,0 +1,26 @@
+[
+  {
+    "id": "abha",
+    "en": "Create ABHA Health ID",
+    "hi": "ABHA हेल्थ आईडी बनाएँ",
+    "url": "https://abha.abdm.gov.in/"
+  },
+  {
+    "id": "pmjay",
+    "en": "Ayushman Bharat (PM-JAY)",
+    "hi": "आयुष्मान भारत (PM-JAY)",
+    "url": "https://pmjay.gov.in/"
+  },
+  {
+    "id": "esanj",
+    "en": "e-Sanjeevani (Free Tele-consult)",
+    "hi": "ई-संजीवनी (मुफ़्त टेली-परामर्श)",
+    "url": "https://esanjeevani.mohfw.gov.in/"
+  },
+  {
+    "id": "erakt",
+    "en": "eRaktKosh (Blood Availability)",
+    "hi": "ई-रक्तकोश (रक्त उपलब्धता)",
+    "url": "https://eraktkosh.mohfw.gov.in/"
+  }
+]

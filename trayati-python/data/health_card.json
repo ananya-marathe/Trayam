@@ -1,0 +1,30 @@
+{
+  "name": "Ananya Marathe",
+  "age": "15",
+  "sex": "F",
+  "blood": "O+",
+  "height": "162 cm",
+  "weight": "52 kg",
+  "allergies": "Penicillin, Sulfa drugs",
+  "conditions": "Asthma (mild)",
+  "meds": "Salbutamol inhaler — as needed",
+  "surgeries": "None",
+  "organDonor": true,
+  "insurerId": "star",
+  "policy": "SH-4471902",
+  "abha": "12-3456-7890-1234",
+  "doctor": "Dr. R. Kulkarni",
+  "doctorPhone": "+912027114455",
+  "contacts": [
+    {
+      "name": "Meera Marathe",
+      "relation": "Mother",
+      "phone": "+919823012345"
+    },
+    {
+      "name": "Ajit Marathe",
+      "relation": "Father",
+      "phone": "+919823067890"
+    }
+  ]
+}

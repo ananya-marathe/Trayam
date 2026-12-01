@@ -1,0 +1,6423 @@
+{
+  "summary": {
+    "total_hospitals": 445,
+    "gap_hospitals": 321,
+    "researchable_good_names": 269,
+    "corrupted_or_weak_names": 52,
+    "missing_phone": 104,
+    "missing_facilities": 307,
+    "missing_insurance": 124
+  },
+  "research_queue": [
+    {
+      "id": 30487,
+      "name": "ASG EYE HOSPITAL OFFICE NO 401 402 4TH FLOOR KOKNE CHOWK PIMPALE SAUDAGAR",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "ASG EYE HOSPITAL OFFICE NO 401 402 4TH FLOOR KOKNE CHOWK PIMPALE SAUDAGAR",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "29806221"
+    },
+    {
+      "id": 30718,
+      "name": "Aarogyam Multispeciality Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "410501",
+      "address": "Aarogyam Multispeciality Hospital, Kharabwadi, Chakan Tal Khed, Opp To Marathi Shalatalegaon Chakan Road, Pune 410501",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30663,
+      "name": "Adarsh Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411048",
+      "address": "No-11/2, Kondhwa Budruk Near Kaveri Apts",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30492,
+      "name": "BHARATI HOSPITAL & RESEARCH CENTRE S NO 27 U NO 9 SATARA ROAD DHANKAVADI PUNE",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "BHARATI HOSPITAL & RESEARCH CENTRE S NO 27 U NO 9 SATARA ROAD DHANKAVADI PUNE",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9172654573"
+    },
+    {
+      "id": 30668,
+      "name": "Bhakti Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411061",
+      "address": "Shivlakshya Heights, Near Ramkrushna Mangal Karyalaya, Kate Puram Road, Pimple Gurav- Pimpri Chinchwad, Pune 0",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30680,
+      "name": "Bhandare Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "413102",
+      "address": "Opp-S.T.Stand Baramati",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30681,
+      "name": "Bhandari Maternity And Nursing Home",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411051",
+      "address": "5, Dhanalaxmi Society Anandnagar",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30719,
+      "name": "Bharati Hospital And Research Centre",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411043",
+      "address": "Bharati Hospital And Research Centre, Katraj -Dhankawadi, Pune 411043",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30523,
+      "name": "Bharati Hospital and Research : S ;",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Bharati Hospital and Research : S ;",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30686,
+      "name": "Bhave Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411009",
+      "address": "48, Parvati Industrial Estate, Pune",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30689,
+      "name": "Bora Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411002",
+      "address": "589, Ganesh Path,Dhor Galli, Opp.Pravin Masalewale,",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30309,
+      "name": "COLONY NURSING HOME Empanelled w.e.f. 13/03/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "50/51 LAXMI PARK COLONY, NAVIPETH, PUNE 411030",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020-66871000"
+    },
+    {
+      "id": 30703,
+      "name": "Chavan Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411018",
+      "address": "Plot No:54, Near Vastu Udyog Corner, Stadium Road Pimpri",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30664,
+      "name": "City Hospital & Diagnostic Centre",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411042",
+      "address": "381, Bhawani Peth, Bhurani Corner Old Motor Stand Chowk",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30717,
+      "name": "Crescent India Medical Education Trust Inamdar Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411040",
+      "address": "Crescent India Medical Education Trust Inamdar Hospital S No - 15, Next To Jain Square, Fatimangar, Pune 411040",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30326,
+      "name": "DIVYA EYE CLINIC",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "2, Shakun Apartments, Above Bank of Maharastra, Sangavi Nagar, Aundh, Pune, Maharashtra 411007",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020-25881689"
+    },
+    {
+      "id": 30335,
+      "name": "DR. PARBATANI'S EYE HOSPITAL & ADVANCED LASER CENTRE Empanelled w.e.f. 02/02/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "4th Floor, Siddharth Mansion, Shree Hospital, Opp: Agakhan Palace, Shastrinagar Chowk, Pune",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020-25513300"
+    },
+    {
+      "id": 30667,
+      "name": "Darekar Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "412216",
+      "address": "Perne Phata , Pune - Nagar Road, Haveli,",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30678,
+      "name": "Devadhar Nursing Home",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411017",
+      "address": "Near Tapovan Mandir Pimpri",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30486,
+      "name": "Dr Agarwal\u2019s Eye Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411038",
+      "address": "14, Saket Society, Opp. Siddharth Palace Hall, Near Karishma Society and Joshi Railway Museum, Kothrud, Pune, Maharashtra - 411038.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "7045649696"
+    },
+    {
+      "id": 30669,
+      "name": "Dr. Bhalerao Ent Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411035",
+      "address": "Ganaraj Complex No-2/3/4, Iind Floor Akurdi-Pradhikaran, Pune, Pune, Maharashtra Akurdi",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30700,
+      "name": "Dr.Bumb Nursing Home",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411014",
+      "address": "1st Floor, Satyam Arcade Nagar- Pune Road, , Ramwadi",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30692,
+      "name": "Dr.Patil Ent Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411018",
+      "address": "Kamala Cross Road,B Wing Off No37/38,Opp-Pcmc Office",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30670,
+      "name": "Dwarika Sangamnker Medical Foundation",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411030",
+      "address": "Colony Nursing Home,Navi Peth Pune",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30691,
+      "name": "Gandhi Nursing Home",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411044",
+      "address": "102/24,Sector-24,Radhi Karan Near Nigadi Police Station,Nigadi",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30695,
+      "name": "Ghatkar Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "410501",
+      "address": "Shikrapur Road Chakan,Khed Taluk",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30550,
+      "name": "Grant Medical Foundation\u2019s ; T 77588666191",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Grant Medical Foundation\u2019s ; T 77588666191",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30499,
+      "name": "HV DESAI EYE HOSPITAL 93 TARAWADE VASTI MOHAMMADWADI HADAPSAR PUNE 411060",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411060",
+      "address": "HV DESAI EYE HOSPITAL 93 TARAWADE VASTI MOHAMMADWADI HADAPSAR PUNE 411060",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020- 26974070"
+    },
+    {
+      "id": 30713,
+      "name": "Healing Hands Clinic",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411001",
+      "address": "Healing Hands Clinic 4Th Floor Millennium Star Extension, Dhole Patil Rd, Pune 411001",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30722,
+      "name": "Imax Multispeciality Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "412207",
+      "address": "Imax Multispeciality Hospital, Nagar Road, Wagholi, Sant Tukaram Nagar, Kesnand Phata Chowk, Pune 412207",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30715,
+      "name": "Inlaks And Budhrani Hospital(Sadhu Vaswani Missions Medical Complex)",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411001",
+      "address": "Inlaks And Budhrani Hospital(Sadhu Vaswani Missions Medical Complex) 7-9, Lane No-1, Osho Internal Mediation Center Koregaon Park, Pune 411001",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30696,
+      "name": "Jeevandeep Medicare Centre",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411021",
+      "address": "A-35, 36 Niranjan Complex Pashan - Sus Road",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30323,
+      "name": "KABRE ORTHO, SPINE & DENTAL CLINIC Empanelled w.e.f. 02/02/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Plot No. SEI 4/1; D II Block, TELCO Road, Near KSB Pumps, MIDC Chinchwad, Pune 411 019",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020-27477777"
+    },
+    {
+      "id": 30500,
+      "name": "KARNE HOSPITAL KRISHNA CHAMBERS OPP LAXMI NARAYAN THEATRE NR SWARGATE PUNE-37",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "KARNE HOSPITAL KRISHNA CHAMBERS OPP LAXMI NARAYAN THEATRE NR SWARGATE PUNE-37",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020- 24265148"
+    },
+    {
+      "id": 30683,
+      "name": "Komal Nursing Home",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411006",
+      "address": "Mohan Wadi, Alandi Road Nr. Vishranwadi Bridge,Yerwade",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30708,
+      "name": "Lmmfs Deenanath Mangeshkar Hospital Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411004",
+      "address": "Lmmfs Deenanath Mangeshkar Hospital Pune Erandwane, Near Mhatre Bridge, Hotel Abhishek, Behind Himali Society Pune 411004",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30720,
+      "name": "Lokmanya Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411044",
+      "address": "Lokmanya Hospital Sector-27, Tilak Road, Pradhikaran, Nigdi, Pune 411044",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30666,
+      "name": "Lunkad Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411012",
+      "address": "S.No.33A / Mumbai Pune Road, Dapodi,",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30339,
+      "name": "MEDIVISION DIAGNOSTIC CENTRE",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Patil Plaza,Ground Floor Shop No. 63-68, Opp: Mitra Mandal, Near Saras Baug, Pune, Maharashtra 411009",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020-24468031 020-24468032 020-24468033"
+    },
+    {
+      "id": 30688,
+      "name": "Mangalmurti Hospital & Poly Clinic",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "281001",
+      "address": "Prathvi Sadan, 1st Floor B.P. Road, Bhayander",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30709,
+      "name": "Manipal Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411014",
+      "address": "Manipal Hospital 22 2A Mundhwa - Kharadi Rd Near Nyati Empire Santipur Thite Nagar, Kharadi Pune 411014",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30702,
+      "name": "Meera Nursing & Maternity Home",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411028",
+      "address": "Sr.No. 12/1A/1 Agarwal Corner Flat.No.1 Opp.Agarwal Darmashala ,Pune-Sholapur Rd, Hadaspur",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30684,
+      "name": "Modern Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411052",
+      "address": "Santha Kabir Chok, Behind Modern Bakery, Nana Pet0 0",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30665,
+      "name": "Moraya Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "400012",
+      "address": "Gauri Apt, Dapodi, Pimplegurav Rd, Dapodi,",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30502,
+      "name": "NOBLE HOSPITAL & RESEARCH CENTRE HADAPSAR411013",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "NOBLE HOSPITAL & RESEARCH CENTRE HADAPSAR411013",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "8007006611"
+    },
+    {
+      "id": 30673,
+      "name": "Naik Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "400708",
+      "address": "781/82,Sukrawar Peth Near Jain Mandir",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30694,
+      "name": "Nayan Tara Eye Clinic / Paranjape Laser Centre",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411038",
+      "address": "2Nd Floor,Yugay Complex, Ganesh Nagar,Erandwana",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30333,
+      "name": "OM CLINIC (EYE CARE) Empanelled w.e.f. 13/03/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "30, LAKSHMI CLASSIC, PRATK NAGAR CHOWK, ALANDI ROAD, VISHRANTAWADI, PUNE - 411015",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020-64017559"
+    },
+    {
+      "id": 30698,
+      "name": "Onkar Hospital & Maternity Home",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "412216",
+      "address": "Near Datta Mandir, Nagar Pune Road Koregaon Bhima,Shirur",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30716,
+      "name": "Oyster And Pearl Hospital Pvt. Ltd.",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411005",
+      "address": "Oyster And Pearl Hospital Pvt. Ltd. 1671-75, Ganeshkhind Road, Behind Hotel Pride, Shivajinagar, Pune 411005",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30661,
+      "name": "Panchsheel Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411002",
+      "address": "368, Nana Peth Pune",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30662,
+      "name": "Patil Hospital General And Eye Hospital -Pune",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411035",
+      "address": "Vittalawadi Main Road Pune",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30677,
+      "name": "Pramodoni Urology Foundation & Stree Clinic",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411004",
+      "address": "917/20A, Fergusson College Road, Above Caf\u00e9 Coffee Day",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30503,
+      "name": "RANKA HOSPITAL 157/5/6 MUKUND NAGAR PUNE 37",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "RANKA HOSPITAL 157/5/6 MUKUND NAGAR PUNE 37",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020-24261600"
+    },
+    {
+      "id": 30504,
+      "name": "RAO NURSING HOME PUNE",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "RAO NURSING HOME PUNE",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "7385509944"
+    },
+    {
+      "id": 30714,
+      "name": "Ruby Hall Clinic - Wanowarie",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411040",
+      "address": "Ruby Hall Clinic - Wanowarie 59/6, Azad Nagar, Opp Jhulelal Mandir, Opp Jhulelal Mandir, Wanowarie Pune 411040",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30506,
+      "name": "SAISHREE HOSPITAL PLOT NO 126 DP ROAD NR SHIVSAGAR HOTEL AUNDH PUNE 411007",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411007",
+      "address": "SAISHREE HOSPITAL PLOT NO 126 DP ROAD NR SHIVSAGAR HOTEL AUNDH PUNE 411007",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020-67448600"
+    },
+    {
+      "id": 30507,
+      "name": "SANCHETI INSTITUTE FOR ORTHOPEDICS& REHABILIATIONS SHIVAJINAGAR PUNE 5",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "SANCHETI INSTITUTE FOR ORTHOPEDICS& REHABILIATIONS SHIVAJINAGAR PUNE 5",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "08888808845"
+    },
+    {
+      "id": 30308,
+      "name": "SANGAMNERKAR HOSPITAL Empanelled w.e.f. 13/03/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "45 A/1B VADGAONSHERI, NAGAR ROAD PUNE 411 014",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020-65001448"
+    },
+    {
+      "id": 30721,
+      "name": "SNOWBELL MULTISPECIALITY HOSPITAL",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411044",
+      "address": "SNOWBELL MULTISPECIALITY HOSPITAL Sector-27, Near Bhel Chowk, Pradhikaran, Nigdi, Pune 411044",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30711,
+      "name": "Sahyadri Super Speciality Hospital, Hadapsar",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411028",
+      "address": "Sahyadri Super Speciality Hospital, Hadapsar S. No. 163A/1A/26A 163A/1A/5, Near Hadapsar Po, Bhosale Garden, Tal Haveli, Pune 411028",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30710,
+      "name": "Sahyadri Super Speciality Hospital, Nagar Road",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411014",
+      "address": "Sahyadri Super Speciality Hospital, Nagar Road, No 185A, 199, 200 A-B,201, Hermes Heritage, Phase II, Shastri Nagar, Yerawada, Pune 411014",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30690,
+      "name": "Saiseva Nursing Home",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411048",
+      "address": "Deccan Tower, Opp:Pulgate Post Office",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30693,
+      "name": "Sameeksha Hospitals",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411011",
+      "address": "501/B, Rasta Peth , 2Nd Floor, Opp. Apollo Theatre",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30712,
+      "name": "Sancheti Hospital For Orthopaedics and Rehabilitation",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411005",
+      "address": "Sancheti Hospital For Orthopaedics and Rehabilitation Shivaji Nagar, Pune 411005",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30675,
+      "name": "Sanjeevani Nursing Home",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411028",
+      "address": "Pune Solapur Road Gadital, Hadapsar",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30549,
+      "name": "Shantai City Centre",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Shantai City Centre, Station",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30704,
+      "name": "Shanti Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "412208",
+      "address": "A/P-Sanaswadi Phata Pune Nagar Road",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30705,
+      "name": "Shatabdi Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411058",
+      "address": "A/4, Akshay Palace, Nda Road Nr.Fly Over, Warje",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30682,
+      "name": "Shree Balaji Eye Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411072",
+      "address": "114, Adinath Shopping Complex 1st Floor, Poona Satara Road",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30676,
+      "name": "Suraj Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "412308",
+      "address": "Mahadevnagar Manjari Road, Hadapsur",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30701,
+      "name": "Surya Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "412208",
+      "address": "A6-Po56, Shikrapur, Shinur",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30322,
+      "name": "TEETHZZ DENTAL CLINIC",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "208, Sterling Center, Above Barista Cafe, Opp. Hotel Aurora Towers, M.G. Road, Camp, Pune - 411001",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020 26054010"
+    },
+    {
+      "id": 30697,
+      "name": "The Apollo Clinic-Aundh",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411027",
+      "address": "Centriole Plot No 90 Survey 129 130 1 2 Iti Road Aundh",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30671,
+      "name": "Tongaonkar Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411035",
+      "address": "Survey No-47,Opp-Bajaj Auto Vivek Nagar,Akurdi",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30685,
+      "name": "Vaibhavi Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "400028",
+      "address": "Raghulul Plaza, Opp Akashvani Power Hadapsar",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30672,
+      "name": "Yashda Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411002",
+      "address": "Moti Chowk, Raviwar Peth",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30674,
+      "name": "Yashraj Nursing Home",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411046",
+      "address": "Shivshambho Nagar - Ii , Katraj Kondhawa Road, Katraj",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30274,
+      "name": "AADHAR MULTISPECIALITY HOSPITAL - ICU",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Opp Bank of India Mumbai Pune Old Highway, Dehu Road, Pune 412101",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "ICU",
+        "Orthopaedics",
+        "Neurosurgery",
+        "Laboratory and Diagnostic Services"
+      ],
+      "existing_insurers": [],
+      "phone": "020-65107896 +91 9225653800"
+    },
+    {
+      "id": 30491,
+      "name": "ADKAR HOSPITAL & RESEARCH INSTITUTE PLOT NO 26 DP ROAD NR SHIVSAGAR HOTEL AUNDH PUNE 411007",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411007",
+      "address": "ADKAR HOSPITAL & RESEARCH INSTITUTE PLOT NO 26 DP ROAD NR SHIVSAGAR HOTEL AUNDH PUNE 411007",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "020-67448600"
+    },
+    {
+      "id": 30488,
+      "name": "ASG EYE HOSPITAL CELLO PLATINA BLDG FC RD SHIVAJI NAGAR PUNE 411005",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411005",
+      "address": "ASG EYE HOSPITAL CELLO PLATINA BLDG FC RD SHIVAJI NAGAR PUNE 411005",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": "29806221"
+    },
+    {
+      "id": 30522,
+      "name": "ASG Hospital Pvt. Ltd.",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411027",
+      "address": "ASG Hospital Pvt. Ltd., Ground",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "0574-2380911"
+    },
+    {
+      "id": 30310,
+      "name": "ASHWINI MEDICAL FOUNDATION'S MORAYA MULTISPECIALTY HOSPITAL Empanelled w.e.f. 13/03/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "POWERHOUSE CHOWK, CHINCHWAD, PUNE - 411 033",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "Cardiac Care",
+        "Trauma Centre",
+        "Orthopaedics",
+        "Neurosurgery",
+        "Laboratory and Diagnostic Services",
+        "Dialysis"
+      ],
+      "existing_insurers": [],
+      "phone": "020-67306500"
+    },
+    {
+      "id": 30490,
+      "name": "Aditya Birla Memorial Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411033",
+      "address": "Chinchwad, Pune- 411033",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited",
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "020- 30717500"
+    },
+    {
+      "id": 30324,
+      "name": "BHANDARI DENTAL CLINIC Empanelled w.e.f. 02/02/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411037",
+      "address": "24, Sujay Garden Commercial Centre, Mukund Nagar, Pune - 411037",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": "020-30481347"
+    },
+    {
+      "id": 30532,
+      "name": "CELLCURE CANCER CENTRE PVT LTD, Pimpri Chinchwad",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411017",
+      "address": "Chinchwad, Bhoir colony, In fiL",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "8652730388"
+    },
+    {
+      "id": 30493,
+      "name": "DESHPANDE EYE HOSPITAL & LASER CENTRE BHUSARI COLONY KOTHRUD",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411038",
+      "address": "DESHPANDE EYE HOSPITAL & LASER CENTRE BHUSARI COLONY KOTHRUD",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "8929304142"
+    },
+    {
+      "id": 30494,
+      "name": "DR BANSAL HOSPITAL PUNE MUMBAI HIGHWAY OPP VINAY MOTORS DEHU ROAD PUNE 412101",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "412101",
+      "address": "DR BANSAL HOSPITAL PUNE MUMBAI HIGHWAY OPP VINAY MOTORS DEHU ROAD PUNE 412101",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "020-27671292"
+    },
+    {
+      "id": 30495,
+      "name": "DR DUDHBHATE NETRALAY & RETINA CENTRE SINHGAD RD HINGANE KHURD MANIK BAUG PUNE 411051",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411051",
+      "address": "DR DUDHBHATE NETRALAY & RETINA CENTRE SINHGAD RD HINGANE KHURD MANIK BAUG PUNE 411051",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "9529151409"
+    },
+    {
+      "id": 30497,
+      "name": "DR NILAPAWAR HOSPITAL & ICU",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "DR NILAPAWAR HOSPITAL & ICU",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "9975684219"
+    },
+    {
+      "id": 30327,
+      "name": "DR. JADHAV EYE FOUNDATION RESEARCH AND DEVELOPMENT CENTRE",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411014",
+      "address": "Jadhav House, Bombay Sappers Colony, Near Kharadi Water Tank,, Behind D'Mellow Petrol Pump, Nagar Road, Pune, Maharashtra 411014",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "020-27036000 020-27033000"
+    },
+    {
+      "id": 30321,
+      "name": "DR.POTDAR DENTAL CARE CENTRE",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "380061",
+      "address": "Sant Bhoomi Society, Bldg No. 2/4, Behind Nigdi bus Stop, Mumai Pune Rd, Nigdi. Pune - 411044",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": "020 2766 2267"
+    },
+    {
+      "id": 30320,
+      "name": "Dhansahree Hospital Empanelled w.e.f. 02/02/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "G-P/66; Opp: K. Bajaj School, MIDC Chinchwad, Pune - 411 019",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "Orthopaedics",
+        "Laboratory and Diagnostic Services"
+      ],
+      "existing_insurers": [],
+      "phone": "020-27370589 020-27370590"
+    },
+    {
+      "id": 30498,
+      "name": "FORTUNE HOSPITAL(UNDER JEEVAN JYOTI HEALTH SERVICES PVT LTD)FORTUNE SPACE NR MAHARSHI SCHOOL RAHATNI LINK RD PUNE 411017",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411017",
+      "address": "FORTUNE HOSPITAL(UNDER JEEVAN JYOTI HEALTH SERVICES PVT LTD)FORTUNE SPACE NR MAHARSHI SCHOOL RAHATNI LINK RD PUNE 411017",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "8446054655"
+    },
+    {
+      "id": 30328,
+      "name": "GADKARI EYE CENTRE",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411004",
+      "address": "7, Surdarshan, Nal Stop, Opp Karve Road Tele Exchange, Erandawane, Pune, Maharashtra 411004",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": "020-25466808 020-25431395"
+    },
+    {
+      "id": 30336,
+      "name": "GRANT MEDICAL FOUNDATION, WANAWADI",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "59/6, Azad Nagar Near Jhulelal Mandir, Kroot Memorial High School, Wanowarie Pune - 411040",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "Laboratory and Diagnostic Services"
+      ],
+      "existing_insurers": [],
+      "phone": "020-66494949"
+    },
+    {
+      "id": 30489,
+      "name": "Gunjkar Multispeciality Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411019",
+      "address": "Sector No.18, Plot No.315, Shivtej Nagar, Chikhali, Pune 411019.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "9767092120"
+    },
+    {
+      "id": 30311,
+      "name": "JEHANGIR HOSPITAL Empanelled w.e.f. 13/03/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "32, Sassoon Road, Pune, Maharashtra 411001",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "Cardiac Care",
+        "Orthopaedics",
+        "Neurosurgery",
+        "Laboratory and Diagnostic Services"
+      ],
+      "existing_insurers": [],
+      "phone": "020-66811000"
+    },
+    {
+      "id": 30485,
+      "name": "Jehangir Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411001",
+      "address": "32, Sassoon Road, Pune-411001",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "020-66819999"
+    },
+    {
+      "id": 30706,
+      "name": "Jupiter Lifeline Hospitals Ltd.",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411045",
+      "address": "Baner-Pimple Nilakh Road, Near Ambedkar Bridge Baner, Haveli, Pune - 411045, Maharashtra",
+      "website": null,
+      "source": "NABH H-2020-0723_5th_Edition_Revised.pdf",
+      "missing": [
+        "phone"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "Cardiac Care",
+        "Respiratory Support",
+        "ICU",
+        "CT Scan",
+        "MRI",
+        "Orthopaedics",
+        "Blood Bank",
+        "General Emergency Medicine",
+        "Laboratory and Diagnostic Services",
+        "Dialysis"
+      ],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30312,
+      "name": "KAVADE NURSING HOME Empanelled w.e.f. 13/03/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "NDA ROAD, UTTAM NAGAR, PUNE - 411 023",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "Cardiac Care",
+        "ICU",
+        "Orthopaedics",
+        "Laboratory and Diagnostic Services"
+      ],
+      "existing_insurers": [],
+      "phone": "020-25290110 020-25291793"
+    },
+    {
+      "id": 30541,
+      "name": "KEM HOSPITAL PUNE",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411011",
+      "address": "KEM HOSPITAL PUNE, 489,",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "8805792152"
+    },
+    {
+      "id": 30501,
+      "name": "KHAVTE ACCIDENT HOSPITAL& TRAUMA ICU NEAR NEW COURT LINGALI ROAD TAL DAUND DIST PUNE 413801",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "413801",
+      "address": "KHAVTE ACCIDENT HOSPITAL& TRAUMA ICU NEAR NEW COURT LINGALI ROAD TAL DAUND DIST PUNE 413801",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "8007006611"
+    },
+    {
+      "id": 30529,
+      "name": "LIFELINE HOSPITAL",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "412207",
+      "address": "LIFELINE HOSPITAL, e",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "9823980731"
+    },
+    {
+      "id": 30315,
+      "name": "MAKAN HOSPITAL Empanelled w.e.f. 13/03/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "GANGA NAGAR, SANGVI, PUNE 411 027",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "Orthopaedics",
+        "Laboratory and Diagnostic Services"
+      ],
+      "existing_insurers": [],
+      "phone": "020-27281175"
+    },
+    {
+      "id": 30528,
+      "name": "Mahaveer Super Speciality Eye Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411001",
+      "address": "Mahaveer Super Speciality Eye = ;",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "9209342419"
+    },
+    {
+      "id": 30707,
+      "name": "Manipal Hospital Baner",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411045",
+      "address": "Baner, Pune - 411045, Maharashtra",
+      "website": null,
+      "source": "NABH H-2023-1260_5th_Edition.pdf",
+      "missing": [
+        "phone"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "Cardiac Care",
+        "ICU",
+        "CT Scan",
+        "MRI",
+        "Orthopaedics",
+        "Neurosurgery",
+        "Blood Bank",
+        "General Emergency Medicine",
+        "Laboratory and Diagnostic Services",
+        "Dialysis"
+      ],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30483,
+      "name": "Morya Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "412210",
+      "address": "Near Certified School, Shirur, Pune- 412210",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "9860199645"
+    },
+    {
+      "id": 30329,
+      "name": "NATIONAL INSTITUTE OF OPHTHALMOLOGY",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411005",
+      "address": "1187/30, Off Ghole Road, Near Mahatama Phule Museum, Shivaji Nagar Pune, Maharashtra 411005",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "National Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "020-25536369 020-41460100"
+    },
+    {
+      "id": 30334,
+      "name": "PBMA'S H V DESAI EYE HOSPITAL",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411028",
+      "address": "93, Katraj-Hadapsar Bypass Road, Tarawade Vasti, Mohammed Wadi, Pune, Maharashtra 411060",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "020-26970043"
+    },
+    {
+      "id": 30560,
+      "name": "Roplekar Health Care Center",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "431005",
+      "address": "Roplekar Health Care Center",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "9822041959"
+    },
+    {
+      "id": 30484,
+      "name": "Ruby Hall Clinic",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411001",
+      "address": "40, Sassoon Road, Pune-411001",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "020-66455100"
+    },
+    {
+      "id": 30505,
+      "name": "SADHU VASVANI MISSION MEDICAL COMPLEX 7-9 KOREGAON PARK PUNE-01",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "SADHU VASVANI MISSION MEDICAL COMPLEX 7-9 KOREGAON PARK PUNE-01",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "66099999"
+    },
+    {
+      "id": 30294,
+      "name": "SAHYADRI HOSPITAL LIMITED'S SAHYADRI SPECIALITY HOSPITAL",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Plot No. 30 C, Erandwane, Karve Road, Pune \u2013 411 004,",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "Cardiac Care",
+        "Trauma Centre",
+        "Orthopaedics",
+        "Neurosurgery",
+        "Laboratory and Diagnostic Services",
+        "Dialysis"
+      ],
+      "existing_insurers": [],
+      "phone": "020-67213000 020-25403040"
+    },
+    {
+      "id": 30508,
+      "name": "SANCHIT HOSPITAL OPP HP PETROL PUMP NR MARKET YARD INDAPUR ROAD MALEGAON BARAMATI DIST PUNE 413801",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "413801",
+      "address": "SANCHIT HOSPITAL OPP HP PETROL PUMP NR MARKET YARD INDAPUR ROAD MALEGAON BARAMATI DIST PUNE 413801",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "02112- 220050"
+    },
+    {
+      "id": 30298,
+      "name": "SANJEEVAN HOSPITAL, MANAGED BY SHASHWAT MULTISPECIALITY HOSPITALS, INDIA PVT. LTD",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "23, Off Karve Road, Erandwane, Pune, Maharashtra 411004",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "Cardiac Care",
+        "Orthopaedics",
+        "Neurosurgery",
+        "Laboratory and Diagnostic Services",
+        "Dialysis"
+      ],
+      "existing_insurers": [],
+      "phone": "020-66093259 020-67250000"
+    },
+    {
+      "id": 30306,
+      "name": "SHARADA CLINIC",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "408/1, Near Ekbote Colony, Ghorpadi Peth, Shankarseth Road, Swargate Pune- 411042",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [
+        "Orthopaedics",
+        "Neurosurgery",
+        "Laboratory and Diagnostic Services"
+      ],
+      "existing_insurers": [],
+      "phone": "020-26452290"
+    },
+    {
+      "id": 30509,
+      "name": "SUSHRUT HOSPITAL OPP HUTATMA RAJGURU COLLEGE RAJGURUNAGAR PUNE 410505",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "410505",
+      "address": "SUSHRUT HOSPITAL OPP HUTATMA RAJGURU COLLEGE RAJGURUNAGAR PUNE 410505",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "02135-223560"
+    },
+    {
+      "id": 30481,
+      "name": "Sahyadri Superspeciality Hospital Pvt Ltd. Bhosale Garden",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411028",
+      "address": "Solapur Road, Hadpsar, Pune-411028",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": "9049473121"
+    },
+    {
+      "id": 30679,
+      "name": "Shraddha Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411027",
+      "address": "Shrikrishna Nagar , Gurav Pimple Dapodi Rd, Nr Ramakrishna Mangal,Karyala",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "9881464288"
+    },
+    {
+      "id": 30482,
+      "name": "Surya sahyadri Hospital",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411011",
+      "address": "1317, Kasba Peth, Near Shaniwar Wada, Pune-411011",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "National Insurance Company Limited"
+      ],
+      "phone": "9049473121"
+    },
+    {
+      "id": 30330,
+      "name": "VASAN EYE CARE HOSPITAL (ENTERPRISE OF VASAN HEALTHCARE PVT LTD)",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411038",
+      "address": "GA Kulkarni Path, Near Karishma Society, Opp Siddharth Towers, Kothrud Pune, 411038",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": "020-39890000"
+    },
+    {
+      "id": 30510,
+      "name": "VINOD MEMORIAL MULTISPECIALITY HOSPITAL CTS-285 S.NO 113 ALANDI ROAD VISHRANTWADI PUNE 411015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411015",
+      "address": "VINOD MEMORIAL MULTISPECIALITY HOSPITAL CTS-285 S.NO 113 ALANDI ROAD VISHRANTWADI PUNE 411015",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "7276007306"
+    },
+    {
+      "id": 30331,
+      "name": "WAGH EYE CLINIC",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411005",
+      "address": "1192/246, Mugut Apt. Ghole Road, Shivaji Nagar, Pune 411005",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "020-25538090"
+    },
+    {
+      "id": 30377,
+      "name": "Amulya Ortho Care Centre",
+      "city": "Chandrapur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Old Warora Naka, Chandrapur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "phone",
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": ""
+    },
+    {
+      "id": 30521,
+      "name": "Nobel superspeciality & Reasearch centre",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "MWC2+2CF, Railway lines, Solapur, Maharashtra 413001, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "phone",
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": ""
+    },
+    {
+      "id": 30376,
+      "name": "Orthopedic Surgery & Accident Hospital Vivek Nagar Mul Road",
+      "city": "Chandrapur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Mul Rd, Tukum, Chandrapur, Maharashtra 442401, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "phone",
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": ""
+    },
+    {
+      "id": 30389,
+      "name": "Shree Rhidayam Multispeciality & Heart Centre Surana Tower Bhusawal",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Shree Rhidayam Multispeciality & Heart Centre Surana Tower Bhusawal",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "phone",
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": ""
+    },
+    {
+      "id": 30372,
+      "name": "Shri Mahaveer Surgical Hospital",
+      "city": "Chandrapur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Vivek Nagar, Mul Road, Chandapur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "phone",
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": ""
+    },
+    {
+      "id": 30375,
+      "name": "Shshil Eye Hospital",
+      "city": "Chandrapur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Opp. General Hospital Chandrapur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "phone",
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": ""
+    },
+    {
+      "id": 30374,
+      "name": "Spandan Heart & Dibetic Hospital",
+      "city": "Chandrapur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Behind Jayant Talkies, Chandrapur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "phone",
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": ""
+    },
+    {
+      "id": 30518,
+      "name": "Sparsh Nero and Superspeciality Hospital",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Solapur, Maharashtra, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "phone",
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": ""
+    },
+    {
+      "id": 30404,
+      "name": "1. Columbia Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Dhantoli, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9422835718"
+    },
+    {
+      "id": 30416,
+      "name": "13. S.M.Vishwakarma Memorial Eye Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Kamal Talkies Chowk, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2641055"
+    },
+    {
+      "id": 30419,
+      "name": "16. Janta Maternity Home & Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Jaripatka, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9850346250"
+    },
+    {
+      "id": 30421,
+      "name": "18. Arogyam Superspeciality Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "34, Sita Nagar, Wardha Rd, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9890177523"
+    },
+    {
+      "id": 30405,
+      "name": "2. Center Point Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Medical Chowk, NP",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9372383192"
+    },
+    {
+      "id": 30423,
+      "name": "20. Abhiyog Spine & Joint Replacement Centre & Maternity Home",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "481 Nehru Nagar, Sakkardara Police Station Rd, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9373111858"
+    },
+    {
+      "id": 30425,
+      "name": "22. Asha Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Nr Lekha Nagar Cantonment, Kamptee, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9975497278"
+    },
+    {
+      "id": 30426,
+      "name": "23. Central Avenue Critical Care Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Gandhibagh, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9371266664"
+    },
+    {
+      "id": 30428,
+      "name": "25. Gillurkar Multispeciality Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "20 Reshimbagh, Umred Rd, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2751144"
+    },
+    {
+      "id": 30429,
+      "name": "26. Mahatme Eye Bank Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "2163-C, Chintaman Nagar, Nr Rajiv Nagar, Somalwada, Nagpur-25",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9371023422"
+    },
+    {
+      "id": 30430,
+      "name": "27. Metro City Hospital & Critical Care Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Sakkardara Chowk, Reshmimbag, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2746344"
+    },
+    {
+      "id": 30432,
+      "name": "29. Niramay Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "5/8 Untakhana, Medical Collage Road, Nagpur-09",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2745931"
+    },
+    {
+      "id": 30434,
+      "name": "31. Shravan Hospital & Kidney Institute",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Cement Road, Nandanvan, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2711737"
+    },
+    {
+      "id": 30436,
+      "name": "33. Star City Nursing Home & Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Tukdoji Sqr, Manewada Rd, Nagpur-24",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0712-2461560"
+    },
+    {
+      "id": 30437,
+      "name": "34. Meditrina Institute of medical Science",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "278, Central Bazar Road, Ramdaspeth Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0712-6669612"
+    },
+    {
+      "id": 30438,
+      "name": "35. GB Multicare Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Plot.No.25, Beside Panchsheel Vachanalaya, Gandhi Nagar, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0712-2222244"
+    },
+    {
+      "id": 30439,
+      "name": "36. Smile N'Glamour Dental Clinic",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Chhatrapati Sqr, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "7775056009"
+    },
+    {
+      "id": 30442,
+      "name": "39. Shri Bhavani Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Pardi, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "6782200"
+    },
+    {
+      "id": 30443,
+      "name": "40. Central India Cardiology Hospital & Research Inst.",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Gawande Layout, Opp. Sawarkar Garden, Khamla, Nagpur-15",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0712-2955157"
+    },
+    {
+      "id": 30445,
+      "name": "42. Prestos Madan\u2019s Multispecialty Hospital & Dialysis Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Ambedkar Road, Indora, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0712-2640429"
+    },
+    {
+      "id": 30446,
+      "name": "43. City Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Kalamna Road, Yerkheda, Kamptee, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "93255945952"
+    },
+    {
+      "id": 30447,
+      "name": "44. Krishna Nursing Home Multispecialty Hospital & Dialysis Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Opp- Krishi Mandi, Saoner Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "07770051155"
+    },
+    {
+      "id": 30450,
+      "name": "47. Nandini Multispecialty Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Ganesh Nagari, Behind ICICI Bank, Koradi Road, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9403322042"
+    },
+    {
+      "id": 30451,
+      "name": "48. Abninav Multispecialty Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "10 No. Puliya, Opp- Swastik School, Lashkari Bagh, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "917122641715"
+    },
+    {
+      "id": 30452,
+      "name": "49. Bhede Dental Clinic",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Bhande Plot Square, Nandanvan Cement Road, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9730273976"
+    },
+    {
+      "id": 30408,
+      "name": "5. Rashtrasant Tukdoji Maharaj Regional Cancer Hospital & Research Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Manewada Rd, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2748995"
+    },
+    {
+      "id": 30453,
+      "name": "50. Tirpude Hospital & Research Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Kamptee Road, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2640305"
+    },
+    {
+      "id": 30454,
+      "name": "51. Rughwani Child Care Centre & Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Sindhu Nagar, Jaripatka, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2643192"
+    },
+    {
+      "id": 30455,
+      "name": "52. Varunam Celebrating Life Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Central Bazar Road, Ramdaspeth, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "7447799000"
+    },
+    {
+      "id": 30456,
+      "name": "53. Cardion Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Tikekar Road, Dhantoli, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2424240"
+    },
+    {
+      "id": 30457,
+      "name": "54. Kaushlya Multispeciality Dental Clinic",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Dixit Nagar, Bus Stop, Nari Road, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "8208194761"
+    },
+    {
+      "id": 30458,
+      "name": "55. New Health City Hospital & Research Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Wardha Road, Dhantoli, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "7770002397"
+    },
+    {
+      "id": 30459,
+      "name": "56. Indriya Eye & ENT Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Central bazar Road, Ramdaspeth, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "7447443464"
+    },
+    {
+      "id": 30460,
+      "name": "57. Alexis Multispecialty Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Mankapur Square, Koradi Road, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "7887882211"
+    },
+    {
+      "id": 30462,
+      "name": "59 Shankara Superspeciality Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Near Dinanath High School, Dhantoli, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "07127120000"
+    },
+    {
+      "id": 30409,
+      "name": "6. Om Surgical & Trauma Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Gokulpeth Main Road, Coffee House Square, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2545509"
+    },
+    {
+      "id": 30463,
+      "name": "60. Asian KHMC Multispec Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Dharampeth, Nr Shankar nagar Chowk, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0712-2528120"
+    },
+    {
+      "id": 30464,
+      "name": "61. Taywade Multi Speciality Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Beltaroadi Rd, Babhulkheda, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9422334702"
+    },
+    {
+      "id": 30465,
+      "name": "62. Remedia Hospital & Research Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Tirupati Layout, Nr Rly Subway, Koradi Road, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9890922391"
+    },
+    {
+      "id": 30466,
+      "name": "63. GI Plus Gastro & Liver Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Ramdaspeth, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0712-2442888"
+    },
+    {
+      "id": 30467,
+      "name": "64. AERO (SIKHACCC) Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Beside Kadbi Square, Nr Metro Station Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9607833881"
+    },
+    {
+      "id": 30470,
+      "name": "67. LGI Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Opp Yeshwant Stadium, Dhantoli, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0712-2435177"
+    },
+    {
+      "id": 30410,
+      "name": "7. Ananatwar Eye Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Plot No.500, Powergrid Sqr, Nari Ring Road, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9823115854"
+    },
+    {
+      "id": 30473,
+      "name": "70.Integrity superspeciality hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Dighori Ring road Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "8905050101"
+    },
+    {
+      "id": 30411,
+      "name": "8. K.G. Deshpande Memorial Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "218 North Bazar Rd, Gokulpeth, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9823366485"
+    },
+    {
+      "id": 30412,
+      "name": "9. Medi Care Multispecality Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "2nd Floor, Gulmohar Complex, Mankapur, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9764754540"
+    },
+    {
+      "id": 30398,
+      "name": "ASG Eye Hospital Pvt Ltd",
+      "city": "Kalyan",
+      "state": "Maharashtra",
+      "postal_code": "421301",
+      "address": "3rd floor, Rockmount Commercial Hub, Khadakpada Circle, Khadakpada, Kalyan-(West)-421301",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9251601518"
+    },
+    {
+      "id": 30395,
+      "name": "Anant-Laxmi Hospital & Polyclinic",
+      "city": "Kalyan",
+      "state": "Maharashtra",
+      "postal_code": "421304",
+      "address": "1st Flr, New Crystal Plaza CHS, Tisgaon, Santosh Nagar, Kalyan ( E )-421304",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0251-2350504"
+    },
+    {
+      "id": 30514,
+      "name": "Anuradha Eye Hospital",
+      "city": "Sangli",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "100 Feet Road, Vishrambag, Sangli",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0233-2301939"
+    },
+    {
+      "id": 30361,
+      "name": "Bagdia Hospital",
+      "city": "Akola",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Near Civil Lines Chowk, Akola",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0724-2455492"
+    },
+    {
+      "id": 30373,
+      "name": "Brindwani Hospital",
+      "city": "Chandrapur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Patel Nagar, Near ST Stand, Chandrapur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30355,
+      "name": "Dhole Hospital (Dr. Monali Dhole)",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Rukhmini Nagar, Amravati",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0721-2566676"
+    },
+    {
+      "id": 30400,
+      "name": "Dr Agarwals Eye Hospital",
+      "city": "Kalyan",
+      "state": "Maharashtra",
+      "postal_code": "421503",
+      "address": "2nd Floor, Dream Makers, Shop No. 206-214, 216-223, Katrap Rd, above Max, Kulgaon, Badlapur, Maharashtra 421503",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "7045649696"
+    },
+    {
+      "id": 30347,
+      "name": "Dr Panjabrao Deshmukh Memorial Medical Hospital",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Panchavati, Amravati.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "7415176321"
+    },
+    {
+      "id": 30475,
+      "name": "Dr.Bapaye Eye hospital",
+      "city": "Nasik",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "CBS Rd, Shalimar, Nashik, Maharashtra 422009, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0253-2509421"
+    },
+    {
+      "id": 30341,
+      "name": "Evangeline Booth Hospital",
+      "city": "Ahmednagar",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Evangeline Booth Hospital",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0241-2345059"
+    },
+    {
+      "id": 30379,
+      "name": "Gajanan Heart & EYE Hospital Opp Telephone Bhavan Jilha Peth Jalgaon",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Gajanan Heart & EYE Hospital Opp Telephone Bhavan Jilha Peth Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0257- 2241293"
+    },
+    {
+      "id": 30346,
+      "name": "Hi Tech Multi Specialty and Research Center",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Amravati (Dr. Bonde Hospital).",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9421788006"
+    },
+    {
+      "id": 30363,
+      "name": "Hridayam Heart care centre pvt. Ltd.",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Hridayam Heart care centre pvt. Ltd.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "7391085108"
+    },
+    {
+      "id": 30479,
+      "name": "KIMS Manawata Hospitals Pvt Ltd",
+      "city": "Nasik",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "KIMS Manawata Hospitals Pvt Ltd",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9689947246"
+    },
+    {
+      "id": 30378,
+      "name": "Khadake Accident Hospital Bhaskar Market Jalgaon",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Khadake Accident Hospital Bhaskar Market Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0257- 2234443"
+    },
+    {
+      "id": 30371,
+      "name": "Mundada ENT & Eye Care Centre",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Mundada ENT & Eye Care Centre",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "02402360331"
+    },
+    {
+      "id": 30366,
+      "name": "Mundada urology and Ayurved center",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Mundada urology and Ayurved center",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2402351251"
+    },
+    {
+      "id": 30519,
+      "name": "Name of Hospital and Address",
+      "city": "Ssa",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Name of Hospital and Address",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "Contact No."
+    },
+    {
+      "id": 30516,
+      "name": "Navneet Eyes Hospital",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "165/1, Railway lines, Solapur, Maharashtra 413001, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2172310345"
+    },
+    {
+      "id": 30354,
+      "name": "Netranjali Eye Care Clinic",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Maharashtra Major State Highway 6, Square Rd, Rajapeth, Amravati, Maharashtra 444605, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0721-2560500"
+    },
+    {
+      "id": 30348,
+      "name": "Parashree Specility Hospital",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Khaparde Bagicha, Amravati.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0721-2661196"
+    },
+    {
+      "id": 30392,
+      "name": "Pratibha (EYE) Hospital 15 Onkar Nagar Jalgaon",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Pratibha (EYE) Hospital 15 Onkar Nagar Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0257- 2224417"
+    },
+    {
+      "id": 30393,
+      "name": "R.H.Agrawal Accident Hospital & Divya Jyoti EYE HOspital Nr.BSNL Staff Qtr. Jalgaon",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "R.H.Agrawal Accident Hospital & Divya Jyoti EYE HOspital Nr.BSNL Staff Qtr. Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0257-2240309"
+    },
+    {
+      "id": 30390,
+      "name": "Rajeshree Chatrapati Sahau Maharaj Multy Sp. Hospital Shahu Nagar",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Rajeshree Chatrapati Sahau Maharaj Multy Sp. Hospital Shahu Nagar",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0257-2223301"
+    },
+    {
+      "id": 30388,
+      "name": "Sara Multy Sp.Hospital",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Pl.No1 Sadashiv Nagar Behind Hotel Kasturi Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0257- 2270623"
+    },
+    {
+      "id": 30365,
+      "name": "Seth Nandlal Dhoot Hospital Pvt Ltd.",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Seth Nandlal Dhoot Hospital Pvt Ltd.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "2402478400"
+    },
+    {
+      "id": 30385,
+      "name": "Shri Sai Eye Hospital & Lasik laser Centre Ganesh Colony Jalgaon",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Shri Sai Eye Hospital & Lasik laser Centre Ganesh Colony Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "8421468602"
+    },
+    {
+      "id": 30515,
+      "name": "Solapur Cancer Center",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "near Gangamai Hospital, Ramwadi, Solapur, Maharashtra 413001, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "02172329397"
+    },
+    {
+      "id": 30351,
+      "name": "Sri Suyash Hospital",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Congress Nagar, Amravati. (Dr. Savdekar Hospital)",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0721-2676252"
+    },
+    {
+      "id": 30360,
+      "name": "Suraj Multispeciality Hospital",
+      "city": "Akola",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Shashtri Nagar, Akola",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "8888670475"
+    },
+    {
+      "id": 30595,
+      "name": "TATA Hospital",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "TATA Hospital, Parel, Mumbai",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30357,
+      "name": "Thorat Eye Hospital",
+      "city": "Akola",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Phaco surgery & Laser centre Amankha Plot, Akola",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "8888878079"
+    },
+    {
+      "id": 30368,
+      "name": "United CIIGMA institute of Medical science Pvt. Ltd.",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "United CIIGMA institute of Medical science Pvt. Ltd.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "02402366666"
+    },
+    {
+      "id": 30387,
+      "name": "Vanita Multispeciality Hospital ring Road Jalgaon",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Vanita Multispeciality Hospital ring Road Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0257-2994001"
+    },
+    {
+      "id": 30391,
+      "name": "Vishwaprabha Hospital(child&Gynec)",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Akashwani Chowk Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0257-2235758"
+    },
+    {
+      "id": 30353,
+      "name": "Vyawahare Netralaye (Eye Hospital)",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Gadge Nagar, Amravati.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "9422866490"
+    },
+    {
+      "id": 30350,
+      "name": "Yash Netralaya & Child Hospital",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Rukhmini Nagar Amravati.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0721-2579306 - 8975198059"
+    },
+    {
+      "id": 30414,
+      "name": "11. National Cancer Institute",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": "441108",
+      "address": "Outer Hingna ring rd, Mauza-Jamtha, Nagpur-441108",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "National Insurance Company Limited"
+      ],
+      "phone": "8552080000"
+    },
+    {
+      "id": 30415,
+      "name": "12. Mahure Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Ram Mandir Road, Modi No.1, Kamptee, Dist.Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "National Insurance Company Limited",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "8552888535"
+    },
+    {
+      "id": 30417,
+      "name": "14. Shat-Ayu Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Nr Hitvada, Wardha Rd, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "2447162"
+    },
+    {
+      "id": 30418,
+      "name": "15. G.T. Padole Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "17 Padole Layout, Deendayal Nagar, Nagpur-22",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "9823714759"
+    },
+    {
+      "id": 30420,
+      "name": "17. RNH Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Dhantoli, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "9960322511"
+    },
+    {
+      "id": 30422,
+      "name": "19. Lotus Hospital & Research Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "205 Omnagar, Sakkardara, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "9822230613"
+    },
+    {
+      "id": 30424,
+      "name": "21. Shri Sai Netralaya Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Jaripatka, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "3277281"
+    },
+    {
+      "id": 30427,
+      "name": "24. Apulki Vairagade Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Shirdi Ngar, Manewada Rd, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "2705873"
+    },
+    {
+      "id": 30431,
+      "name": "28. Treat Me Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "7 Hindustan Colony, Nr Sai Mandir, Wardha Road, Nagpur-15",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "2254419"
+    },
+    {
+      "id": 30406,
+      "name": "3. Arneja Institute of Cardiology Pvt. Ltd",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Ramdaspeth, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "National Insurance Company Limited"
+      ],
+      "phone": "6661800"
+    },
+    {
+      "id": 30433,
+      "name": "30. Shree Hospital & Critical Care Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "799, Om Nagar, Sakkardara Square, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "9890812215"
+    },
+    {
+      "id": 30435,
+      "name": "32. Zenith Hospital Centre of Minimal Access Surgery & Dental Care",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "141, Shivaji Nagar, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "2248794"
+    },
+    {
+      "id": 30440,
+      "name": "37. Jasleen Eye Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Wardha Road, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "8888822500"
+    },
+    {
+      "id": 30441,
+      "name": "38. NIMS Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Dhantoli, Nagpur-12",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "9356199239"
+    },
+    {
+      "id": 30407,
+      "name": "4. Evista Eye Care Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Opp Dhantoli Park, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "2459855"
+    },
+    {
+      "id": 30444,
+      "name": "41. Ambade Eye Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Indora Chowk, Kamptte road, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "0712-2631193"
+    },
+    {
+      "id": 30448,
+      "name": "45. Raut Nursing Home Multispecialty Hospital",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "11- Shankar Nagar, WHC Road, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "9673322323"
+    },
+    {
+      "id": 30468,
+      "name": "65. YES Hospital & Research Centre",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Dighori Flyover Square, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "8446508046"
+    },
+    {
+      "id": 30469,
+      "name": "66. SHRIDHA Hospital & Research Institute",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Wardha Road, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "0712- 2985296"
+    },
+    {
+      "id": 30472,
+      "name": "69. Spandan Hospital Dhantoli NAgpur",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "69. Spandan Hospital Dhantoli NAgpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "0712-244333"
+    },
+    {
+      "id": 30397,
+      "name": "AMPM 24 Hrs Hospital OM Supreme",
+      "city": "Kalyan",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Second Floor Near D Mart, Above Dominoz, Kalyan -West",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "09969565495"
+    },
+    {
+      "id": 30574,
+      "name": "ASG Hospital Private Limited",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "postal_code": "431001",
+      "address": "ASG Hospital Private Limited, AG Prime House No. 5- 5-57, Kranti Chowk, Osmanpura, Railway Station Road, Aurangabad, 431001",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "8875020446"
+    },
+    {
+      "id": 30369,
+      "name": "ASG Hospital Pvt. Ltd.",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "ASG Hospital Pvt. Ltd.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "8875031115"
+    },
+    {
+      "id": 30651,
+      "name": "Alpine Diagnostic Centre LLP",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "postal_code": "400604",
+      "address": "Alpine Diagnostic Centre LLP, C/o KVK Engg., Plot No. A232, Road No. 21Y, Nehru Nagar, Wagle Industrial Estate, Thane West, 400604",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "7400345679 7400345675 9372187713 9769232640"
+    },
+    {
+      "id": 30343,
+      "name": "Anandrishiji Hospital & Medical reasearch center",
+      "city": "Ahmednagar",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Anandrishiji Hospital & Medical reasearch center",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "0241-2320473"
+    },
+    {
+      "id": 30396,
+      "name": "Anil Eye Hospital",
+      "city": "Kalyan",
+      "state": "Maharashtra",
+      "postal_code": "421301",
+      "address": ", Ground Floor, Pyara Decks Bldg, Chiken Ghar Birla College Road, Kalyan (West)- 421301",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "9321301326"
+    },
+    {
+      "id": 30382,
+      "name": "Arushi Hospital Dr. Parkshit Baviskar(MD Med)",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "19Ring Road Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "0257-2232369"
+    },
+    {
+      "id": 30381,
+      "name": "Ashtvinayak Hospital Critical care Centre Ganesh Nagar Ring Road Jalgaon",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": "411052",
+      "address": "Ashtvinayak Hospital Critical care Centre Ganesh Nagar Ring Road Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "9168912433"
+    },
+    {
+      "id": 30477,
+      "name": "Ashwini MultiSpeciality Hospital",
+      "city": "Nasik",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Ashwini Hospital, Prakash Petrol Pump, Chowk, No 5, B-h, Govind Nagar, Nashik, Maharashtra 422009, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "0253-2472552"
+    },
+    {
+      "id": 30364,
+      "name": "Aurangabad Institute of Medical sciences pvt.Ltd(AIMS) Hospital",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Aurangabad Institute of Medical sciences pvt.Ltd(AIMS) Hospital",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "2402390755"
+    },
+    {
+      "id": 30476,
+      "name": "Birla Eye Hospital",
+      "city": "Nasik",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "B-180, Trambakeshwar Rd, opposite Zilla Parishad, near Pooja Internatinal Hotel, Opp. Zilla Parishad, Trimbak Naka, Shalimar, Nashik, Maharashtra 422001, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "0253-2506666"
+    },
+    {
+      "id": 30342,
+      "name": "Chaitanya eye Clinic",
+      "city": "Ahmednagar",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Chaitanya eye Clinic",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "0241-2326096"
+    },
+    {
+      "id": 30340,
+      "name": "Dr.Sunil Jadhav Hospital",
+      "city": "Ahmednagar",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Dr.Sunil Jadhav Hospital",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "0241-2328410"
+    },
+    {
+      "id": 30399,
+      "name": "Fortis Hospital Ltd",
+      "city": "Kalyan",
+      "state": "Maharashtra",
+      "postal_code": "421301",
+      "address": "Opp APMC Market, Bail Bazar, Shil Rd, Kalyan-421301",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "8879469847"
+    },
+    {
+      "id": 30386,
+      "name": "Gayatri Hospital (Urologist)",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Radhakrushna Colony NH No6 Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "0257-2254408"
+    },
+    {
+      "id": 30349,
+      "name": "Himanshu Deshmukh Eye Hospital",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Irwin Square, Amravati.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "0721-2677679"
+    },
+    {
+      "id": 30403,
+      "name": "Infigo Eye care Hospital",
+      "city": "Ratnagiri",
+      "state": "Maharashtra",
+      "postal_code": "415612",
+      "address": "Shop No.2/3/4, Shanta Sankul, Salvi Bus Stop, Ratnagiri, Maharashtra-415612",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "9136636987"
+    },
+    {
+      "id": 30384,
+      "name": "Jeevan Jyoti Cancer Hospital",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Swatntra Chowk Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "0257-2238488"
+    },
+    {
+      "id": 30480,
+      "name": "Life Care Hospital",
+      "city": "Nasik",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "New Nashik, Mumbai, Agra Highway, Lekha Nagar, Nashik, Maharashtra 422009, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "0253-6716666"
+    },
+    {
+      "id": 30344,
+      "name": "Lifeline Hospital",
+      "city": "Beed",
+      "state": "Maharashtra",
+      "postal_code": "431122",
+      "address": "Nagar Naka, Beed-431122",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "02442-299180"
+    },
+    {
+      "id": 30367,
+      "name": "Medicover Hospital",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "postal_code": "431003",
+      "address": "Medicover Hospital",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "2406661111"
+    },
+    {
+      "id": 30650,
+      "name": "Medilab Diagnostic Centre",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "postal_code": "400703",
+      "address": "Medilab Diagnostic Centre, 1405 & 1406, B-Wing, 14th Floor, Arihant Aura Turbhe MIDC, Thane, Belapur Road, Opp. Turbhe Railway Station West, 400703",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "9167875391 9322776539"
+    },
+    {
+      "id": 30359,
+      "name": "Murarka Hospital",
+      "city": "Akola",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Fracture & Accident Clinic, Durga Chowk, Jatharpeth Road Akola",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "0724-2411206"
+    },
+    {
+      "id": 30513,
+      "name": "Nandadeep Eye Hospital",
+      "city": "Sangli",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Sangli. Opp. Patidar Bhavan, Madhavnagar Raod, Sangli",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "0233-2621726"
+    },
+    {
+      "id": 30583,
+      "name": "Niramay Hospital 80 Feet Road",
+      "city": "Dhule",
+      "state": "Maharashtra",
+      "postal_code": "424001",
+      "address": "Niramay Hospital 80 Feet Road, NearNatraj Talkies, Dhule, 424001",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "9423978907 9850655525"
+    },
+    {
+      "id": 30572,
+      "name": "Onkar Hospital",
+      "city": "Ahmednagar",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Onkar Hospital, Supa, in front of Bajar Tal. Supa, Tal Parner, Ahmednagar",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "9850391717"
+    },
+    {
+      "id": 30358,
+      "name": "Ozone Multispeciality Hospital",
+      "city": "Akola",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Kedia Plot, Akola",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "8600000251"
+    },
+    {
+      "id": 30652,
+      "name": "Panacea Healthcare & Diagnostic Center Pvt. Ltd.",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "postal_code": "400614",
+      "address": "Panacea Healthcare & Diagnostic Center Pvt. Ltd., Shop No. 12, Punit Tower 1, Sector 11, CBD Belapur, Navi Mumbai 400614",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "9930271255 8652384293"
+    },
+    {
+      "id": 30356,
+      "name": "Radiant Hospital",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Kalyan Nagar, Amravati.",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "9975249886"
+    },
+    {
+      "id": 30517,
+      "name": "Raghoji ENT & MATERNITY HOSPITAL",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "588, Shakar Path, near Markandeya chowk, Bhadravathi Peth, Solapur, Maharashtra 413005, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "02172329707"
+    },
+    {
+      "id": 30474,
+      "name": "Ramole Eye Hospital & Dental Clinic",
+      "city": "Nasik",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "First Floor, Sharanpur Link Rd, opposite Saint Andrews Church, Near Canada Corner, Sahjeevan Colony, Nashik, Maharashtra 422005, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "0253-2318126"
+    },
+    {
+      "id": 30620,
+      "name": "S. M. Vishwakarma Memorial Eye Hospital Dr. Ambedkar Road",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": "440017",
+      "address": "S. M. Vishwakarma Memorial Eye Hospital Dr. Ambedkar Road, Kamal Chowk, Nagpur, Maharashtra, 440017",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "9423425578"
+    },
+    {
+      "id": 30370,
+      "name": "Saoji Multispeciality Hospital",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Saoji Multispeciality Hospital",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "02402331991"
+    },
+    {
+      "id": 30511,
+      "name": "Sarwate Eye Clinic & Laser Center Unit of Dr Agarwals Eye Hospital",
+      "city": "Satara",
+      "state": "Maharashtra",
+      "postal_code": "415001",
+      "address": "482, A/3, near Old RTO, Suryawanshi Colony, Sadar Bazar, Satara, Maharashtra 415001",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": true,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "7045649696"
+    }
+  ],
+  "weak_name_gaps": [
+    {
+      "id": 30589,
+      "name": "Kantai Netralaya",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": "425001",
+      "address": "Kantai Netralaya, Old Pipe Factory, Jain Pipe Nagar, Nimkhedi Road, Jalgaon, Maharashtra, 425001",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "9372409468"
+    },
+    {
+      "id": 30607,
+      "name": "Swaraashi Netralaya",
+      "city": "Mumbai Suburban",
+      "state": "Maharashtra",
+      "postal_code": "400080",
+      "address": "Swaraashi Netralaya, 605, 6th floor, Neptune Uptown Building, Opp. Post Office, N.S. Road, Mulund,(W.), Maharashtra, 400080",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "National Insurance Company Limited",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "9892657759 8591772022"
+    },
+    {
+      "id": 30614,
+      "name": "Sarakshi Netralalya",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": "440025",
+      "address": "Sarakshi Netralalya, Plot No. 19, Rajiv Nagar, Near Jai Prakash Metro Station, Somalwada, Wardha Road, Nagpur 440025",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "8390347022 8806667949 8806381166"
+    },
+    {
+      "id": 30656,
+      "name": "Apoorva Diagnostic & Health Care (A Unit of Vittals Medicare Pvt. Ltd.) 6th Floor",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "postal_code": "401107",
+      "address": "Apoorva Diagnostic & Health Care (A Unit of Vittals Medicare Pvt. Ltd.) 6th Floor, Bhaktivedanta Hospitals & Research Institute, Sristi Sector- 1, Mira Road East, Thane, 401107",
+      "website": null,
+      "source": "ESI SST tie-up HCOs (13.01.2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited",
+        "Employees State Insurance (ESI)"
+      ],
+      "phone": "9224110191 7276861136"
+    },
+    {
+      "id": 30687,
+      "name": "Apex Kidney Care Pvt Ltd",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411017",
+      "address": "C/O, Plot No 242, Ground Floor, Burute Hospital, Opp Pimpri Rly Stn,",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30699,
+      "name": "Golwilkar Metropolis Health Services (Ii Pvt. Ltd.,)",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411004",
+      "address": "2, Abhyudaya Appartments 7714-Bhandarikar Road",
+      "website": null,
+      "source": "HDFC ERGO Pune network list",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30413,
+      "name": "10. Sarakshi Netralaya",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "P.No.19, Rajiv Nagar, Somalwada, Nagpur-25",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "2295690"
+    },
+    {
+      "id": 30723,
+      "name": "Surya Mother And Child Care Pvt Ltd",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411057",
+      "address": "Surya Mother And Child Care Pvt Ltd Sr. No. 8 Near Bhujbal Chowk Mumbai Hinjawadi, Wakad Rd, Bhujbal Vasti, Wakad, Pune 411057",
+      "website": null,
+      "source": "Go Digit Pune cashless network (official city page)",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Go Digit General Insurance Limited"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30533,
+      "name": "Floor",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Floor, Geres Imperium Oasis,",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30534,
+      "name": "Office No. 1",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Office No. 1, Ground Floor,",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30535,
+      "name": "Opp. Adinath Society",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Opp. Adinath Society, Pune \u2014",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30537,
+      "name": "SNo.94/1/B/1/2 Jai Bhavani",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "SNo.94/1/B/1/2 Jai Bhavani",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30539,
+      "name": "3rd Floor",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "3rd Floor, Above Fab India, Opp",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30545,
+      "name": "Sassoon Road. Opp-Ladkatwadi",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Sassoon Road. Opp-Ladkatwadi, 7 T eghs@jehangirhos",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30548,
+      "name": "BHOSARI",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "BHOSARI, ) Sector I, > Indrayani Ti: er 1 Hospital",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30551,
+      "name": "D-Y. Patil College Road",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "D-Y. Patil College Road, Near",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30552,
+      "name": "Construction House",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Construction House,Ground",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30553,
+      "name": "Maharaj Mandir",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Maharaj Mandir, Chh,",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30554,
+      "name": "PVILTD",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "PVILTD, Sccior A.Plot No20, e",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30555,
+      "name": "Chickalthana",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Chickalthana, Jalna Road. Ch, Hospital",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30556,
+      "name": "6. CIDCO",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "6. CIDCO, Chh. Sanbhaji Nagar- Hospital",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30557,
+      "name": "Association With Olive",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Association With Olive",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30558,
+      "name": "Sy.No. 163/1+2A+2B/1",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Sy.No. 163/1+2A+2B/1, CTS 8805916278",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30559,
+      "name": "2\u2122 Floor",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "2\u2122 Floor, Gaurihar, Saras Baug 04.032030 rmoAsl w@iaocilnd",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30561,
+      "name": "Sciences Pyt Ltd",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Sciences Pyt Ltd, Plot No. 6&7, T",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30562,
+      "name": "Building NHT 1",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Building NHT 1, Flat No. 11,",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30563,
+      "name": "PlotNo. 9",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "PlotNo. 9, Gr & 1* Floor,",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30564,
+      "name": "Vaibhay Complex",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Vaibhay Complex, Narayan Plaza, i 24.09.2029 Raman cghsramandentalcsn",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30565,
+      "name": "Station Road",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Station Road, Beside Hotel At",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30566,
+      "name": "PlotNo. 70. E Ward",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "PlotNo. 70. E Ward, Near Hotel mai.com",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30568,
+      "name": "LIMITED",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "LIMITED, CTS. No. 10247, A/5, 11102027 al.com",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30569,
+      "name": "SOLAPUR",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "SOLAPUR, Survey No. 710/1,",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30325,
+      "name": "AMEYA NETRALAYA",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "2nd Floor, Sant Bhoomi Co- operative Society, Behind Nigdi Bus Stop, Nigdi, Pune, Maharashtra 411044",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "020-27662060 020-27662069"
+    },
+    {
+      "id": 30332,
+      "name": "DISHA NETRALAYA Empanelled w.e.f. 13/03/2015",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "21/459-A, YAMUNA NAGAR, NIGDI, PUNE - 411 044",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "9822014401"
+    },
+    {
+      "id": 30337,
+      "name": "OM PATHOLOGY LABORATORY",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Trigun,1st floor, S.No 177, Plot No 2A,, Lokmanya Nagar, Sadashiv Peth, Pune, Maharashtra 411030",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": false,
+      "existing_facilities": [
+        "Laboratory and Diagnostic Services"
+      ],
+      "existing_insurers": [],
+      "phone": "020-24331058 020-24339674 020-24327133"
+    },
+    {
+      "id": 30338,
+      "name": "SRL LIMITED",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Show Room No.1 & Shop No.7, First Floor, Matrix IT Park, Near Shopper's Stop, Old Pune-Mumbai Highway, Wakdewadi, Shivaji Nagar, Pune, Maharashtra 411005",
+      "website": null,
+      "source": "CGHS Pune empanelled hospitals (2015 OM)",
+      "missing": [
+        "insurance"
+      ],
+      "good_name": false,
+      "existing_facilities": [
+        "Laboratory and Diagnostic Services"
+      ],
+      "existing_insurers": [],
+      "phone": "020-30251200 020-30251202 020-30251203"
+    },
+    {
+      "id": 30345,
+      "name": "Phoenix Critical Care and Surgical Unit",
+      "city": "Beed",
+      "state": "Maharashtra",
+      "postal_code": "431122",
+      "address": "Taj Plaza, Jalana Road, Beed-431122",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited",
+        "SBI General Insurance Company Limited",
+        "The New India Assurance Company Limited",
+        "The Oriental Insurance Company Limited",
+        "United India Insurance Company Limited"
+      ],
+      "phone": "9822520208"
+    },
+    {
+      "id": 30352,
+      "name": "Getlife Health Care Pvt Ltd",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Get Life Hospital Rukhmini Nagar Amravati",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0721-2571357"
+    },
+    {
+      "id": 30380,
+      "name": "Vasudev Netralay Bhangale Complex Ayodhya Nagar at Vanangaon Taluka Bhisawal Dist. Jalgaon",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Vasudev Netralay Bhangale Complex Ayodhya Nagar at Vanangaon Taluka Bhisawal Dist. Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited"
+      ],
+      "phone": "8308262744"
+    },
+    {
+      "id": 30383,
+      "name": "Vivekanand Netralaya",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "8 Gurukul colony Nr. M.J.College Jalgaon",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited"
+      ],
+      "phone": "0257- 2233893"
+    },
+    {
+      "id": 30394,
+      "name": "Bhagwati Healthcare Pvt Ltd",
+      "city": "Kalyan",
+      "state": "Maharashtra",
+      "postal_code": "421503",
+      "address": "Plot No.02, Rameshwadi Kulgaon -Badlapur Rd, Badalapur ( W) -421503",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "National Insurance Company Limited"
+      ],
+      "phone": "0251-2670726"
+    },
+    {
+      "id": 30401,
+      "name": "Dr Agarwal\u2019s Eye Hospita",
+      "city": "Kalyan",
+      "state": "Maharashtra",
+      "postal_code": "421503",
+      "address": "1st Floor, Sai Prasad Apartment, behind Railway Station, Badlapur West, Sarvodaynagar, Manjarli, Badlapur, Maharashtra 421503",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "7045649696"
+    },
+    {
+      "id": 30449,
+      "name": "46. Eye Infirmary & Laser",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "6-Laxmi Vaibhav Complex, Bajaj Nagar, Nagpur",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0712-254391"
+    },
+    {
+      "id": 30524,
+      "name": "Pr:Ni i lapwa r Hospit ; al And ICU",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Pr:Ni i lapwa r Hospit ; al And ICU",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30525,
+      "name": "Office No. 401",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Office No. 401,402, 4\" Floor, Tiec ;",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30526,
+      "name": "Nagar",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Nagar, near Airport Road, Near",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "ICICI Lombard General Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30530,
+      "name": "Magarpatta City Road",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "Magarpatta City Road, Hadapsar,",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30531,
+      "name": "pR. MAKAN SURGICAL",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "pR. MAKAN SURGICAL",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "phone",
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": ""
+    },
+    {
+      "id": 30527,
+      "name": "Oswals Dental And Orthodontic",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411037",
+      "address": "Oswals Dental And Orthodontic",
+      "website": null,
+      "source": "CGHS Pune Empanelment Order 29.10.2026",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "9011008597"
+    },
+    {
+      "id": 30496,
+      "name": "DR MAKAN SURGICAL MATERNITY& ACCIDENT GANGA NAGAR OLD SANGVI PUNE 411027",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411027",
+      "address": "DR MAKAN SURGICAL MATERNITY& ACCIDENT GANGA NAGAR OLD SANGVI PUNE 411027",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "HDFC ERGO General Insurance Company Limited",
+        "ICICI Lombard General Insurance Company Limited",
+        "IFFCO Tokio General Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "020-27281175"
+    },
+    {
+      "id": 30512,
+      "name": "Dr. P.B.Karnalkar",
+      "city": "Sangli",
+      "state": "Maharashtra",
+      "postal_code": null,
+      "address": "M.B.B.S., D(Orth) Orthopaedic Hospital Sangli",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities",
+        "insurance"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [],
+      "phone": "0233-2625084"
+    },
+    {
+      "id": 30520,
+      "name": "Ashwini Shakari Rugnalaya & Sansbodhan Kendra niy",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "postal_code": "413003",
+      "address": "Survey No. 7107/1 Plot No. 180, North, S Sadar Bazar, South Sadar Bazar, Jawaharlal Housing Society, Keshav Nagra, Solapur, Maharashtra 413003, India",
+      "website": null,
+      "source": "BSNL MH Telecom Circle empaneled hospitals (2026)",
+      "missing": [
+        "facilities"
+      ],
+      "good_name": false,
+      "existing_facilities": [],
+      "existing_insurers": [
+        "IFFCO Tokio General Insurance Company Limited",
+        "Central Government Health Scheme (CGHS)"
+      ],
+      "phone": "9371289878"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "count": 6283,
+  "sample": [
+    {
+      "name": "21St Century Hospital",
+      "address": "Doctor Lane No 2 Besides Sbi Bank",
+      "city": "Nanded",
+      "state": "Maharashtra",
+      "postal_code": "431601",
+      "phone": null,
+      "email": null,
+      "source": "MH bulk import:ICICI_Lombard.Updated.json",
+      "source_record": "{\"source\": \"ICICI_Lombard.Updated.json\", \"rohini_id\": null}",
+      "emergency_suitable": true,
+      "is_verified": false,
+      "location_precision": null
+    },
+    {
+      "name": "7 Orange Healthcare Organization Llp",
+      "address": "Survey No: 2 Plot No 74 Pawana Nagar Chincwad Near Fatehchand Jain High School",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411033",
+      "phone": null,
+      "email": null,
+      "source": "MH bulk import:ICICI_Lombard.Updated.json",
+      "source_record": "{\"source\": \"ICICI_Lombard.Updated.json\", \"rohini_id\": null}",
+      "emergency_suitable": true,
+      "is_verified": false,
+      "location_precision": null
+    },
+    {
+      "name": "Aadhar Super Speciality Private Limited",
+      "address": "Old Rto Railway Lines",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "postal_code": "413001",
+      "phone": null,
+      "email": null,
+      "source": "MH bulk import:ICICI_Lombard.Updated.json",
+      "source_record": "{\"source\": \"ICICI_Lombard.Updated.json\", \"rohini_id\": null}",
+      "emergency_suitable": true,
+      "is_verified": false,
+      "location_precision": null
+    },
+    {
+      "name": "Aaditya Hospital",
+      "address": "Main Chowk Vishrambag",
+      "city": "Sangli",
+      "state": "Maharashtra",
+      "postal_code": "416416",
+      "phone": null,
+      "email": null,
+      "source": "MH bulk import:ICICI_Lombard.Updated.json",
+      "source_record": "{\"source\": \"ICICI_Lombard.Updated.json\", \"rohini_id\": null}",
+      "emergency_suitable": true,
+      "is_verified": false,
+      "location_precision": null
+    },
+    {
+      "name": "Aakanksha Maternity And Nursing Home",
+      "address": "401/501, Navkar Bhavan 301, 66, Rd Number 7, Daulat Nagar, Borivali East, Mumbai, Maharashtra 400066",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "postal_code": "400066",
+      "phone": null,
+      "email": null,
+      "source": "MH bulk import:ICICI_Lombard.Updated.json",
+      "source_record": "{\"source\": \"ICICI_Lombard.Updated.json\", \"rohini_id\": null}",
+      "emergency_suitable": true,
+      "is_verified": false,
+      "location_precision": null
+    }
+  ],
+  "stats": {
+    "cand_new": 6655,
+    "cand_merged": 2389,
+    "skip_nonhosp": 5,
+    "skip_badkey": 26,
+    "skip_non_mh": 3,
+    "already_in_db": 372
+  }
+}

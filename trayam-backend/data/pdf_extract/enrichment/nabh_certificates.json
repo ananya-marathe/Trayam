@@ -1,0 +1,130 @@
+[
+  {
+    "name": "Jupiter Lifeline Hospitals Ltd.",
+    "address": "Baner-Pimple Nilakh Road, Near Ambedkar Bridge Baner, Haveli, Pune - 411045, Maharashtra",
+    "city": "Pune",
+    "pincode": "411045",
+    "facilities": [
+      {
+        "facility_id": 5,
+        "temp_id": null,
+        "evidence": "critical care"
+      },
+      {
+        "facility_id": 6,
+        "temp_id": null,
+        "evidence": "ct scan"
+      },
+      {
+        "facility_id": 7,
+        "temp_id": null,
+        "evidence": "mri"
+      },
+      {
+        "facility_id": 13,
+        "temp_id": null,
+        "evidence": "blood bank"
+      },
+      {
+        "facility_id": null,
+        "temp_id": "NEW_DIALYSIS",
+        "evidence": "dialysis"
+      },
+      {
+        "facility_id": 4,
+        "temp_id": null,
+        "evidence": "pulmonary medicine"
+      },
+      {
+        "facility_id": 11,
+        "temp_id": null,
+        "evidence": "orthopedic"
+      },
+      {
+        "facility_id": 2,
+        "temp_id": null,
+        "evidence": "cardiology"
+      },
+      {
+        "facility_id": 20,
+        "temp_id": null,
+        "evidence": "emergency medicine"
+      },
+      {
+        "facility_id": 21,
+        "temp_id": null,
+        "evidence": "laboratory services"
+      }
+    ],
+    "facilities_text_source": "NABH scope of accreditation",
+    "valid_from": "July 20, 2023",
+    "valid_until": "July 01, 2027",
+    "accreditation": "NABH",
+    "certificate": "H-2020-0723_5th_Edition_Revised.pdf",
+    "source_document": "H-2020-0723_5th_Edition_Revised.pdf"
+  },
+  {
+    "name": "Manipal Hospital Baner",
+    "address": "Baner, Pune - 411045, Maharashtra",
+    "city": "Pune",
+    "pincode": "411045",
+    "facilities": [
+      {
+        "facility_id": 5,
+        "temp_id": null,
+        "evidence": "critical care"
+      },
+      {
+        "facility_id": 6,
+        "temp_id": null,
+        "evidence": "ct scanning"
+      },
+      {
+        "facility_id": 7,
+        "temp_id": null,
+        "evidence": "mri"
+      },
+      {
+        "facility_id": 13,
+        "temp_id": null,
+        "evidence": "blood bank"
+      },
+      {
+        "facility_id": null,
+        "temp_id": "NEW_DIALYSIS",
+        "evidence": "dialysis"
+      },
+      {
+        "facility_id": 12,
+        "temp_id": null,
+        "evidence": "neurosurg"
+      },
+      {
+        "facility_id": 11,
+        "temp_id": null,
+        "evidence": "orthopaedic"
+      },
+      {
+        "facility_id": 2,
+        "temp_id": null,
+        "evidence": "cardiology"
+      },
+      {
+        "facility_id": 20,
+        "temp_id": null,
+        "evidence": "emergency medicine"
+      },
+      {
+        "facility_id": 21,
+        "temp_id": null,
+        "evidence": "laboratory services"
+      }
+    ],
+    "facilities_text_source": "NABH scope of accreditation",
+    "valid_from": "October 26, 2023",
+    "valid_until": "October 25, 2027",
+    "accreditation": "NABH",
+    "certificate": "H-2023-1260_5th_Edition.pdf",
+    "source_document": "H-2023-1260_5th_Edition.pdf"
+  }
+]

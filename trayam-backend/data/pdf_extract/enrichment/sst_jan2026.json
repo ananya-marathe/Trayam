@@ -1,0 +1,4835 @@
+{
+  "document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+  "count": 154,
+  "hospitals": [
+    {
+      "name": "Swasthya Hospital Medical Research Center",
+      "address": "Swasthya Hospital Medical Research Center, Laltaki Road, Near Anna Bhau Sathe Chowk, Ahmednagar 414001",
+      "region": "Ahilyanagar (Ahmednagar)",
+      "city": "Ahmednagar",
+      "phone": "9665301350 8983746505",
+      "email": "swasthyahospitalcashless@ gmail.com",
+      "facilities_text": "Cardiology, Nephrology, Blood Bank (Outsource) CT Scan, MRI (Outsource), Echo, TMT cardiography, Scan of other body parts, Specialized Bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "03.12.2024",
+      "valid_until": "02.12.2026",
+      "page": 1,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Impulse Plus Hospital Private Limited",
+      "address": "Impulse Plus Hospital Private Limited, Plot No. 11, Sl. No. 1/1, Savedi Naka, Savedi, Ahmednagar, 414003",
+      "region": "Ahilyanagar (Ahmednagar)",
+      "city": "Ahmednagar",
+      "phone": "7378764545",
+      "email": "impulseplushospital@gmail. com,",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Gastroenterology, Gastrointestinal Surgery, Endocrinology, Endocrine surgery, Urology, Nephrology, Dialysis, Urology, Plastic Surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Level-2 Ultrasound CT Scan, MRI, Echo, TMT cardiography, Scan of other body parts, Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "17.02.2025",
+      "valid_until": "16.02.2027",
+      "page": 1,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Onkar Hospital",
+      "address": "Onkar Hospital, Supa, in front of Bajar Tal. Supa, Tal Parner, Ahmednagar",
+      "region": "Ahilyanagar (Ahmednagar)",
+      "city": "Ahmednagar",
+      "phone": "9850391717",
+      "email": "onkarhospiandicu@gmail.co m",
+      "facilities_text": "Neurology Onco Surgery Urology Gastroenterology Gastrointestinal surgery Endocrinology 6. Burns (excluding cosmetic surgery) Nil",
+      "facilities": [],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 1,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Primecare Multispeciality Hospital Doke Nagar",
+      "address": "Primecare Multispeciality Hospital Doke Nagar, Ekwira Chowk, Pipeline Road, Savedi, Ahmednagar, 414003",
+      "region": "Ahilyanagar (Ahmednagar)",
+      "city": "Ahmednagar",
+      "phone": "0241-2432222 9326105739",
+      "email": "primecrecashless@gmail.co m",
+      "facilities_text": "Cardiology and Cardiothoracic Vascular Surgery Neurology and Neurosurgery Medical Oncology, Onco Surgery and Radiotherapy Urology / Nephrology / Dialysis CT Scan Echo, TMT cardiography Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/ per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "06.11.2026",
+      "valid_until": "05.11.2028",
+      "page": 1,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Waluj Hospital",
+      "address": "Waluj Hospital, Plot No. 494, Gut No. 181, Tisgaon Village, Waluj Mahanagar I CIDCO, Dist Aurangabad 431136",
+      "region": "Chhatrapati Sambhajinagar (Aurangabad)",
+      "city": "Aurangabad",
+      "phone": "9011789606 9823079244 9823665667",
+      "email": "walujhospital1@gmail.com, drrahulbjawale@gmail.com",
+      "facilities_text": "Cardiology, Neurology, Neurosurgery, Medical Oncology, Oncosurgery, Urology, Dialysis, Gastroenterology, Plastic Surgery(excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Level-2 Ultrasound CT Scan, Echo, TMT cardiography, Scan of other parts of body, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "23.05.2022",
+      "valid_until": "23.02.2027",
+      "page": 1,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Aurangabad Institute of Medical Sciences Pvt Ltd",
+      "address": "Aurangabad Institute of Medical Sciences Pvt Ltd, Plot No. 20, Sector A, Jalgaon Road, CIDCO N- 11, Chatrapati Sambhaji Nagar (Aurangabad) 431003",
+      "region": "Chhatrapati Sambhajinagar (Aurangabad)",
+      "city": "Aurangabad",
+      "phone": "9370590973 9730936966",
+      "email": "vrnjaiswal@yahoo.com",
+      "facilities_text": "Cardiology, Neurology, Urology, Nephrology, Medical Oncology, Onco Surgery, Gastroenterology and Gastrointestinal surgery, Blood Bank CT Scan, Echo, TMT cardiography, Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "09.08.2024",
+      "valid_until": "08.08.2026",
+      "page": 1,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "ASG Hospital Private Limited",
+      "address": "ASG Hospital Private Limited, AG Prime House No. 5- 5-57, Kranti Chowk, Osmanpura, Railway Station Road, Aurangabad, 431001",
+      "region": "Chhatrapati Sambhajinagar (Aurangabad)",
+      "city": "Aurangabad",
+      "phone": "8875020446",
+      "email": "empanelment@asgeyehospi tal.com, aurangabad@asgeyehospita l.com",
+      "facilities_text": "Vitreous Retinal Management Surgery NIL",
+      "facilities": [],
+      "valid_from": "27.11.2024",
+      "valid_until": "26.11.2026",
+      "page": 1,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Dr. Hedgewar Rugnalaya",
+      "address": "Dr. Hedgewar Rugnalaya, 15309/1, Gut No 04, Near Gajanan, Pratishthan Maharaj Mandr, Garkheda Parisar, Chhatrapti Sambhajinagar, Maharashtra, 431005",
+      "region": "Chhatrapati Sambhajinagar (Aurangabad)",
+      "city": "Aurangabad",
+      "phone": "9158905828",
+      "email": "daulat- lokhande@hedgewar.org ganesh- shinde@hedgewar.org",
+      "facilities_text": "Cardiology and Cardiothoracic Vascular Surgery Pediatric Surgery Medical Oncology, Onco Surgery, Radiotherapy Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Organ Transplant, Vitreous retinal management surgery, NICU Level-3, Level-2 Ultrasound, Dental procedure listed in CGHS, Blood Bank. CT Scan, MRI, Echo, TMT cardiography, Scan of other body parts, Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "23.01.2025",
+      "valid_until": "22.01.2027",
+      "page": 1,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Jeevandayee Multispeciality Hospital Pvt. Ltd. 125",
+      "address": "Jeevandayee Multispeciality Hospital Pvt. Ltd. 125, CIDCO Waluj, Mahanagar-4, Growth Centre, Golwadi, Near Gramin Bank Head Office, Aurangabad, 431136",
+      "region": "Chhatrapati Sambhajinagar (Aurangabad)",
+      "city": "Aurangabad",
+      "phone": "9970153597 9730043597",
+      "email": "jeevandayeemultispecialityh osp@gmail.com",
+      "facilities_text": "Neurosuregry, Urology, Plastic Surgery, Burns Management, Reconstructive Surgery, Nil",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        }
+      ],
+      "valid_from": "29.05.2025",
+      "valid_until": "28.05.2027",
+      "page": 1,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Saoji Multispeciality Hospital 32",
+      "address": "Saoji Multispeciality Hospital 32, Shriniketan colony, Jalna Road, Aurangabad (Chh. Sambhajinagar), 431001",
+      "region": "Chhatrapati Sambhajinagar (Aurangabad)",
+      "city": "Aurangabad",
+      "phone": "9822431891 0240-2331991",
+      "email": "sgsaoji@yahoo.co.in",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Neurosurgery Medical Oncology, Onco Surgery Urology MRI 2D Echo",
+      "facilities": [
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 1,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Mamta Memorial Hospital X-28",
+      "address": "Mamta Memorial Hospital X-28, Near Post Office, Bajajnagar, Waluj MIDC, Aurangabad, 431136",
+      "region": "Chhatrapati Sambhajinagar (Aurangabad)",
+      "city": "Aurangabad",
+      "phone": "8149803979 7057121828",
+      "email": "cashless.mamtahospital@g mail.com",
+      "facilities_text": "Neurosurgery Pediatric Surgery Medical Oncology Onco Surgery Urology Nephrology Gastroenterology Gastrointestinal surgery Burns (excluding cosmetic surgery) Nil",
+      "facilities": [
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 1,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Sanjeevani Children's Hospital Kushalnagar",
+      "address": "Sanjeevani Children's Hospital Kushalnagar, Plot No - 14 & 15, Jalna Road, Near Patidar Bhavan, Aurangabad, 431001",
+      "region": "Chhatrapati Sambhajinagar (Aurangabad)",
+      "city": "Aurangabad",
+      "phone": "9822038400 9960150487",
+      "email": "sanjeevanich123@gmail.co m, sanjeevanichildrenhospital @gmail.com,",
+      "facilities_text": "Pediatric Cardiology Neurology Pediatric Surgery NICU Level-3 Nil",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 2,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Manik Hospital and Reserach Centre",
+      "address": "Manik Hospital and Reserach Centre, Plot No.6 & 7, Shivneri Nagar,Near Jawahar Nagar Police Station,Garkheda, Aurangabad (Chhatrapati Sambhaji Nagar)",
+      "region": "Chhatrapati Sambhajinagar (Aurangabad)",
+      "city": "Aurangabad",
+      "phone": "9822038859 9822172061",
+      "email": "manikhospital@yahoo.co.in , kondpalle@gmail.com",
+      "facilities_text": "Cardiology C a r d i o t h o r a c ic Vascular Surgery Neurology Neurosurgery Pediatric Surgery Medical Oncology Onco Surgery. Urology Nephrology Dialysis Gastrointestinal Surgery Endocrinology NICU Level-3 Level-2 Ultrasound CT scan Echo, TMT Cardiography Scan of other body parts",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 2,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Seth Nandlal Dhoot Hospital Limited A1",
+      "address": "Seth Nandlal Dhoot Hospital Limited A1, MIDC, Chikalthana,Jalna Road,Chhatrapati Sambhajinagar \u2013 431210.",
+      "region": "Chhatrapati Sambhajinagar (Aurangabad)",
+      "city": "Aurangabad",
+      "phone": "0240-2478500 9225334183 9225334163",
+      "email": "marketing@dhoothospital.c om",
+      "facilities_text": "Cardiology C a r d i o t h o r a c i c V a s c u l a r Surgery Neurology Neurosurgery Medical Oncology Onco Surgery Radiotherapy Urology Nephrology Organ Transplant (Renal) CT Scan MRI Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/ per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 2,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Indrakshi Eye Care",
+      "address": "Indrakshi Eye Care, Takiya Ward, Rajiv Gandhi Square, Bhandara, 441904",
+      "region": "Bhandara",
+      "city": "Bhandara",
+      "phone": "9823834910",
+      "email": "indrakshieyecare@gmail.co m",
+      "facilities_text": "Vitreous retinal management surgery CT Scan - Oct (Eye speciality) Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        }
+      ],
+      "valid_from": "10.02.2025",
+      "valid_until": "09.02.2027",
+      "page": 2,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Yadaoraoji Padole Memorial Hospital & Critical Care Centre Post Office Road",
+      "address": "Yadaoraoji Padole Memorial Hospital & Critical Care Centre Post Office Road, Ansari Ward, Muslim Library Square, Bhandara, 441904",
+      "region": "Bhandara",
+      "city": "Bhandara",
+      "phone": "9021709359",
+      "email": "ypmhccc1@gmail.com",
+      "facilities_text": "Neurology Neurosurgery Urology Burns (excluding cosmetic surgery) Nil",
+      "facilities": [
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 2,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shree Vighnaharta Superspeciality Hospital",
+      "address": "Shree Vighnaharta Superspeciality Hospital, 1-22, SN 159, Nahata Nagar, Nakane Road, Dhule 424002",
+      "region": "Dhule",
+      "city": "Dhule",
+      "phone": "9033994494 9689884010",
+      "email": "svh.dhule@gmail.com, drganesh.svh@gmail.com",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Nephrology, Dialysis, Urology, Gastroenterology, Pediatric Surgery, Plastic Surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Renal Transplant CT Scan, MRI, Echocardiography, Bone Scan & screening of other parts of body",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "20.03.2024",
+      "valid_until": "19.03.2026",
+      "page": 2,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Seva Super Speciality & Critical Care Centre",
+      "address": "Seva Super Speciality & Critical Care Centre, Mission Compound, Near Siddhivinayak Hospital, Sakri Road, Dhule, 424001 Maharashtra",
+      "region": "Dhule",
+      "city": "Dhule",
+      "phone": "8007388006 7083175753",
+      "email": "sevahospital2013@gmail.co m",
+      "facilities_text": "Cardiology, Neurology, Neurosurgery, Urology, Dialysis, Paediatric Surgery, Gastroenterology, Gastrosurgery, Plastic Surgery (excluding cosmetic surgery), Burns Management(excluding cosmetic surgery) Reconstructive Surgery (excluding cosmetic surgery), CT Scan, Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "02.05.2025",
+      "valid_until": "01.05.2027",
+      "page": 2,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Niramay Hospital 80 Feet Road",
+      "address": "Niramay Hospital 80 Feet Road, NearNatraj Talkies, Dhule, 424001",
+      "region": "Dhule",
+      "city": "Dhule",
+      "phone": "9423978907 9850655525",
+      "email": "drvipul73@hotmail.com",
+      "facilities_text": "C a r d i o l ogy Medical Oncology Onco Surgery Urology Nephrology Gastroenterology Gastrointestinal Surgery Burns (excluding cosmetic surgery) Echo, TMT Cardiography",
+      "facilities": [],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 2,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Sahayog Hospital (Aunit of Ramade Memorial Medicare and Research Institute LLP",
+      "address": "Sahayog Hospital (Aunit of Ramade Memorial Medicare and Research Institute LLP, Rani Avantibai Chowk, Ring Road, Gondia 441614",
+      "region": "Gondia",
+      "city": "Gondia",
+      "phone": "9689876377 8766573812",
+      "email": "ceo.sahayoghospitals@gmai l.com, info.sahayoghospital@gmail .com",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Neurology, Neurosurgery, Urology, Nephrology, Dialysis, Burns and Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Vitreous retinal management surgery, NICU Level-3, Level-2 Ultrasound, Dental procedure listed in CGHS, Blood Bank. CT Scan, Echo, TMT cardiography, Scan of other body parts, Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "23.09.2024",
+      "valid_until": "22.09.2026",
+      "page": 2,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Supreme Superspeciality Hospital",
+      "address": "Supreme Superspeciality Hospital, Hadditoli, Near Railway Crossing, Vivekananda Colony, Gondia, Maharashtra, 441601",
+      "region": "Gondia",
+      "city": "Gondia",
+      "phone": "7796552981",
+      "email": "supremehospital2024@gma il.com",
+      "facilities_text": "Cardiology, Neurology, Neurosurgery, Urosurgery, Urology, Nephrology, Dialysis, Burns and Plastic Surgery, Reconstructive Surgery, CT Scan",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "06.06.2025",
+      "valid_until": "05.06.2027",
+      "page": 2,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shree Gajanan Heart & Eye Hospital Pvt Ltd.",
+      "address": "Shree Gajanan Heart & Eye Hospital Pvt Ltd., Plot No.370, Omkar Nagar, Opposite General Post Office, Jilha Peth, Jalgaon - 425001",
+      "region": "Jalgaon",
+      "city": "Jalgaon",
+      "phone": "9970933697 8380908933",
+      "email": "gajanan.heart134@yahoo.i n",
+      "facilities_text": "Cardiology Echo, TMT Cardiography",
+      "facilities": [
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "02.10.2024",
+      "valid_until": "01.10.2026",
+      "page": 2,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Prakash Children's Hospital and Neonatology Centre",
+      "address": "Prakash Children's Hospital and Neonatology Centre, Onkar Nagar, M.M. Chember, Above M. V. Medical, Opp. BSNL Office, Jalgaon 425001",
+      "region": "Jalgaon",
+      "city": "Jalgaon",
+      "phone": "9422564874 7020145392",
+      "email": "prakashchnc1@gmail.com",
+      "facilities_text": "Neonatology, Pediatric Surgery, NICU Level-3. NIL",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        }
+      ],
+      "valid_from": "20.01.2022",
+      "valid_until": "30.07.2027",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Dr. Ulhas Patil Medical College & Hospital",
+      "address": "Dr. Ulhas Patil Medical College & Hospital, Gat No. 315, 316, 321 & 305 A part, Jalgaon Bhusawal Road, NH 6, Jalgaon Kh., Tal & Dist. Jalgaon 425309",
+      "region": "Jalgaon",
+      "city": "Jalgaon",
+      "phone": "9325635035 9326512744 9326512747 8275297758",
+      "email": "dupmcj@yahoo.in",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery Pediatric Surgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Burns Management (excluding cosmetic surgery), Plastic Surgery(excluding cosmetic surgery), NICU Level - 3 CT Scan, MRI, Echo, TMT cardiography, Scan of other body parts, Specialized Biochemical, Immunological investigations",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "02.02.2022",
+      "valid_until": "01.07.2027",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Sanjeevan Heart Hospital",
+      "address": "Sanjeevan Heart Hospital, Plot No. 65, TPS III, Shivram Nagar, Jalgaon 425001",
+      "region": "Jalgaon",
+      "city": "Jalgaon",
+      "phone": "9673797111 9673103378",
+      "email": "sanjivanhearthospital@gma il.com",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Medical Oncology, Oncosurgery, Urology, Nephrology, Dialyis, Gastroenterology, Gastrointestinal surgery, Level - 2 Ultrasound CT Scan, MRI, Echo TMT cardiography, Scan of other body parts",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "26.10.2024",
+      "valid_until": "25.10.2026",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Jeevan Jyoti Cancer Hospital",
+      "address": "Jeevan Jyoti Cancer Hospital, 47, Vivekanand Nagar, Zilhapeth, Jalgaon, Maharashtra, 425001",
+      "region": "Jalgaon",
+      "city": "Jalgaon",
+      "phone": "8280007270",
+      "email": "drnlchaudhari@gmail.com",
+      "facilities_text": "Medical Oncology, Surgical Oncology, Radiotherapy Nil",
+      "facilities": [],
+      "valid_from": "02.05.2025",
+      "valid_until": "01.05.2027",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Arushre Hospital",
+      "address": "Arushre Hospital, 19, Near Mahesh Pragati Hall, Mahesh Marg, Ring Road, Jalgaon, Maharashtra, 425001",
+      "region": "Jalgaon",
+      "city": "Jalgaon",
+      "phone": "7775014569",
+      "email": "arushrehospital11566@gma il.com",
+      "facilities_text": "Neurology, Neurosurgery, Urology, Nephrology, Plastic Surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Gastro Surgery. Nil",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "07.05.2025",
+      "valid_until": "06.05.2027",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Kantai Netralaya",
+      "address": "Kantai Netralaya, Old Pipe Factory, Jain Pipe Nagar, Nimkhedi Road, Jalgaon, Maharashtra, 425001",
+      "region": "Jalgaon",
+      "city": "Jalgaon",
+      "phone": "9372409468",
+      "email": "kantainetralaya@gmail.com",
+      "facilities_text": "Vitreous Retinal Management Surgery Nil",
+      "facilities": [],
+      "valid_from": "13.05.2025",
+      "valid_until": "12.05.2027",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Sara Multispeciality Hospital Private Limited",
+      "address": "Sara Multispeciality Hospital Private Limited, 1, Sadashiv Nagar, Behind Kasturi Hotel, Mehrun, Jalgaon, Maharashtra, 425001",
+      "region": "Jalgaon",
+      "city": "Jalgaon",
+      "phone": "9403050087 8888943189",
+      "email": "cashless.sarahospital@gmai l.com",
+      "facilities_text": "Neurology, Neurosurgery, Pediatric Surgery, Burns and Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Level-2 Ultrasound. Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "14.05.2025",
+      "valid_until": "13.05.2027",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Gajre Hospital (Neuro Centre & Women's Clinic)",
+      "address": "Gajre Hospital (Neuro Centre & Women's Clinic), 25, 26, Gandhi Nagar, Near S T Bus Stand, Jilha Peth, Jalgaon - 425001",
+      "region": "Jalgaon",
+      "city": "Jalgaon",
+      "phone": "8856042187 9823032622 8793861477",
+      "email": "gajrehospital1957@gmail.c om, s_gajre@hotmail.com, jainmadhuri986@gmail.com",
+      "facilities_text": "Neurology CT Scan, MRI, Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        }
+      ],
+      "valid_from": "01.02.2017",
+      "valid_until": "07.09.2027",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shree Rhidayam Hospital",
+      "address": "Shree Rhidayam Hospital, Multispeciality and Heart Centre Surana Tower near IDBI Bank, Behind Brahman Sangh Bhusawal, Tal- Bhusawal, Jalgaon, 425201",
+      "region": "Jalgaon",
+      "city": "Jalgaon",
+      "phone": "02582-229997 9422856493 8806778878",
+      "email": "shreerhidayam2022@gmail. com",
+      "facilities_text": "Cardiology Urology, Nephrology Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "PIOS & Multi Speciality Hospital",
+      "address": "PIOS & Multi Speciality Hospital, Near Zele Petrol Pump, Jaysingpur Sangli Road, Jaysingpur - 416 101 Dist Kolhapur",
+      "region": "Kolhapur",
+      "city": "Kolhapur",
+      "phone": "9960299699 9552030604",
+      "email": "patilpravin49@gmail.com",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Neurology, Neurosurgery, Pediatric Surgery, Urology, Nephrology, Dialysis, Blood Bank. CT Scan, MRI, Echo, TMT cardiography, Specialized Bio-chemical and immunological investigation",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "20.08.2024",
+      "valid_until": "19.08.2026",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Swastik Hospital",
+      "address": "Swastik Hospital, 517/A, Opp. Sayaji Hotel, Shivaji Park, Kolhapur 416001",
+      "region": "Kolhapur",
+      "city": "Kolhapur",
+      "phone": "0231-2535373 7709112222 9370412233",
+      "email": "dradnaik@yahoo.com, swastikhospital.kolhapur@g mail.com",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Echo, TMT Cardiography Any other investigation costing more than Rs. 3000/- per test-",
+      "facilities": [
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "18.08.2021",
+      "valid_until": "11.08.2027",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Alliance Multispeciality Hospital LLP",
+      "address": "Alliance Multispeciality Hospital LLP, Gate No. 532,533,535, Chandur Road, Musale Mala, Behind Suraj Gas Godown, Ichalkaranji 416115 Dist Kolhapur",
+      "region": "Kolhapur",
+      "city": "Kolhapur",
+      "phone": "9732050404 9922011615 9822099233",
+      "email": "alliancemhtpa@gmail.com",
+      "facilities_text": "Cardiology, Urology, Dialysis and investigation, 2-D Echo",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "24.07.2025",
+      "valid_until": "23.07.2027",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Sanjeevan Hospital & Critical Care Unit",
+      "address": "Sanjeevan Hospital & Critical Care Unit, 6th Lane, Laxmi Road, Opp. Masjid, Jaysingpur, Kolhapur, Maharashtra, 416101",
+      "region": "Kolhapur",
+      "city": "Kolhapur",
+      "phone": "9422046659 8600696491",
+      "email": "sanjeevanhospiandcriticalca re@gmail.com",
+      "facilities_text": "Cardiology, Neurology, Urology, Nephrology, Dialysis, Gastroenterology CT Scan MRI Level-2 Ultrasound Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "25.07.2025",
+      "valid_until": "24.07.2027",
+      "page": 3,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Kolhapur Cancer Centre",
+      "address": "Kolhapur Cancer Centre, R.S. No. 238, Gukul Shirgaon Opp. Mayur Petrol Pump, Kolhapur, Maharashtra 416234",
+      "region": "Kolhapur",
+      "city": "Kolhapur",
+      "phone": "9850046368",
+      "email": "ed@kolhapurcancercentre.c om",
+      "facilities_text": "Medical Oncology, Onco Surgery, Radiotherapy CT Scan Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        }
+      ],
+      "valid_from": "04.07.2025",
+      "valid_until": "03.07.2027",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Dr. D. Y. Patil Medical College Hospital and Research Institute",
+      "address": "Dr. D. Y. Patil Medical College Hospital and Research Institute, 507/1, E Ward, Kadamwadi, Kolhapur 416003",
+      "region": "Kolhapur",
+      "city": "Kolhapur",
+      "phone": "7083845999 02312655573",
+      "email": "drrksharmaz@gmail.com, dyph100@gmail.com",
+      "facilities_text": "Cardiology Neurology Neurosurgery Pediatric Surgery Medical Oncology, Onco Surgery Urology Nephrology Dialysis Gastroenterology Gastrointestinal surgery Plastic Surgery (excluding cosmetic surgery) NICU Level-3 CT Scan MRI Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.09.2025",
+      "valid_until": "31.08.2027",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Sunrise Multispecialty Hospital (K & R Nursing Centre Pvt Ltd) C.S. No. 517 A/1",
+      "address": "Sunrise Multispecialty Hospital (K & R Nursing Centre Pvt Ltd) C.S. No. 517 A/1, Plot No. 70, E Ward Near Hotel K-Tree, Shivaji Park, Kolhapur 416001",
+      "region": "Kolhapur",
+      "city": "Kolhapur",
+      "phone": "9067170726 9860596874",
+      "email": "sunrisehospital.kolhapur@gm ail.com,",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Neurosurgery Urology Nephrology Dialysis Gastroenterology Gastrointestinal surgery Organ Transplant (Renal Transplant) CT Scan Echo, TMT cardiography Specialized bio-chemical and immunological investigations",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "08.01.2026",
+      "valid_until": "07.01.2028",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "K.E.M. Hospital",
+      "address": "K.E.M. Hospital, Parel, Mumbai",
+      "region": "Mumbai",
+      "city": "Mumbai",
+      "phone": "",
+      "email": "kemwebsite@kem.edu, kempbcf1926@gmail.com",
+      "facilities_text": "All SST procedures _",
+      "facilities": [],
+      "valid_from": "continued w.e.f. 2009",
+      "valid_until": "continued w.e.f. 2009",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "TATA Hospital",
+      "address": "TATA Hospital, Parel, Mumbai",
+      "region": "Mumbai",
+      "city": "Mumbai",
+      "phone": "",
+      "email": "-",
+      "facilities_text": "Cancer Treatment _",
+      "facilities": [],
+      "valid_from": "31.01.2019",
+      "valid_until": "15.07.2027",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Mukta Kidney and Dialysis Clinic",
+      "address": "Mukta Kidney and Dialysis Clinic, 1st Floor, ST Depot Building, Gokhale Road South, Prabhadevi, Mumbai 400 025",
+      "region": "Mumbai",
+      "city": "Mumbai",
+      "phone": "9867567567 7039242280",
+      "email": "mkdcparel@gmail.com, muktakidney@gmail.com",
+      "facilities_text": "Dialysis _",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        }
+      ],
+      "valid_from": "12.07.2022",
+      "valid_until": "18.02.2026",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "24x7 Healthcare Diagnostics Private Limited",
+      "address": "24x7 Healthcare Diagnostics Private Limited, B-7, Ground Floor, Shree Sainath Enterprises Cons, CTS No. 137/74, Dr E Borges Road, Dadabhai Chamabaug Lane, Opp. KEM Hospital Gate 4, Parel East 400012",
+      "region": "Mumbai",
+      "city": "Mumbai",
+      "phone": "9082506465 7506035775 9370375336 7350517458",
+      "email": "healthcarediagnostics24x7 @yahoo.com, nitin.bose21@gmail.com",
+      "facilities_text": "NIL CT Scan, MRI",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        }
+      ],
+      "valid_from": "01.02.2024",
+      "valid_until": "31.01.2026",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Chitra Scan & Imaging Centre Pvt Ltd",
+      "address": "Chitra Scan & Imaging Centre Pvt Ltd, 172/ A, Sanjeevanee, Behind Dadar Fire Bridge Station, Near Sharda Cinema, M.J. Phule Road, Dadar East 400014",
+      "region": "Mumbai",
+      "city": "Mumbai",
+      "phone": "9137672781 9137172781",
+      "email": "chitrascan@gmail.com",
+      "facilities_text": "Nil CT Scan, MRI, Echocardiography",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        }
+      ],
+      "valid_from": "23.04.2024",
+      "valid_until": "22.04.2026",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Aarthi Scans Private Limited Lower Grounf floor",
+      "address": "Aarthi Scans Private Limited Lower Grounf floor, Acharya Dhonde Marg (Opp. Manohar Decorate), Parel, Mumbai, 400012",
+      "region": "Mumbai",
+      "city": "Mumbai",
+      "phone": "9150743330",
+      "email": "corporate.sales@aarthiscan s.com",
+      "facilities_text": "Nil CT Scan MRI Level-2 Ultrasound Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        }
+      ],
+      "valid_from": "22.05.2025",
+      "valid_until": "21.05.2027",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Riddhi Vinayak Critical Care & Cardiac Center",
+      "address": "Riddhi Vinayak Critical Care & Cardiac Center, 559/1, Riddhi Vinayak Temple Lane, Nr. N L High School, S V Road, Malad (W), Mumbai - 400064",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "9833142442 9223186500 02228663984",
+      "email": "riddhivinayak@hotmail.com , vandana.goyal@hotmail.co m",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Medical Oncology, Oncosurgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Endocrinology, Endocrine Surgery, Plastic Surgery (excluding cosmetic surgery), Burns Management (upto 50%), Blood Bank. Echo, TMT cardiography, Scan of other body parts, Specialized Biochemical, Immunological investigations",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "19.04.2022",
+      "valid_until": "04.03.2027",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Sevenhills Healthcare Pvt Ltd.",
+      "address": "Sevenhills Healthcare Pvt Ltd., Marol Maroshi Road, Andheri (E), Mumbai - 400059",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "022-67676767 8450956888 7977425096",
+      "email": "shivkumar.k@sevenhillshos pital.com, billingmumbai@sevenhillsh ospital.com, mumbai.collection@sevenhi llshospital.com",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Neurology, Neurosurgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery Endocrinology, Endocrine surgery Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Level-2 Ultrasound, Blood Bank. CT Scan MRI Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test-",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.04.2017",
+      "valid_until": "26.05.2027",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Fortis Hospitals Ltd.",
+      "address": "Fortis Hospitals Ltd., Mulund Goregaon Link Road, Mulund, Mumbai \u2013 400078",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "022-43654365 8108800259",
+      "email": "atul.patne@fortishealthcare .com, priya.sawant@fortishealthc are.com",
+      "facilities_text": "Radiotherapy, Dialysis, Renal transplant Nil",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        }
+      ],
+      "valid_from": "24.08.2022",
+      "valid_until": "24.06.2027",
+      "page": 4,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Apex Hospital",
+      "address": "Apex Hospital, Vaishali Heights, Chandavarkar Road, Borivali West Mumbai 400092",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "8657026802 9321337000 9323567004",
+      "email": "medical.admin_ahb@apexh ospitals.in, sangeeta@apexhosptals.in, billing@apexhosptals.in",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Urology Echo, TMT Cardiography, Scan of other body parts, Specialized Biochemical, Immunological Investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "04.10.2022",
+      "valid_until": "22.04.2027",
+      "page": 5,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Apex Hospitals Mulund",
+      "address": "Apex Hospitals Mulund, Veena Nagar, Phase 2, Near Tulsi Pipe Line Road, Near Swapna Nagri Road, Mulund West (West) Mumbai-400080",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "8422854005 9323567008",
+      "email": "admin_ahm@apexhospitals .in, medical.admin- ahm@apexhospitals.in, marketing@apexhospitals.i n, sangeeta@apexhospitals.in",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Medical Oncology, Oncosurgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Burns Management (excluding cosmetic surgery), Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery) NICU Level-3. CT Scan, Echo, TMT cardiography, Scan of other body parts, Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "17.10.2022",
+      "valid_until": "21.04.2027",
+      "page": 5,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Mallika Hospital",
+      "address": "Mallika Hospital, Sharma Estate, S. V. Road, Jogeshwari West 400102",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "9702294897",
+      "email": "hospital.m@gmail.com",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Pediatric Surgery Medical Oncology Onco Surgery Urology Nephrology Gastroenterology Gastrointestinal surgery Blood Bank NICU Level-III Nil",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 5,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Oscar Multispecial Hospital",
+      "address": "Oscar Multispecial Hospital, D & E wing, 15 to 22 Office, Pooja Enclave, Ganesh Nagar, Charkop Kandivali West Mumbai, Maharashtra, 400067",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "8422929219",
+      "email": "theoscarhospital@gmail.co m",
+      "facilities_text": "Cardiology Neurology, Neurosurgery, Medical Oncology, Onco Surgery, Radiotherapy, Urology, Nephrology, Dialysis Burns and Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Level-2 Ultrasound, Haematology. CT Scan Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "09.04.2025",
+      "valid_until": "08.04.2027",
+      "page": 5,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Swaraashi Netralaya",
+      "address": "Swaraashi Netralaya, 605, 6th floor, Neptune Uptown Building, Opp. Post Office, N.S. Road, Mulund,(W.), Maharashtra, 400080",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "9892657759 8591772022",
+      "email": "swaraashihealthcare@gmail .com",
+      "facilities_text": "Vitreous Retinal Management Surgery Nil",
+      "facilities": [],
+      "valid_from": "23.04.2025",
+      "valid_until": "22.04.2027",
+      "page": 5,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Apex Multispeciality Hospitals",
+      "address": "Apex Multispeciality Hospitals, Dattapada Road, Next to Su-swagat Restaurant, Off Western Express Highway, Borivali East Mumbai 400066",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "8928385271 9323567008 9152004249",
+      "email": "medical.admin_ahm@apex hospitals.in",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Pediatric Surgery, Medical Oncology, Oncosurgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Plastic Surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery). CT Scan, MRI, PET Scan, Echo, TMT cardiography, Scan of other body parts, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "26.04.2022",
+      "valid_until": "28.04.2027",
+      "page": 5,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Vedant Central Hospital",
+      "address": "Vedant Central Hospital, Pasaydan Bhawan, R.B. Kadam Marg, Wagadwala, Jain Mandir, Near Jagruti Nagar Metro Station, Ghatkopar, Mumbai Suburban, 400084",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "9892807700 9920746676",
+      "email": "info.vedantcentralhospital @gmail.com",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Neurology and Neurosurgery, Pediatric Surgery, Onco Surgery, Urology, Nephrology, Dialysis, Gastroenterology and Gastrointestinal surgery, Burns (excluding cosmetic surgery), NICU Level-3. CT Scan Level-2 Ultrasound, Echo, TMT cardiography, Scan of other body parts, Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "15.07.2025",
+      "valid_until": "14.07.2027",
+      "page": 5,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Apex Superspeciality Hospitals L.T. Road",
+      "address": "Apex Superspeciality Hospitals L.T. Road, Beside Punjab & Sind Bank, Babhai Naka, Borivali West, Mumbai, 400091",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "8422854002 9323567008",
+      "email": "medical.admn- ash@apexhospitals.in, marketing@apexhospitals.i n",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Neurology, Neurosurgery, Urology, Nephrology, Dialysis, Gastroenterology , Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "12.11.2025",
+      "valid_until": "11.11.2027",
+      "page": 5,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Apex Hospitals Kandivali Akurli Road",
+      "address": "Apex Hospitals Kandivali Akurli Road, Next to Lodha Woods, Lokhandwala Township, Near Mahindra Gate No. 4, Kandivali(East), Mumbai-400101",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "022-62747000 9323567008 8422854001",
+      "email": "medical.admin_ahk@apexh ospitals.in, marketing@apexhospitals.i n",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Urology Nephrology Dialysis Nil",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "12.11.2025",
+      "valid_until": "11.11.2027",
+      "page": 5,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Oscar Superspeciality Hospital Shepherd Royal Building",
+      "address": "Oscar Superspeciality Hospital Shepherd Royal Building, Off Link Road, Near Bangar Nagar Metro Station, Goregaon (west) 400104",
+      "region": "Mumbai Suburban",
+      "city": "Mumbai Suburban",
+      "phone": "9664829057",
+      "email": "oscarsuperspecialityhospital 22@gmail.com",
+      "facilities_text": "Cardiology Neurology Nephrology Echo, TMT cardiography Scan of other body parts Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "20.11.2025",
+      "valid_until": "19.11.2027",
+      "page": 5,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Rainbow Medinova Diagnostic Services",
+      "address": "Rainbow Medinova Diagnostic Services, 282, Central Bazar Road, Ramdaspeth, Nagpur - 440010",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "0712-6636666 9823037420 7798276025",
+      "email": "rainbowdiagnostics@yahoo. com",
+      "facilities_text": "NIL CT Scan, MRI, Scan of other body parts Specialized Biochemical and Immunological Investigations, Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        }
+      ],
+      "valid_from": "01.12.2021",
+      "valid_until": "28.01.2027",
+      "page": 6,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Medicare Multispeciality Hospital",
+      "address": "Medicare Multispeciality Hospital, Gulmohar Complex, Chindwara Road, Manakpur, Nagpur - 440030.",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "0712-2586201 9764754540 9326806041 7276151669",
+      "email": "dravidyarthi@gmail.com, medi_care_hospital@yahoo .com",
+      "facilities_text": "Neurology, Neurosurgery, Urology, Plastic Surgery (excluding cosmetic surgery), Burns Management, Reconstructive Surgery(excluding cosmetic surgery). Nil",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "16.02.2017",
+      "valid_until": "04.03.2027",
+      "page": 6,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Rashtrasant Tukdoji Regional Cancer Hospital & Research Center",
+      "address": "Rashtrasant Tukdoji Regional Cancer Hospital & Research Center, Tukdoji Square, Manewada Ring Road, Nagpur - 440027",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "8999078301 7709837698",
+      "email": "admin@rstrch.com",
+      "facilities_text": "Medical Oncology Onco Surgery, Radiotherapy, Reconstructive Surgery (excluding cosmetic surgery), Blood Storage Center. CT Scan, Echo, Specialized bio-chemical and immunological investigations",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        }
+      ],
+      "valid_from": "22.08.2024",
+      "valid_until": "21.08.2026",
+      "page": 6,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Asha Hospital. AIMS & Research Center Pvt Ltd",
+      "address": "Asha Hospital. AIMS & Research Center Pvt Ltd, NH-7, Near Lekhanagar, Contonement, Distt- Kamptee, Nagpur - 441001",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "07109-288741 8007755544 8806644411 8806655511",
+      "email": "drrajenagrawal@gmail.com, ashokinhospital@gmail.com",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Urology, Nephrology, Dialysis, Gasteroenterology, Gastrointestinal Surgery, Oncology, Oncosurgery, Plastic Surgery, Burns Management, Reconstructive Surgery. CT Scan, MRI, Echo, TMT cardiography, Level-2 Ultrasound, Specialized Biochemical and Immunological Investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.02.2017",
+      "valid_until": "30.01.2027",
+      "page": 6,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shri Radhakrishna Hospital & Research Institute",
+      "address": "Shri Radhakrishna Hospital & Research Institute, 74, East, Wardhaman Nagar, Nagpur 440008",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "8600119925 8237442015",
+      "email": "radhakrishnahospital56@g mail.com",
+      "facilities_text": "Cardiology, Neurology, Neurosurgery, Nephrology, Dialysis, Urology, Gastroenterology, CT Scan, Echo, TMT Cardiography, Level-2 Ultrasound, Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "09.10.2024",
+      "valid_until": "22.01.2027",
+      "page": 6,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Platina Heart Hospital",
+      "address": "Platina Heart Hospital, (A unit of Platina Hospital Pvt Ltd) 2nd & 3rd floor, Dhanshree Commercial Complex, Near Hotel Hardeo, Humpyard Road, Sitabuldi, Nagpur 440012",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9764718627",
+      "email": "platinahearthospitalnagpur @gmail.com",
+      "facilities_text": "Cardiology and Cardiovascular Thoracic Surgery Echo TMT cardiography Specialized bio-chemical and immunological investigations",
+      "facilities": [
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "22.10.2024",
+      "valid_until": "21.10.2026",
+      "page": 6,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Sarakshi Netralalya",
+      "address": "Sarakshi Netralalya, Plot No. 19, Rajiv Nagar, Near Jai Prakash Metro Station, Somalwada, Wardha Road, Nagpur 440025",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "8390347022 8806667949 8806381166",
+      "email": "sarakshi.netralaya@gmail.c om",
+      "facilities_text": "Vitreous Retinal Management Surgery NIL",
+      "facilities": [],
+      "valid_from": "21.07.2022",
+      "valid_until": "01.05.2027",
+      "page": 6,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shalinitai Meghe Hospital & Research Centre",
+      "address": "Shalinitai Meghe Hospital & Research Centre, Wanadongri, Hingna Road, Nagpur 441110",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "7020648711 8806187862",
+      "email": "insurance.smhrc@dmiher.e du.in, sunil.sure@dmiher.edu.in,",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Neurology and Neurosurgery Pediatric Surgery Medical Oncology Onco Surgery Urology Nephrology Dialysis Gastroenterology Gastrointestinal surgery Plastic Surgery (excluding cosmetic surgery) Reconstructive Surgery (excluding cosmetic surgery) NICU Level-3 Level-2 Ultrasound Interventional Radiology CT Scan MRI, Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "25.09.2025",
+      "valid_until": "24.09.2027",
+      "page": 6,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Life Line Multispeciality Critical Care Hospital",
+      "address": "Life Line Multispeciality Critical Care Hospital, Opp. Khushbu Motor\u2019s, Kalamna Road, New Yerkheda, Kamptee, Dist. Nagpur 441001",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "7030647774 9284018496 7030566677",
+      "email": "lifelinehospital007@gmail.c om",
+      "facilities_text": "Cardiology, Neurology, Neurosurgery, Medical Oncology, Urology, Nephrology, Dialysis, Gastroenterology, Burns and Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), NICU Level-3, Level-2 Ultrasound, CT Scan Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 6,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Suretech Hospital and Research Centre Ltd",
+      "address": "Suretech Hospital and Research Centre Ltd, Survey No. 120/2K, Mauja, Jamtha, Post Rui, NH No. 44, Ashokvan, Wardha Road, Nagpur 441108",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9373231601 8806999043",
+      "email": "suretechhospitaljamtha@g mail.com / contactsuretechjamtha@g mail.com",
+      "facilities_text": "Cardiology and Cardiothoracic Vascular Surgery, Pediatric Surgery, Urology CT Scan, Echo, TMT Cardiography",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "23.09.2024",
+      "valid_until": "22.09.2026",
+      "page": 6,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Hope Hospital Plot No. 02",
+      "address": "Hope Hospital Plot No. 02, Besides GO Gas Station Teka Naka, Kamptee Road, Nagpur 440017",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9373111709 9850341544",
+      "email": "info@hopehospital.com",
+      "facilities_text": "Cardiology, Paediatric Surgery, Urology, Nephrolog, Dialysis, Burns and Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Level-2 Ultrasound CT Scan (Outsource) MRI (Outsource) Echo, TMT cardiography Scan of other body parts (Outsource) Specialized bio-chemical and immunological investigations (Outsource) Any other investigation costing more than Rs. 3000/- per test (Outsource)",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "04.11.2024",
+      "valid_until": "03.11.2026",
+      "page": 6,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Maya Hospital and Research Institute Plot No. P76",
+      "address": "Maya Hospital and Research Institute Plot No. P76, Opp. State Bank of India, MIDC Buttibori, Nagpur 441108",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9975640290 9028040290",
+      "email": "hr@mayahospital.in",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Medical Oncology, Onco Surgery, Urology, Nephrology, Dialysis, Urology, Gastroenterology, Gastrointestinal Surgery, Plastic Surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Level-2 Ultrasound, CT Scan, Echo, TMT Cardiography, Scan of other body parts",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "04.02.2025",
+      "valid_until": "03.02.2027",
+      "page": 7,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Mahure Hospital",
+      "address": "Mahure Hospital, Ram Mandir Road, Modi No. 1, Kamptee, Nagpur, 441001",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "7744096418",
+      "email": "team.mahurehospital@gma il.com",
+      "facilities_text": "Urology, Vitreous Retinal Management Surgery, Level-2 Ultrasound Echo, TMT Cardiography",
+      "facilities": [],
+      "valid_from": "06.02.2025",
+      "valid_until": "05.02.2027",
+      "page": 7,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Ambade Eye Hospital",
+      "address": "Ambade Eye Hospital, 1st floor, Kamla Tower, Near Jaswant Talkies, Indra Chowk, Kamptee Road, Nagpur 440017",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9168631193 8788557004 9823178466",
+      "email": "dr_ajayambade@rediffmail. com",
+      "facilities_text": "Vitreous retinal management surgery Nil",
+      "facilities": [],
+      "valid_from": "24.02.2025",
+      "valid_until": "23.02.2027",
+      "page": 7,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Lata Mangeshkar Hospital",
+      "address": "Lata Mangeshkar Hospital, 5, YCMA Complex, Maharajbagh Road, Sitabuldi, Nagpur, Maharashtra, 440012",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9822713949 7588697559",
+      "email": "drdeshmukh10@gmail.com",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Neurology, Neurosurgery, Pediatric Surgery, Medical Oncology, Onco Surgery, Radiotherapy, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal Surgery, Endocrinology, Endocrine surgery, Plastic Surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Dental Procedures listed in CGHS CT Scan, Echo, TMT cardiography, Scan of other body parts, Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "05.03.2025",
+      "valid_until": "04.03.2027",
+      "page": 7,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Icon Hospital",
+      "address": "Icon Hospital, K-12, Bharat Nagar, Amravati Road, Nagpur 440033",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "09823104377 8983023885 8087488482 9518341674",
+      "email": "iconhospitalnagpur@gmail. com",
+      "facilities_text": "Pediatric Surgery, Medical Oncology, Onco Surgery, Radiotherapy, Urology, Nephrology, Dialysis, Burns Management (excluding cosmetic surgery), Plastic Surgery (excluding cosmetic surgery). Nil",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        }
+      ],
+      "valid_from": "05.03.2025",
+      "valid_until": "04.03.2027",
+      "page": 7,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "S. M. Vishwakarma Memorial Eye Hospital Dr. Ambedkar Road",
+      "address": "S. M. Vishwakarma Memorial Eye Hospital Dr. Ambedkar Road, Kamal Chowk, Nagpur, Maharashtra, 440017",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9423425578",
+      "email": "drrbhvish@gmail.com",
+      "facilities_text": "Cornea Transplant, Vitreous retinal management surgery. Nil",
+      "facilities": [],
+      "valid_from": "12.03.2025",
+      "valid_until": "11.03.2027",
+      "page": 7,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Arihant Multispeciality Hospital 34",
+      "address": "Arihant Multispeciality Hospital 34, 35, 36, Dahipura, Opp. Tata Capital Height, Near Baidyanath Square, Nagpur, Maharashtra, 440009",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9158883188 9822200169",
+      "email": "insurance@arihanthospitals .co.in",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Neurology, Neurosurgery, Pediatric Surgery Medical Oncology, Onco Surgery Urology, Nephrology, Dialysis, Gastroenterology. Opthalmology (Cornea Transplant). CT Scan, MRI, Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "28.04.2025",
+      "valid_until": "27.04.2027",
+      "page": 7,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Suraj Eye Institute",
+      "address": "Suraj Eye Institute, Mihan, Plot No. 6, Sector 21, Mihan, Nagpur, 441108",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9890020504",
+      "email": "surajeye_mihan@surajeye.o rg",
+      "facilities_text": "Vitreous retinal management surgery Nil",
+      "facilities": [],
+      "valid_from": "17.06.2025",
+      "valid_until": "16.06.2027",
+      "page": 7,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Suraj Eye Institute",
+      "address": "Suraj Eye Institute, 559, New Colony, Byramji Town, Nagpur, 440001",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9890020504",
+      "email": "surajeyeinstitute@gmail.co m",
+      "facilities_text": "Organ Transplant (Corneal) Eye Bank Vitreous retinal management surgery Nil",
+      "facilities": [],
+      "valid_from": "23.06.2025",
+      "valid_until": "22.06.2027",
+      "page": 7,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Riaan Multispeciality Hospital Swami Vivekanand Ward",
+      "address": "Riaan Multispeciality Hospital Swami Vivekanand Ward, Bypass road, Ramtek, Nagpur, 441106",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "07276034819 9021409546 7038660638",
+      "email": "riaanhospital1@gmail.com",
+      "facilities_text": "Cardiology Neurology Onco Surgery Urology / Nephrology Burns (excluding cosmetic surgery) NICU Level-3 Nil",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 7,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Midas Hospital Midas Heights",
+      "address": "Midas Hospital Midas Heights, 07, Central Bazar Road, Ramdaspeth, Nagpur, 440010",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "7720033281",
+      "email": "insurancedesk@midashospi tal.com",
+      "facilities_text": "Medical Oncology, Urology Nephrology Dialysis Gastroenterology Nil",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 7,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "City Hospital Kalamna Road",
+      "address": "City Hospital Kalamna Road,Ranala, Kamptee, Nagpur, 441002",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9325945952 9284380053",
+      "email": "cityhospitalkamptee@gmail .com",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Neurology Neurosurgery Pediatric Surgery Medical Oncology Onco Surgery Urology Nephrology Dialysis Gastroenterology Gastrointestinal surgery Endocrinology Burns & Plastic Surgery (excluding cosmetic surgery) Reconstructive Surgery (excluding cosmetic surgery) Level-2 Ultrasound CT Scan Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 8,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Columbia Hospital and Research Centre Hyatt Medicare",
+      "address": "Columbia Hospital and Research Centre Hyatt Medicare, Dr. N. B. Khare Marg, Dhantoli Nagpur, 440012",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9822569213 9322255279",
+      "email": "drgantawar@gmail.com",
+      "facilities_text": "Cardiology Neurology Medical Oncology, Onco Surgery Urology / Nephrology / Dialysis Gastroenterology Nil",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 8,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "New Era Mother and Child Hospital. Plot No- 35 Pragati Housing Society",
+      "address": "New Era Mother and Child Hospital. Plot No- 35 Pragati Housing Society, Chhatrapati Square, Nagpur, Maharashtra, 440015",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9960797874",
+      "email": "billingmch@newerahospital s.com",
+      "facilities_text": "Pediatric Surgery NICU Level-3 Level-2 Ultrasound Nil",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 8,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Cancer Treatment Services Hyderabad Pvt. Ltd.",
+      "address": "Cancer Treatment Services Hyderabad Pvt. Ltd., C-1/1, MIDC, Hingana Nagpur 440028",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "7337385852",
+      "email": "sunil@americanoncology.co m, jitendras@americanoncolog y.com, hrushikeshp@americanonc ology.com tushalc@americanoncology. com",
+      "facilities_text": "Neurology, Neurosurgery, Medical Oncology, Oncosurgery, Radiotherapy, Urology, Gastroenterology, Reconstructive Surgery (excluding cosmetic surgery), Level-2 Ultrasound CT Scan, PET Scan, Echo, TMT cardiography, Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "14.10.2025",
+      "valid_until": "13.10.2027",
+      "page": 8,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Vidarbha Diagnostics Private Limited",
+      "address": "Vidarbha Diagnostics Private Limited, 12, Milestone Building, Wardha Road, Ramdaspeth, Nagpur 440012",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9822261848 9881738211",
+      "email": "neralsudhir@gmail.com, vidarbhadiagnostics@gmail. com",
+      "facilities_text": "Level-2 Ultrasound, CT Scan, MRI, Pet Scan Echo,TMT Cardiography, Scan of other body parts, Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        }
+      ],
+      "valid_from": "19.11.2025",
+      "valid_until": "18.11.2027",
+      "page": 8,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Metro Scan",
+      "address": "Metro Scan, Achraj Aristo, Beside Union Bank & Amarjyoti Complex, Lokmat Square, Wardha Road, Dhantoli, Nagpur- 440012",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9370866466",
+      "email": "dratuldakhole@gmail.com, narendrametro@gmail.com , metroscan2012@gmail.com",
+      "facilities_text": "NIL CT Scan MRI Echo, TMT cardiography Scan of other body parts Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        }
+      ],
+      "valid_from": "27.11.2025",
+      "valid_until": "26.11.2027",
+      "page": 8,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Midas Hospital",
+      "address": "Midas Hospital, 392, Parsodi, Wardha Road, Nagpur, 441108",
+      "region": "Nagpur",
+      "city": "Nagpur",
+      "phone": "9662054476 9823111389",
+      "email": "insurance@midashospital.c om, ceo@midashospital.com, midasparsodi@gmail.com, insurancedesk@midashospi tal.com",
+      "facilities_text": "Cardiology Neurology, Neurosurgery, Medical Oncology, Onco Surgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal Surgery CT Scan MRI Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "24.12.2025",
+      "valid_until": "23.12.2027",
+      "page": 8,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shree Ganga Hospital (Shree Superspeciality Hospital Pvt. Ltd.)",
+      "address": "Shree Ganga Hospital (Shree Superspeciality Hospital Pvt. Ltd.), Wadia Factory Area, Shivaji Nagar, Nanded - 431602",
+      "region": "Nanded",
+      "city": "Nanded",
+      "phone": "7635821209 9647471001",
+      "email": "gangahospitalnanded@gma il.com",
+      "facilities_text": "Cardiology and Cardiothoracic Vascular Surgery Neurology and Neurosurgery Medical Oncology, Onco Surgery and Radiotherapy Urology/Nephrology/Dialysis Gastroenterology and Gastrointestinal surgery Endocrinology and Endocrine Surgery Burns and Plastic Surgery(excluding cosmetic surgery) Reconstructive Surgery(excluding cosmetic surgery) Level -2 Ultrasound Dental Procedure listed in CGHS CT Scan Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "17.12.2025",
+      "valid_until": "16.12.2027",
+      "page": 8,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shree Sai Baba Heart Institute & Research Center Plot No. 34",
+      "address": "Shree Sai Baba Heart Institute & Research Center Plot No. 34, Opposite Wani House, Mumbai Naka, Nashik, Maharashtra, 422001",
+      "region": "Nashik",
+      "city": "Nashik",
+      "phone": "8080399357 9158887554",
+      "email": "saibabaheartinstitute@yah oo.com",
+      "facilities_text": "Cardiovascular Thoracic Surgery, Cardiology Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiovascular"
+        }
+      ],
+      "valid_from": "08.03.2022",
+      "valid_until": "04.03.2027",
+      "page": 8,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "ASG Hospital Pvt Ltd",
+      "address": "ASG Hospital Pvt Ltd, Shop No. 12, BOSCO Centre Mall, Near Prasad Circle, Gangapur Road, Nashik, Maharashtra, 422005",
+      "region": "Nashik",
+      "city": "Nashik",
+      "phone": "0574-2380911",
+      "email": "empanelment@asgeyehospi tal.com, nasik@asgeyehospital.com",
+      "facilities_text": "Vitreous retinal management surgery Nil",
+      "facilities": [],
+      "valid_from": "10.03.2025",
+      "valid_until": "09.03.2027",
+      "page": 8,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "HCG Manavata Cancer Centre",
+      "address": "HCG Manavata Cancer Centre, OPP. Mahamarg Bus Stop, Mumbai Naka, Nashik- 422002",
+      "region": "Nashik",
+      "city": "Nashik",
+      "phone": "7770010919",
+      "email": "unithead2@manavatacance rcentre.com",
+      "facilities_text": "Neurosurgery Medical Oncology Onco Surgery Radiotherapy Urology Gastroenterology Gastrointestinal surgery Plastic Surgery (excluding cosmetic surgery) Level-2 Ultrasound Blood Bank CT Scan MRI PET Scan Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 8,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Dr. Vasantrao Pawar Medical College Hospital & Research Center Vasantdada Nagar",
+      "address": "Dr. Vasantrao Pawar Medical College Hospital & Research Center Vasantdada Nagar, Adgaon, Nashik, Maharashtra-422003",
+      "region": "Nashik",
+      "city": "Nashik",
+      "phone": "0253-2220500 0253-2303802 9370725478 9049771013",
+      "email": "dean@drvasantraopawarm edicalcollege.com, mco@drvasantraopawarme dicalcollege.com,",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Neurology, Neurosurgery, Pediatric Surgery, Medical Oncology, Onco Surgery, Urology, Nephrology, Dialysis Gastroenterology, Gastrointestinal surgery, Endocrinology, Burns and Plastic Surgery (excluding cosmetic surgery), Vitreous retinal management surgery, NICU Level-3, Level-2 Ultrasound, Blood Bank. CT Scan MRI Echo, TMT cardiography Scan of other body parts Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 9,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shree Seva Hospital Ojhar Bajar Peth",
+      "address": "Shree Seva Hospital Ojhar Bajar Peth, Ozar Mig Tal. Niphad, Dist. Nashik - 422006",
+      "region": "Nashik",
+      "city": "Nashik",
+      "phone": "9850135999",
+      "email": "shreetpa07@gmail.com",
+      "facilities_text": "Neurosurgery Pediatric Surgery Medical Oncology Onco Surgery Urology Nephrology Gastroenterology Gastrointestinal Surgery Burns(excluding cosmetic surgery) Nil",
+      "facilities": [
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 9,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Magnum Multispeciality Hospital(Magnum Nashik Healthcare LLP) Opp. Bytco College",
+      "address": "Magnum Multispeciality Hospital(Magnum Nashik Healthcare LLP) Opp. Bytco College, Nashik-Pune Road, Nashik Road, Nashik-422101",
+      "region": "Nashik",
+      "city": "Nashik",
+      "phone": "0253-2994030 8275014144 9326551836",
+      "email": "credit.magnumhospitals@g mail.com marketinghead.magnumhos pitals@gmail.com",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Urology Nephrology Dialysis Gastroenterology Gastrointestinal Surgery CT Scan Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 9,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "KIMS Manavata Hospitals Pvt. Ltd. Mumbai Agra Road",
+      "address": "KIMS Manavata Hospitals Pvt. Ltd. Mumbai Agra Road, Renuka Nagar, Nashik, 422001",
+      "region": "Nashik",
+      "city": "Nashik",
+      "phone": "9689947246",
+      "email": "bapu.k@kimsmanavata.net",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Neurology Neurosurgery Urology Nephrology Dialysis Plastic Surgery (excluding cosmetic surgery) Reconstructive Surgery (excluding cosmetic surgery) NICU Level-3 Level-2 Ultrasound) CT Scan Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 9,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shreeji Medicity Hospital Next to Wasan Bajaj Showroom Mumbai Agra Highway Mumbai Naka",
+      "address": "Shreeji Medicity Hospital Next to Wasan Bajaj Showroom Mumbai Agra Highway Mumbai Naka, Nashik 422001",
+      "region": "Nashik",
+      "city": "Nashik",
+      "phone": "9552467733",
+      "email": "shreejitpa7@gmail.com",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Pediatric Surgery Medical Oncology Onco Surgery Nephrology NICU Level - 3 Echo, TMT Cardiography",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 9,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Soham Hospital and Medical Foundation Pvt.Ltd Archit Sai Avenue",
+      "address": "Soham Hospital and Medical Foundation Pvt.Ltd Archit Sai Avenue,Behind chhan Hotel,Dhanwantari Marg,Shree Vallabh Nagar,Mumbai Naka,Nashik \u2013 422009.",
+      "region": "Nashik",
+      "city": "Nashik",
+      "phone": "9422250848 9422790544",
+      "email": "soham.hospital@gmail.com",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Medical Oncology Urology Nephrology Dialysis CT Scan MRI Echo, TMT cardiography.",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 9,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Aayush Hospital Surya Arcade",
+      "address": "Aayush Hospital Surya Arcade, 2nd 3rd floor, Opp. Nimani Bus Stop, Panchwati, Nashik, 400012",
+      "region": "Nashik",
+      "city": "Nashik",
+      "phone": "1130997620526 9011518175",
+      "email": "tpa.aayush@gmail.com",
+      "facilities_text": "Pediatric Surgery Urology Nephrology Dialysis Gastroenterology Gastrointestinal surgery NICU Level-3 Nil",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        }
+      ],
+      "valid_from": "06.11.2025",
+      "valid_until": "05.11.2027",
+      "page": 9,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Apex Wellness Hospital",
+      "address": "Apex Wellness Hospital, S. No. 799, Plot No. 187, Behind Praksahs Petrol Pump, Govind Nagar, Nashik 422009",
+      "region": "Nashik",
+      "city": "Nashik",
+      "phone": "0253-2470999 9850571399 9552045449",
+      "email": "apex.wellnesshospital@gma il.com, finance.apexhospital@gmail .com, shaileshbondarde1971@gm ail.com, apex.wellnesshospital@gma il.com",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Medical Oncology, Oncosurgery, Radiotherapy, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Burns and Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery(excluding cosmetic surgery), Bone Marrow Transplant, Level-2 Transplant, Blood bank CT Scan, Echo, TMT cardiography,",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "27.11.2025",
+      "valid_until": "26.11.2027",
+      "page": 9,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Riddhi Vinayak Multispeciality Hospital",
+      "address": "Riddhi Vinayak Multispeciality Hospital, 302, Near Railway Carshade, Ahead of Fun Fiesta, Virar Nalasopara Link Road, Nalasopara (W), Distt. Thane 401203.",
+      "region": "Palghar",
+      "city": "Palghar",
+      "phone": "9850115599 9223186550",
+      "email": "rvmh@hotmail.com",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Oncology (Medical), Oncosurgery, Nephrology, Urology, Dialysis, Gastroenterology, Gastrointestinal surgery, Plastic Surgery (excluding cosmetic surgery), Burns Management upto 30% , Organ Transplant (Heart, Lung, Kidney), NICU Level-3, Level-2 Ultrasound, Dental procedure listed in CGHS, Blood Bank. CT Scan, MRI, PET Scan, Echo, TMT cardiography, Scan of other body parts, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "16.02.2017",
+      "valid_until": "04.03.2027",
+      "page": 9,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Jeevan Jyoti Trust Hospital",
+      "address": "Jeevan Jyoti Trust Hospital, Sitaram Commercial Complex, Santosh Bhavan, Nallasopara East, Palghar 401209",
+      "region": "Palghar",
+      "city": "Palghar",
+      "phone": "9967281605 9920850611",
+      "email": "tpajeevanjyotihospital19@g mail.com",
+      "facilities_text": "Neurology and Neurosurgery Urology / Nephrology / Dialysis Plastic Surgery (excluding cosmetic surgery) NICU Level-3 Level-2 Ultrasound CT Scan Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 10,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Maa Saraswati Hospital and Dialysis Centre",
+      "address": "Maa Saraswati Hospital and Dialysis Centre, 1st Floor, Saraswati Heights, Ostwal Nagari, Above SBI Bank, Central Park, Nallasopara East Palghar 401209",
+      "region": "Palghar",
+      "city": "Palghar",
+      "phone": "9969581104 8625081149 9175673800 9175674800",
+      "email": "m.saraswatihospital@gmail. com",
+      "facilities_text": "Cardiology Neurology, Neurosurgery, Pediatric Surgery, Medical Oncology, Onco Surgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Endocrinology, Bums and Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), NICU Level 3. Nil",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 10,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Varad Multispeciality Hospital",
+      "address": "Varad Multispeciality Hospital, Building No. 1, Rajas Apartment, Bank of India Building, Navapur Naka Boisar, Palghar 401501",
+      "region": "Palghar",
+      "city": "Palghar",
+      "phone": "8657404977 9595323223",
+      "email": "varadmsh@gmail.com",
+      "facilities_text": "Cardiology Urology, Nephrology, Dialysis, Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "24.02.2025",
+      "valid_until": "23.02.2027",
+      "page": 10,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "New Lifecare Hospital",
+      "address": "New Lifecare Hospital, Mnaisha Industrial, Boisar-Palghar Road, Palghar West, Maharashtra, 401404",
+      "region": "Palghar",
+      "city": "Palghar",
+      "phone": "7020717347 9028694119 8451877607",
+      "email": "newlifecarehospitalpalghar @gmail.com",
+      "facilities_text": "Nephrology Nil",
+      "facilities": [],
+      "valid_from": "30.07.2025",
+      "valid_until": "29.07.2027",
+      "page": 10,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Star Hospital",
+      "address": "Star Hospital, Beside Krish Garden Bldg. Opp. Shani Mandir, Laxmiben Chheda Road, Patankar Park, Nallasopara West Tal. Vasai, Dist. Palghar 401203",
+      "region": "Palghar",
+      "city": "Palghar",
+      "phone": "7400022226 7028022660 9867708862",
+      "email": "starhospital10@gmail.com, drsuvarnamistry@gmail.co m",
+      "facilities_text": "Neurology Medical Oncology, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Endocrinology, Burns and Plastic Surgery (excluding cosmetic surgery), NICU Level-3. Nil",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        }
+      ],
+      "valid_from": "29.07.2025",
+      "valid_until": "28.07.2027",
+      "page": 10,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "ldeal General Hospital Village Posheri",
+      "address": "ldeal General Hospital Village Posheri, Tal. Wada, Dist. Palghar, 421303",
+      "region": "Palghar",
+      "city": "Palghar",
+      "phone": "7887723249 9819285999",
+      "email": "ideal.secretary2013@gmail. com",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Neurology and Neurosurgery Pediatric Surgery Medical Oncology, Onco Surgery and Radiotherapy Urology / Nephrology Gastroenterology and Gastrointestinal surgery Endocrinology Burns and Plastic Surgery (excluding cosmetic surgery) NICU Level-3 Blood Bank CT Scan",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 10,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Janseva Healthcare LLP Dattani Prism - 1",
+      "address": "Janseva Healthcare LLP Dattani Prism - 1, B/H Dattani Square Mall, Papdi, Vasai West, Palghar, 401205",
+      "region": "Palghar",
+      "city": "Palghar",
+      "phone": "9172218124 9049580268 7666688148 7666688149",
+      "email": "admin@jansevaahospital.co m, info@jansevaahospital.com,",
+      "facilities_text": "Neurology and Neurosurgery Medical Oncology Onco Surgery Urology Nephrology Medical Gastroenterology Endocrinology Plastic Surgery (excluding cosmetic surgery) NICU Level-3 Nil",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 10,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Lokseva Hospital",
+      "address": "Lokseva Hospital, Bhimnagar, Tarapur RO, Boisar, Palghar - 401501",
+      "region": "Palghar",
+      "city": "Palghar",
+      "phone": "9920850611 9967281605",
+      "email": "loksevahospital25@gmail.c om",
+      "facilities_text": "Neurology, Neurosurgery, Urology, Nephrology, Dialysis, Gastroenterology Nil",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "23.12.2025",
+      "valid_until": "22.12.2027",
+      "page": 10,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Pawana Hospital",
+      "address": "Pawana Hospital, Gat No. 167, Somatane Phata, Taluka Maval, Pune - 410506",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "9822056717 9960232100 9960623889",
+      "email": "director@pawanahospital.c om, pawanabilling@gmail.com, pawanaesic@gmail.com",
+      "facilities_text": "Cadiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Urology, Nephrology, Dialysis, Gastroenterology, Plastic Surgery, Burns Management, Reconstructive Surgery, Vitreous Retinal Management Surgery, Level-2 Ultrasound, Blood Bank CT Scan, MRI, PET Echo, TMT cardiography, Scan of other body parts, Specialized Biochemical & Immunological Investigations, Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiovascular"
+        }
+      ],
+      "valid_from": "27.09.2021",
+      "valid_until": "06.01.2027",
+      "page": 10,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Global Hospital & Research Centre",
+      "address": "Global Hospital & Research Centre, 577/2, Near Dattawadi Police Chowki, Off Sinhgad Road, Dattawadi, Pune- 411030",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "7774016902 9225593332 7774016905",
+      "email": "admin@globalhospitalpune. com, marketing@globalhospitalp une.com",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Oncology, Nephrology, Dialysis, NICU Level-3, CT Scan, Echo, TMT cardiography,",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "27.09.2021",
+      "valid_until": "30.01.2027",
+      "page": 10,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Attharva Accident Hospital",
+      "address": "Attharva Accident Hospital, Plot No. 153, 154, CS No. 3004/1, Near Nutan Maharashtra Engg. College, Talegaon Dabhade, Tal Maval Dist Pune 410507",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "9921330989 8308018000",
+      "email": "attharva.hospital@gmail.co m",
+      "facilities_text": "Neurology, Neurosurgery, Pediatric Surgery, Medical Oncology, Onco Surgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal Surgery, Endocrinology, Endocrine surgery, Burns Management (excluding cosmetic surgery), Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Dental Procedures listed in Echo, TMT cardiography, Scan of other body parts, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "27.09.2021",
+      "valid_until": "13.05.2027",
+      "page": 11,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Yogeshwari Hospital & ICU",
+      "address": "Yogeshwari Hospital & ICU, Shalimar Chowk, Near Daund Railway Station, Tal- Daund, Pune, 413801",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "8806717010 9226837010",
+      "email": "hospitalyogeshwari@gmail. com",
+      "facilities_text": "CGHS. Cardiology Medical Oncology, Onco Surgery CT Scan (Outsourced) MRI (Outsourced) Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "24.02.2025",
+      "valid_until": "23.02.2027",
+      "page": 11,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "ASG Hospital Pvt Ltd",
+      "address": "ASG Hospital Pvt Ltd, 168/2, Office No. 401, 402 4th floor RKL Business Centre Kokane Chowk, Pimple Soudagar, Pune, Maharashtra, 411027",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "0574-2380911",
+      "email": "empanelment@asgeyehospi tal.com, pimpri@asgeyehospital.com",
+      "facilities_text": "Vitreous retinal management surgery Nil",
+      "facilities": [],
+      "valid_from": "10.03.2025",
+      "valid_until": "09.03.2027",
+      "page": 11,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Niramaya Super Speciality Hospital and Cancer Care Center",
+      "address": "Niramaya Super Speciality Hospital and Cancer Care Center, Anand Heritage, Bori- pardhi Shirur, Tal- Daund, Pune, Maharashtra, 412203",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "9637068395 8600216593",
+      "email": "niramayasuperspecialtyhos pital@gmail.com, khaladkarvishal1@gmail.co m",
+      "facilities_text": "Cardiology, Cardoithoracic Vascular Surgery (Only Consultation & 2D Echo), Neurology, Neurosurgery, Medical Oncology, Onco-Surgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal Surgery, Plastic Surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Level-2 Ultrasound. CT Scan, Echo, TMT cardiography, Scan of other body parts.",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "26.03.2025",
+      "valid_until": "25.03.2027",
+      "page": 11,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "ASG Hospital Pvt Ltd",
+      "address": "ASG Hospital Pvt Ltd, Ground Floor, Celo Platina, FC Road, Shivaji Nagar, Pune City, Maharashtra, 411005",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "",
+      "email": "empanelment@asgeyehospi tal.com, pune@asgeyehospital.com",
+      "facilities_text": "Vitreous Retinal Management Surgery Nil",
+      "facilities": [],
+      "valid_from": "23.04.2025",
+      "valid_until": "22.04.2027",
+      "page": 11,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Jeevanjyoti Hospital GH Sapphire",
+      "address": "Jeevanjyoti Hospital GH Sapphire, Near Kokane Chowk, Pimple Saudagar, Pune , Maharashtra, 411 017",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "8237571026",
+      "email": "mediclaimsjeevanjyoti@gm ail.com",
+      "facilities_text": "Cardiology (non-evasive), Gastroenterology, Nephrology, Neurology, Neurosurgery, Oncology (Medical, Gynaecological, Surgical), Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Surgical Gastroenterology, Paediatric Surgery, Urology (including dialysis and lithotripsy) Nil",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "24.04.2025",
+      "valid_until": "23.04.2027",
+      "page": 11,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Dr. D. Y. Patil Medical College",
+      "address": "Dr. D. Y. Patil Medical College, Hospital and Research Centre Sant Tukaram Nagar, Pimpri Pune 411 018",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "9881664567",
+      "email": "ms.medical@dpu.edu.in, cghs.hospital@dpu.edu.in",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Neurology, Neurosurgery, Pediatric Surgery, Medical Oncology, Onco Surgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Endocrinology, Endocrine surgery, Burns and Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), Organ Transplant (Rate list is applicable), Vitreous retinal management surgery, NICU Level-3, Blood Bank. CT Scan MRI Echo, TMT cardiography, Scan of other body parts, Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test, Level-2 Ultrasound.",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "30.05.2025",
+      "valid_until": "29.05.2027",
+      "page": 11,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Max Neuro Hospital Pvt Ltd",
+      "address": "Max Neuro Hospital Pvt Ltd, Opp Alfa Laval Company, Mumbai Pune Highway Road, Kasarwadi, Pune, Maharashtra, 411034",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "020-67333666 9850001155",
+      "email": "tpamaxneuro@gmail.com",
+      "facilities_text": "Neurology and Neurosurgery, Blood Bank CT Scan MRI Scan of other body parts, Specialized bio-chemical and immunological investigations,",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "23.06.2025",
+      "valid_until": "22.06.2027",
+      "page": 11,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Kulkarni Medical Foundation's Pyramid Hospital",
+      "address": "Kulkarni Medical Foundation's Pyramid Hospital, Sahakar Chowk Kurkumbh Road, Taluka Daund Dist - Pune 413801",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "9326444168 9422312145 9423579075",
+      "email": "pyramidhospital@hotmail.c om, pyramidhospital@gmail.co m",
+      "facilities_text": "Cardiology, Neurology, Neurosurgery Medical Oncology, Onco Surgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Endocrinology, Burns and Plastic Surgery (excluding cosmetic surgery) Blood Bank CT Scan MRI Echo, TMT cardiography Scan of other body parts Specialized bio-chemical and immunological investigations",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "27.11.2025",
+      "valid_until": "26.11.2027",
+      "page": 11,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Bharati Hospital & Research Centre",
+      "address": "Bharati Hospital & Research Centre, Bharati Hospital & Research Centre, 26/27, Pune Satara Road, Katraj, Dhankawadi, Pune 411043",
+      "region": "Pune",
+      "city": "Pune",
+      "phone": "",
+      "email": "bhrc.mediclaim@bharatihos pital.com, prj.accounts@gmail.com, prjaccount@gmail.com, admin@bharatihospital.co m",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Pediatric Surgery, Medical Oncology, Onco Surgery, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal Surgery, Endocrinology, Plastic Surgery (excluding cosmetic surgery), Reconstructive Surgery (excluding cosmetic surgery), NICU Level-3, Level-2 Ultrasound, Blood Bank CT Scan, MRI, PET Scan, Echo, TMT cardiography, Specialized Biochemical and Immunological investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "17.12.2025",
+      "valid_until": "16.12.2027",
+      "page": 12,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "MGM Medical College Hospital",
+      "address": "MGM Medical College Hospital, Sector 1, Plot No. 1 & 2, Near Mumbai Pune Express Highway, Kamothe, Navi Mumbai 410209",
+      "region": "Raigad",
+      "city": "Raigad",
+      "phone": "9321097373 9702297447 8879900369",
+      "email": "adm.mgmkam@gmail.com, krsalgotra@rediffmail.com",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Pediatric Surgery, Medical Oncology, Oncosurgery, Radiotherapy, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Plastic Surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery), Reconstructive Surgery(excluding cosmetic surgery), Renal Transplant, Vitreous Retinal Management Surgery, NICU Level-3, Level-2 Ultrasound, CT Scan, MRI, Echo, TMT cardiography, Scan of other body parts, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "06.06.2022",
+      "valid_until": "20.04.2027",
+      "page": 12,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Lifeline Hospital",
+      "address": "Lifeline Hospital, C-44, Sai Arcade, Plot No. 184, Opp. S.T. Stand, Panvel, Dist. Raigad-410206",
+      "region": "Raigad",
+      "city": "Raigad",
+      "phone": "9819287724",
+      "email": "lifelinepanvel@gmail.com, llhpanveltpa@gmail.com, dr.subramanianr@gmail.co m",
+      "facilities_text": "Blood Bank. Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Medical Oncology, Oncosurgery, Radiotherapy, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Pediatric Surgery, Plastic surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery), NICU Level-3, Blood Bank. CT Scan, MRI, Echo, TMT cardiography, Specialized Biochemical, Immunological investigations, Any other investigation costing more than Rs. 3000/- per test Level-2 Ultrasound",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "11.07.2022",
+      "valid_until": "06.05.2027",
+      "page": 12,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Prachin Healthcare Multispeciality Hospital",
+      "address": "Prachin Healthcare Multispeciality Hospital, A Division of Dake Hospitals Pvt Ltd, Plot No. 69/2, Behind Hotel Garden, Panvel 410 206",
+      "region": "Raigad",
+      "city": "Raigad",
+      "phone": "9619183258 022-71333258",
+      "email": "tpa.prachin@gmail.com, mangesh@prachinhealthcar e.com, services@prachinhealthcare .com, accounts@prachinhealthcar e.com, esic@prachihealthcare.com",
+      "facilities_text": "Cardiology, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal Surgery, Level-2 Ultrasound, Blood Bank CT Scan, Echo, Specialized Biochemical, Immunological investigations, Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "24.08.2022",
+      "valid_until": "08.04.2027",
+      "page": 12,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Caladrius Multispeciality Hospital At Post Devichapada Chindhran Road Taloja MIDC",
+      "address": "Caladrius Multispeciality Hospital At Post Devichapada Chindhran Road Taloja MIDC, Devichapada, Raigad,410 208",
+      "region": "Raigad",
+      "city": "Raigad",
+      "phone": "9029609601 7400319601",
+      "email": "caladriushospital@gmail.co m",
+      "facilities_text": "Urology Gastroenterology Cardiology Endocrinology Plastic Surgery Nil",
+      "facilities": [
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 12,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Mhatre Hospital Plot No.239/1A",
+      "address": "Mhatre Hospital Plot No.239/1A,Near Patneshwar Bridge, Antora Road, Pen, Raigad 402107",
+      "region": "Raigad",
+      "city": "Raigad",
+      "phone": "9730792868",
+      "email": "mhatrehospital2011@gmail .com",
+      "facilities_text": "C a r d i o l o gy Cardiothoracic Vascular Surgery Neurology Neurosurgery Urology Nephrology Gastroenterology Gastrointestinal surgery Burns and Plastic Surgery (excluding cosmetic surgery) Echo, TMT cardiography.",
+      "facilities": [
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiothoracic"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 12,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Ashtvinayak Hospitals Pvt. Ltd.",
+      "address": "Ashtvinayak Hospitals Pvt. Ltd., Plot No. 10 Sector 6, Khanda Colony, New Panvel west Navi Mumbai, Raigad, 410206",
+      "region": "Raigad",
+      "city": "Raigad",
+      "phone": "9920130129 8591445812",
+      "email": "ashtvinayakhospital@gmail. com",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Neurology Neurosurgery Onco Surgery Urology Nephrology Dialysis Gastroenterology Gastrointestinal surgery Level-2 Ultrasound CT Scan Echo, TMT cardiography Scan of other body parts Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "09.10.2025",
+      "valid_until": "08.10.2027",
+      "page": 12,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Dr. G D Pol Foundation YMT General Hospital Institutional Area Sector -4",
+      "address": "Dr. G D Pol Foundation YMT General Hospital Institutional Area Sector -4, Plot -18, Near A.C. Patil College, Kharghar, Navi Mumbai, Raigad, 410210",
+      "region": "Raigad",
+      "city": "Raigad",
+      "phone": "9975164495",
+      "email": "gdpfmediclaim@gmail.com, thakareyogita720@gmail.co m",
+      "facilities_text": "Medical Oncology, Onco Surgery Nephrology CT Scan MRI Scan of other body parts Specialized bio-chemical and immunological investigations. Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        }
+      ],
+      "valid_from": "18.12.2025",
+      "valid_until": "17.12.2027",
+      "page": 12,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Bai Ratanbai Gharda Hospital",
+      "address": "Bai Ratanbai Gharda Hospital, A/P Lavel, Navanagar, Jal-Khed, Ratnagiri, Maharashtra, 415708",
+      "region": "Ratnagiri",
+      "city": "Ratnagiri",
+      "phone": "9407152598",
+      "email": "lavelbrgh@gmail.com",
+      "facilities_text": "Urology Nephrology Dialysis Dental Procedures listed in CGHS Blood Bank CT Scan Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        }
+      ],
+      "valid_from": "30.01.2025",
+      "valid_until": "29.01.2027",
+      "page": 12,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Synergy Multispeciality Hospital LLP CTS No. 10247 A/5",
+      "address": "Synergy Multispeciality Hospital LLP CTS No. 10247 A/5, Near S.T. Workshop, Chandanwadi, Sangli Miraj Road, Miraj, Dist Sangli 416410",
+      "region": "Sangli",
+      "city": "Sangli",
+      "phone": "9822092973",
+      "email": "infosynergymshospital@gm ail.com",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Neurology, Neurosurgery, Pediatric Surgery, Medical Oncology, Onco Surgery, Radiotherapy, Urology, Nephrology, Dialysis CT Scan, Echo, TMT cardiography, Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "05.08.2024",
+      "valid_until": "04.08.2026",
+      "page": 13,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Sevasadan Lifeline Superspeciality Hospital",
+      "address": "Sevasadan Lifeline Superspeciality Hospital, Chandanwadi, Sangli Miraj Road, Miraj, Sangli 416410",
+      "region": "Sangli",
+      "city": "Sangli",
+      "phone": "9922966933 9591202181 8805809993",
+      "email": "sevasadanlifeline@gmail.co m, tpa@sevasadanlifeline.com",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Neurology Neurosurgery Urology Nephrology Dialysis Gastroenterology Gastrointestinal surgery Level-2 Ultrasound Blood Bank CT Scan MRI Echo, TMT cardiography Scan of other body parts Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "17.10.2025",
+      "valid_until": "16.10.2027",
+      "page": 13,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Vivekanand Hospital",
+      "address": "Vivekanand Hospital, A/p Bamnoli Road, Bajrang Nagar, MIDC, Kupwad, Sangli 416436",
+      "region": "Sangli",
+      "city": "Sangli",
+      "phone": "9422406901 8585818181 7020671045",
+      "email": "vivekananhospital055@gma il.com, dr.ramlade@gmail.com, vivekanand.pratisthan@gm ail.com",
+      "facilities_text": "Neurology and Neurosurgery Pediatric Surgery Medical Oncology, Onco Surgery Urology / Nephrology / Dialysis Gastroenterology Burns and Plastic Surgery (excluding cosmetic surgery) NICU Level-3 CT Scan Echo, TMT cardiography Scan of other body parts Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "01.12.2025",
+      "valid_until": "30.11.2027",
+      "page": 13,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "PIOS Multispecialty Hospital",
+      "address": "PIOS Multispecialty Hospital, Behind Prant Office, Kolhapur road, Uran Islampur, Tal - Walwa, Dist. Sangli - 415409.",
+      "region": "Sangli",
+      "city": "Sangli",
+      "phone": "7744989098 9552030604",
+      "email": "piosislampur@gmail.com",
+      "facilities_text": "Neurosurgery, Paediartric Surgery, Urology, Nephrology, Dialysis Nil",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "17.12.2025",
+      "valid_until": "16.12.2027",
+      "page": 13,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Kadam Multispeciality Hospital",
+      "address": "Kadam Multispeciality Hospital, Near Old Bus Stand, Akluj Tal.- Malshiras , Dist Solapur 413101",
+      "region": "Solapur",
+      "city": "Solapur",
+      "phone": "9422463109",
+      "email": "kadamhospitalakluj@rediff mail.com",
+      "facilities_text": "Urology, Gasteroenterology, Neurology, Pediatric Surgery, CT Scan, MRI, Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        }
+      ],
+      "valid_from": "09.09.2025",
+      "valid_until": "08.09.2027",
+      "page": 13,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shivam Hospital",
+      "address": "Shivam Hospital, Plot No.57, CRW CHS, Near MIDC Water Tank, Kalyan Road, Dombivli",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "7700981001 9820635105",
+      "email": "shivamhospitaldombivli@g mail.com, info@shivamhospital.net",
+      "facilities_text": "Cardiology, Neurology, Neurosurgery, Urology, Nephrology, Dialysis, Medical Gasteroenterology, Surgical Oncology, Plastic Surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery). Scan of other body parts, Specialized Biochemical and Immunological Investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.02.2017",
+      "valid_until": "04.03.2027",
+      "page": 13,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shushrusha Heart Care Centre & Speciality Hospital",
+      "address": "Shushrusha Heart Care Centre & Speciality Hospital, Plot No. 22-A, Phase III, Palm Beach Road, Sector 6, Nerul 400706",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "9322297664 9324477783 9930928889",
+      "email": "hospitalshushrusha@gmail. com, srtarlekar@gmail.com",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Blood Bank. CT Scan, MRI, PET Scan, Echo, TMT cardiography Scan of other body parts, Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "06.06.2022",
+      "valid_until": "01.05.2027",
+      "page": 13,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Siddhivinayak Hospital",
+      "address": "Siddhivinayak Hospital, S-1, Vedant Complex, Above Nisarg Hotel, Vartak Nagar, Thane West 400606",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "9769545533 99300902422",
+      "email": "smghthane@yahoo.com, dhanu.shin112@gmail.com",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Pediatric surgery Medical Oncology, Oncosurgery, Radiotherapy, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Endocrinology, Plastic Surgery, Echo, TMT cardiography, Level-2 Ultrasound, Scan of other body parts, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "08.03.2022",
+      "valid_until": "06.07.2027",
+      "page": 13,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Dr. R. N. Patil's Suraj Neurological & Multispeciality Hospital",
+      "address": "Dr. R. N. Patil's Suraj Neurological & Multispeciality Hospital, Plot No. 1 & 1 A, Sun Palm View Bldg., Opp. Palm Beach Road, Sec. 15, Sanpada, Navi Mumbai 400705",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "9820332608 9920820636",
+      "email": "rajaram_com@yahoo.com, hospitalsuraj@gmail.com",
+      "facilities_text": "Cardiology, Cardiothoracic Vascular Surgery, Neurology, Neurosurgery CT Scan, MRI, Echo, TMT cardiography, Scan of other body parts, Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "21.07.2022",
+      "valid_until": "13.07.2027",
+      "page": 13,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shah Lifeline Hospital & Heart Institute Pvt Ltd",
+      "address": "Shah Lifeline Hospital & Heart Institute Pvt Ltd, Geeta Nagar, Phase - 7, Mira Bhayander Road, Near Mira Bhyander Flyover Bridge, Opp. Ration Card Office, Miraroad East Thane 401107",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "9820026831 9137909790 8097855892",
+      "email": "shahlifelinemira@gmail.co m, drkamleshnshah@gmail.co m",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Urology, Nephrology, Dialysis, Level-2 Ultrasound, Blood Bank. Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "03.10.2023",
+      "valid_until": "04.03.2027",
+      "page": 13,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "ASG Hospital Pvt Ltd",
+      "address": "ASG Hospital Pvt Ltd, Dombivli., 2nd Floor, Jaikul Arcade, Manpada Road, Opp. Indian Bank, Near Gaondevi Temple, Dombivili East, Maharashtra, 421 201",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "8875020446",
+      "email": "dombivli@asgeyehospital.c om, empanelment@asgeyehospi tal.com",
+      "facilities_text": "Vitreous retinal management surgery NIL",
+      "facilities": [],
+      "valid_from": "03.10.2024",
+      "valid_until": "02.10.2026",
+      "page": 13,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "ASG Hospital Private Limited",
+      "address": "ASG Hospital Private Limited, Office No. 601/602/603/604, 6th Floor, Goodwill Excellency, Sector 17, Vashi, Navi Mumbai 400703",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "8875020446",
+      "email": "vashi@asgeyehospital.com, empanelment@asgeyehospi tal.com",
+      "facilities_text": "Vitreous Retinal Management Surgery NIL",
+      "facilities": [],
+      "valid_from": "27.11.2024",
+      "valid_until": "26.11.2026",
+      "page": 14,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Medilab Diagnostic Centre",
+      "address": "Medilab Diagnostic Centre, 1405 & 1406, B-Wing, 14th Floor, Arihant Aura Turbhe MIDC, Thane, Belapur Road, Opp. Turbhe Railway Station West, 400703",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "9167875391 9322776539",
+      "email": "sanj2121@gmail.com",
+      "facilities_text": "NIL Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [],
+      "valid_from": "26.01.2025",
+      "valid_until": "25.01.2027",
+      "page": 14,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Alpine Diagnostic Centre LLP",
+      "address": "Alpine Diagnostic Centre LLP, C/o KVK Engg., Plot No. A232, Road No. 21Y, Nehru Nagar, Wagle Industrial Estate, Thane West, 400604",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "7400345679 7400345675 9372187713 9769232640",
+      "email": "acct.alpine@gmail.com",
+      "facilities_text": "NIL Specialized bio-chemical and immunological investigations",
+      "facilities": [],
+      "valid_from": "30.01.2025",
+      "valid_until": "29.01.2027",
+      "page": 14,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Jain Multispeciality Hospital",
+      "address": "Jain Multispeciality Hospital, C- Wing, Shree Raj Enclave CHSL, Near Seven Square Academy, Mira Road East, Thane, 401107",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "9588483443 7208082624 9828865942 9867258984",
+      "email": "jainhospitalmiraroad@gmai l.com",
+      "facilities_text": "Cardiology, Neurology, Neurosurgery, Pediatric Surgery, Medical Oncology, Onco Surgery Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal Surgery, Endocrinology, Endocrine surgery, Plastic Surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery), Vitreous Retinal Management Surgery, NICU Level-3 Nil",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "27.02.2025",
+      "valid_until": "26.02.2027",
+      "page": 14,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Kaizen Super Speciality Hospital",
+      "address": "Kaizen Super Speciality Hospital, Ranka Chambers, Ramchandra Nagar, Near Nitin Company Junction, Eastern Express Highway, Thane West, Maharashtra, 400064",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "8657868526 9930190948",
+      "email": "kaizenhospital2021@gmail. com",
+      "facilities_text": "Cardiology, Urology, Nephrology, Dialysis, ICCU. Nil",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "07.03.2025",
+      "valid_until": "06.03.2027",
+      "page": 14,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Mira Super Speciality Hospital",
+      "address": "Mira Super Speciality Hospital, Opp. D'Mart, 150 Feet Road, Bhayandar West, Thane, Maharashtra, 401101",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "9082935123 7021124143 9004716740",
+      "email": "mirahospital123@gmail.co m",
+      "facilities_text": "Cardiology, Cardoithoracic Vascular Surgery, Neurology, Neurosurgery, Medical Oncology, Onco-Surgery, Radiotherapy, Urology, Nephrology, Dialysis, Plastic Surgery (excluding cosmetic surgery), Burns Management (excluding cosmetic surgery), NICU Level-3 Echo, TMT cardiography, Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "11.03.2025",
+      "valid_until": "10.03.2027",
+      "page": 14,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Panacea Healthcare & Diagnostic Center Pvt. Ltd.",
+      "address": "Panacea Healthcare & Diagnostic Center Pvt. Ltd., Shop No. 12, Punit Tower 1, Sector 11, CBD Belapur, Navi Mumbai 400614",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "9930271255 8652384293",
+      "email": "panaceahealthcarecenter@ gmail.com, dr.dharmendra.chouhan@g mail.com",
+      "facilities_text": "NIL Specialized bio-chemical and immunological investigations, Any other investigation costing more than Rs. 3000/- per test.",
+      "facilities": [],
+      "valid_from": "25.06.2025",
+      "valid_until": "24.06.2027",
+      "page": 14,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Mayuresh Hospital 1st Floor",
+      "address": "Mayuresh Hospital 1st Floor, A Wing, Mayuresh Trade Centre, Vashi-Turbhe Road, Vashi, Sector- 19A, Navi-Mumbai, 400703",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "8898298187 9673369977",
+      "email": "mayureshhosital9@gmail.co m",
+      "facilities_text": "Cardiology , Cardiothoracic Vascular Surgery, Neurology, Neurosurgery, Pediatric Surgery, Medical Oncology, Onco Surgery Radiotherapy, Urology Nephrology Dialysis, Gastroenterology, Gastrointestinal surgery, Endocrinology, Burns and Plastic Surgery (excluding cosmetic surgery), NICU Level-3, Level-2 Ultrasound, Blood Bank. Nil",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "12.06.2025",
+      "valid_until": "11.06.2027",
+      "page": 14,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Satya Sai Platinum Hospital Old Seva Niketan",
+      "address": "Satya Sai Platinum Hospital Old Seva Niketan ,Near Aman Talkies, Ulhasnagar, Thane 421003.",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "8691938981 7276593328",
+      "email": "tpa.ulhasnagar@platinumh ospitals.in",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Neurology Neurosurgery Medical Oncology Urology Level-2 Ultrasound Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.10.2025",
+      "valid_until": "30.09.2027",
+      "page": 14,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Suyash Hospital 51",
+      "address": "Suyash Hospital 51,Ugam Complex,Opp.Seawood Rly Station,Seawoods West, Sector 40,Seawood,Navi Mumbai,Thane \u2013 400706.",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "022-35981285 7666808010 7666707020",
+      "email": "cashless@suyash.co",
+      "facilities_text": "Neurology and Neurosurgery Pediatric Surgery Medical Oncology Onco-Surgery Urology Nephrology Dialysis Gastroenterology Gastrointestinal Surgery Endocrinology ECHO, TMT Cardiography Scan of other body parts Specialized Biochemical & Immunological Investigations Any other investigation costing more than Rs 3000/- per test",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        }
+      ],
+      "valid_from": "09.10.2025",
+      "valid_until": "08.10.2027",
+      "page": 14,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Apoorva Diagnostic & Health Care (A Unit of Vittals Medicare Pvt. Ltd.) 6th Floor",
+      "address": "Apoorva Diagnostic & Health Care (A Unit of Vittals Medicare Pvt. Ltd.) 6th Floor, Bhaktivedanta Hospitals & Research Institute, Sristi Sector- 1, Mira Road East, Thane, 401107",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "9224110191 7276861136",
+      "email": "sunilkuyare@gmail.com",
+      "facilities_text": "Nil Specialized bio-chemical and immunological investigations Any other investigation costing more than Rs. 3000/- per test",
+      "facilities": [],
+      "valid_from": "17.10.2025",
+      "valid_until": "16.10.2027",
+      "page": 15,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Vedant Multispeciaity Hospital S-3",
+      "address": "Vedant Multispeciaity Hospital S-3,1st & 2nd Floor,Vedant Commercial Complex, Vartak Nagar, Thane (W) \u2013 400606.",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "02261122000 9892807700 9920746676",
+      "email": "hospitalvedant@gmail.com",
+      "facilities_text": "Cardiology Cardiothoracic Vascular Surgery Neurology Neurosurgery Pediatric Surgery Medical Oncology Onco Surgery Urology Nephrology Gastroenterology Gastrointestinal surgery Endocrinology Burns and Plastic Surgery (excluding cosmetic surgery) NICU Level-3 Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "18.11.2025",
+      "valid_until": "17.11.2027",
+      "page": 15,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Highway Hospital & Super Specialty Centre New Devashish C.H.S. Marathon Square",
+      "address": "Highway Hospital & Super Specialty Centre New Devashish C.H.S. Marathon Square, Shahid Mangal Pande Service Road, Thane(West) - 400604",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "9820045614 8652050000",
+      "email": "highway22hospital@gmail.c om",
+      "facilities_text": "Cardiology Neurology Paediatric Surgery Medical Oncology, Onco Surgery Urology Nephrology Dialysis Gastroenterology Gastrointestinal surgery Endocrinology Echo, TMT cardiography",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "19.11.2025",
+      "valid_until": "18.11.2027",
+      "page": 15,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Swami Sarvanand Hospital",
+      "address": "Swami Sarvanand Hospital, Near Old Bus Terminal, Ulhasnagar, Ulhasnagar - 421005",
+      "region": "Thane",
+      "city": "Thane",
+      "phone": "9029004560 7219809423",
+      "email": "sarvanandhsp@rediffmail.com",
+      "facilities_text": "Dialysis NIL",
+      "facilities": [
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        }
+      ],
+      "valid_from": "06.01.2026",
+      "valid_until": "05.01.2028",
+      "page": 15,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Shri Datta Hospital and Research Center (Swami Health Care Pvt. Ltd.) Raviraj Layout",
+      "address": "Shri Datta Hospital and Research Center (Swami Health Care Pvt. Ltd.) Raviraj Layout, Near Tata Motors, Arni Road, Yavatmal, 445001",
+      "region": "Yavatmal",
+      "city": "Yavatmal",
+      "phone": "8625035910",
+      "email": "sdhhytl@gmail.com;",
+      "facilities_text": "Cardiology and Cardiothoracic Vascular Surgery CT Scan, Echo, TMT Cardiography",
+      "facilities": [
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "29.07.2025",
+      "valid_until": "28.07.2027",
+      "page": 15,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    },
+    {
+      "name": "Acharya Vinoba Bhave Rural Hospital",
+      "address": "Acharya Vinoba Bhave Rural Hospital, Paloti Road, Sawangi (Meghe), Wardha 442001",
+      "region": "Wardha",
+      "city": "Wardha",
+      "phone": "8605174597 8668366529 9822369277",
+      "email": "msavbrh@gmail.com; avbrhcashless@dmiher.edu. in;",
+      "facilities_text": "Cardiology, Cardiovascular Thoracic Surgery, Neurology, Neurosurgery, Pediatric Surgery Oncology, Oncosurgery, Radiotherapy, Urology, Nephrology, Dialysis, Gastroenterology, Gastrointestinal surgery, Plastic Surgery, Burns Management, Reconstructive Surgery, Organ Transplant (Renal & Cornea), NICU Level-3, Blood Bank, Interventional Radiology. CT Scan, MRI, Echo, TMT Cardiography, Scan of other body parts, Level-2 Ultrasound, Specialized Biochemical, Immunological investigations",
+      "facilities": [
+        {
+          "facility_id": 14,
+          "temp_id": null,
+          "evidence": "burns management"
+        },
+        {
+          "facility_id": 19,
+          "temp_id": null,
+          "evidence": "nicu"
+        },
+        {
+          "facility_id": 6,
+          "temp_id": null,
+          "evidence": "ct scan"
+        },
+        {
+          "facility_id": 7,
+          "temp_id": null,
+          "evidence": "mri"
+        },
+        {
+          "facility_id": 13,
+          "temp_id": null,
+          "evidence": "blood bank"
+        },
+        {
+          "facility_id": null,
+          "temp_id": "NEW_DIALYSIS",
+          "evidence": "dialysis"
+        },
+        {
+          "facility_id": 12,
+          "temp_id": null,
+          "evidence": "neurosurg"
+        },
+        {
+          "facility_id": 2,
+          "temp_id": null,
+          "evidence": "cardiology"
+        }
+      ],
+      "valid_from": "01.12.2021",
+      "valid_until": "22.01.2027",
+      "page": 15,
+      "source_document": "13_01_2026_Updated_list_of_SST_tie_up_HCOs_dated_13_01_2026_1768373546.pdf",
+      "insurer_or_scheme": "Employees State Insurance (ESI)",
+      "insurer_id": 45
+    }
+  ]
+}

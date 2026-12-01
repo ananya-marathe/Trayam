@@ -1,0 +1,93 @@
+[
+  {
+    "id": "108",
+    "number": "108",
+    "en": "Ambulance (MEMS)",
+    "hi": "एम्बुलेंस (MEMS)",
+    "desc_en": "Free 24×7 state ambulance",
+    "desc_hi": "मुफ़्त 24×7 राज्य एम्बुलेंस",
+    "kind": "call",
+    "tone": "#DC2626",
+    "primary": true
+  },
+  {
+    "id": "112",
+    "number": "112",
+    "en": "National Emergency",
+    "hi": "राष्ट्रीय आपातकाल",
+    "desc_en": "Police · Fire · Medical — all-in-one",
+    "desc_hi": "पुलिस · अग्निशमन · चिकित्सा",
+    "kind": "call",
+    "tone": "#1D4ED8"
+  },
+  {
+    "id": "102",
+    "number": "102",
+    "en": "Pregnancy & Newborn",
+    "hi": "गर्भावस्था व नवजात",
+    "desc_en": "Free ambulance for mothers & infants",
+    "desc_hi": "माँ व शिशु के लिए मुफ़्त एम्बुलेंस",
+    "kind": "call",
+    "tone": "#DB2777"
+  },
+  {
+    "id": "100",
+    "number": "100",
+    "en": "Police",
+    "hi": "पुलिस",
+    "desc_en": "Police control room",
+    "desc_hi": "पुलिस नियंत्रण कक्ष",
+    "kind": "call",
+    "tone": "#334155"
+  },
+  {
+    "id": "101",
+    "number": "101",
+    "en": "Fire Brigade",
+    "hi": "अग्निशमन दल",
+    "desc_en": "Fire & rescue services",
+    "desc_hi": "आग व बचाव सेवाएँ",
+    "kind": "call",
+    "tone": "#EA580C"
+  },
+  {
+    "id": "1091",
+    "number": "1091",
+    "en": "Women Helpline",
+    "hi": "महिला हेल्पलाइन",
+    "desc_en": "24×7 support for women in distress",
+    "desc_hi": "संकट में महिलाओं हेतु सहायता",
+    "kind": "call",
+    "tone": "#7C3AED"
+  },
+  {
+    "id": "1098",
+    "number": "1098",
+    "en": "Child Helpline",
+    "hi": "चाइल्ड हेल्पलाइन",
+    "desc_en": "Help for children in need",
+    "desc_hi": "ज़रूरतमंद बच्चों की मदद",
+    "kind": "call",
+    "tone": "#0891B2"
+  },
+  {
+    "id": "1066",
+    "number": "1066",
+    "en": "Poison Control",
+    "hi": "विष नियंत्रण",
+    "desc_en": "AIIMS poison information centre",
+    "desc_hi": "एम्स विष सूचना केंद्र",
+    "kind": "call",
+    "tone": "#059669"
+  },
+  {
+    "id": "14416",
+    "number": "14416",
+    "en": "Tele-MANAS (Mental Health)",
+    "hi": "टेली-मानस (मानसिक स्वास्थ्य)",
+    "desc_en": "24×7 mental health support",
+    "desc_hi": "24×7 मानसिक स्वास्थ्य सहायता",
+    "kind": "call",
+    "tone": "#D97706"
+  }
+]

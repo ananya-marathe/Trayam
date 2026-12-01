@@ -1,0 +1,26 @@
+{
+  "before": 648,
+  "after": 898,
+  "delta": 250,
+  "ppn_mh": 1329,
+  "gi_mh": 936,
+  "stats": {
+    "ppn_unmatched": 923,
+    "ppn_skip": 301,
+    "rohini_stored": 363,
+    "ppn_ok": 104,
+    "ppn_ambiguous": 1,
+    "gi_27_skip": 193,
+    "gi_22_skip": 212,
+    "gi_30_skip": 193,
+    "gi_31_skip": 193,
+    "gi_32_skip": 193,
+    "gi_unmatched": 710,
+    "gi_27_ok": 33,
+    "gi_22_ok": 14,
+    "gi_30_ok": 33,
+    "gi_31_ok": 33,
+    "gi_32_ok": 33
+  },
+  "finished": "2026-11-24T13:58:10.450905+00:00"
+}

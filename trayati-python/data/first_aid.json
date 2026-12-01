@@ -1,0 +1,150 @@
+[
+  {
+    "id": "heart",
+    "en": "Heart Attack",
+    "hi": "हृदयाघात",
+    "icon": "❤️‍🩹",
+    "tone": "#DC2626",
+    "emergencyId": "heart",
+    "source": "American Heart Association; Mayo Clinic",
+    "important": {
+      "en": "If unresponsive and not breathing normally, start CPR and call 108 now.",
+      "hi": "अगर व्यक्ति बेहोश है और साँस नहीं ले रहा, तुरंत CPR शुरू करें और 108 पर कॉल करें।"
+    },
+    "do": [
+      "Call 108 immediately — say ‘chest pain’.",
+      "Sit the person down, loosen tight clothing.",
+      "If prescribed, help them take their own nitroglycerin.",
+      "Only if the 108 operator or a doctor advises it, and there is no aspirin allergy, help them chew one aspirin.",
+      "Stay with them; note the time symptoms started."
+    ],
+    "dont": [
+      "Don’t let them walk or exert themselves.",
+      "Don’t give food or water.",
+      "Don’t wait to ‘see if it passes’."
+    ]
+  },
+  {
+    "id": "bleeding",
+    "en": "Severe Bleeding",
+    "hi": "गंभीर रक्तस्राव",
+    "icon": "🩸",
+    "tone": "#B91C1C",
+    "emergencyId": "accident",
+    "source": "Stop the Bleed (American College of Surgeons)",
+    "important": {
+      "en": "Press hard and do not lift the cloth to check — keep constant pressure.",
+      "hi": "ज़ोर से दबाएँ और जाँचने के लिए कपड़ा न हटाएँ — लगातार दबाव बनाए रखें।"
+    },
+    "do": [
+      "Press firmly on the wound with a clean cloth.",
+      "Raise the injured part above heart level if possible.",
+      "Add more cloth on top if it soaks through.",
+      "Keep the person warm and lying down.",
+      "Call 108 for deep or spurting wounds."
+    ],
+    "dont": [
+      "Don’t remove an embedded object — pad around it.",
+      "Don’t use a tourniquet unless trained.",
+      "Don’t wash a deep wound before help arrives."
+    ]
+  },
+  {
+    "id": "burns",
+    "en": "Burns",
+    "hi": "जलना",
+    "icon": "🔥",
+    "tone": "#D97706",
+    "emergencyId": "burns",
+    "source": "British Burn Association; British Red Cross; NHS",
+    "important": {
+      "en": "Cool with running water for 20 minutes. Never apply ice, toothpaste, or oil.",
+      "hi": "20 मिनट तक बहते पानी से ठंडा करें। बर्फ़, टूथपेस्ट या तेल कभी न लगाएँ।"
+    },
+    "do": [
+      "Cool the burn under clean running water 20 min.",
+      "Remove rings/watches before swelling starts.",
+      "Cover loosely with cling film or a clean cloth.",
+      "For large or facial burns, call 108."
+    ],
+    "dont": [
+      "Don’t apply ice, butter, oil, or toothpaste.",
+      "Don’t burst blisters.",
+      "Don’t peel off stuck clothing."
+    ]
+  },
+  {
+    "id": "stroke",
+    "en": "Stroke (F.A.S.T.)",
+    "hi": "स्ट्रोक (F.A.S.T.)",
+    "icon": "🧠",
+    "tone": "#7C3AED",
+    "emergencyId": "stroke",
+    "source": "American Stroke Association (F.A.S.T.)",
+    "important": {
+      "en": "Note the exact time symptoms began — treatment depends on it.",
+      "hi": "लक्षण शुरू होने का सटीक समय याद रखें — इलाज इसी पर निर्भर करता है।"
+    },
+    "do": [
+      "Face — ask them to smile; is one side drooping?",
+      "Arms — can they raise both and hold them?",
+      "Speech — is it slurred or strange?",
+      "Time — if any sign, call 108 at once.",
+      "Keep them still, on their side if drowsy."
+    ],
+    "dont": [
+      "Don’t give food, water, or medicine.",
+      "Don’t let them ‘sleep it off’.",
+      "Don’t drive them yourself if 108 is available."
+    ]
+  },
+  {
+    "id": "choking",
+    "en": "Choking",
+    "hi": "गला घुटना",
+    "icon": "😧",
+    "tone": "#0891B2",
+    "emergencyId": "child",
+    "source": "American Red Cross; AHA CPR Guidelines 2025",
+    "important": {
+      "en": "If they cannot cough, speak, or breathe, act immediately.",
+      "hi": "अगर व्यक्ति खाँस, बोल या साँस नहीं ले पा रहा, तुरंत कार्रवाई करें।"
+    },
+    "do": [
+      "Encourage hard coughing first.",
+      "Give 5 firm back blows between the shoulder blades.",
+      "Then 5 abdominal thrusts (Heimlich).",
+      "Alternate 5 and 5 until the object clears.",
+      "Call 108 if it does not clear quickly."
+    ],
+    "dont": [
+      "Don’t do abdominal thrusts on infants — use chest thrusts.",
+      "Don’t blindly sweep the mouth with fingers.",
+      "Don’t give water to ‘push it down’."
+    ]
+  },
+  {
+    "id": "snakebite",
+    "en": "Snakebite",
+    "hi": "सर्पदंश",
+    "icon": "🐍",
+    "tone": "#059669",
+    "emergencyId": "poison",
+    "source": "WHO; India National Snakebite Protocol",
+    "important": {
+      "en": "Keep the person calm and still. Reach a hospital with anti-venom fast.",
+      "hi": "व्यक्ति को शांत व स्थिर रखें। एंटी-वेनम वाले अस्पताल शीघ्र पहुँचें।"
+    },
+    "do": [
+      "Keep the bitten limb still and below heart level.",
+      "Remove rings, anklets, tight clothing.",
+      "Note the time and, if safe, the snake’s look.",
+      "Call 108 and go to a hospital with anti-venom."
+    ],
+    "dont": [
+      "Don’t cut, suck, or apply a tourniquet.",
+      "Don’t apply ice or wash the wound vigorously.",
+      "Don’t try to catch or kill the snake."
+    ]
+  }
+]

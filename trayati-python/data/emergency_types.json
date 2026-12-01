@@ -1,0 +1,102 @@
+[
+  {
+    "id": "heart",
+    "en": "Chest Pain / Heart Attack",
+    "hi": "छाती में दर्द / हृदयाघात",
+    "icon": "❤️‍🩹",
+    "color": "#DC2626",
+    "req": [
+      "cathLab",
+      "icu"
+    ],
+    "firstAid": "heart"
+  },
+  {
+    "id": "accident",
+    "en": "Road Accident / Trauma",
+    "hi": "सड़क दुर्घटना / ट्रॉमा",
+    "icon": "🚑",
+    "color": "#EA580C",
+    "req": [
+      "traumaCentre",
+      "icu",
+      "bloodBank"
+    ],
+    "firstAid": "bleeding"
+  },
+  {
+    "id": "burns",
+    "en": "Burns / Fire Injury",
+    "hi": "जलना / आग से चोट",
+    "icon": "🔥",
+    "color": "#D97706",
+    "req": [
+      "burnsUnit",
+      "icu"
+    ],
+    "firstAid": "burns"
+  },
+  {
+    "id": "stroke",
+    "en": "Stroke / Paralysis",
+    "hi": "स्ट्रोक / लकवा",
+    "icon": "🧠",
+    "color": "#7C3AED",
+    "req": [
+      "strokeUnit",
+      "ctScan",
+      "neuro"
+    ],
+    "firstAid": "stroke"
+  },
+  {
+    "id": "child",
+    "en": "Child Emergency",
+    "hi": "बच्चे की आपात स्थिति",
+    "icon": "👶",
+    "color": "#0891B2",
+    "req": [
+      "picu",
+      "icu"
+    ],
+    "firstAid": "choking"
+  },
+  {
+    "id": "pregnancy",
+    "en": "Pregnancy / Delivery",
+    "hi": "गर्भावस्था / प्रसव",
+    "icon": "🤰",
+    "color": "#DB2777",
+    "req": [
+      "maternity",
+      "nicu"
+    ],
+    "firstAid": null
+  },
+  {
+    "id": "poison",
+    "en": "Poisoning / Snakebite",
+    "hi": "ज़हर / सर्पदंश",
+    "icon": "☠️",
+    "color": "#059669",
+    "req": [
+      "toxicology",
+      "antivenom",
+      "icu"
+    ],
+    "firstAid": "snakebite"
+  },
+  {
+    "id": "breathing",
+    "en": "Breathing Difficulty",
+    "hi": "साँस लेने में तकलीफ",
+    "icon": "🫁",
+    "color": "#2563EB",
+    "req": [
+      "pulmonology",
+      "ventilator",
+      "icu"
+    ],
+    "firstAid": null
+  }
+]

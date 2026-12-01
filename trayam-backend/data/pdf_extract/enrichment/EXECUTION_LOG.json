@@ -1,0 +1,334 @@
+{
+  "started_at": "2026-11-24T13:25:21.948814+00:00",
+  "steps": [
+    {
+      "insert_facility": [
+        {
+          "id": 22,
+          "name": "Dialysis",
+          "description": "Documented dialysis / nephrology dialysis services"
+        }
+      ]
+    },
+    {
+      "insert_facility": [
+        {
+          "id": 23,
+          "name": "PICU",
+          "description": "Paediatric intensive care unit"
+        }
+      ]
+    },
+    {
+      "update_hospital": 30542,
+      "fields": [
+        "phone",
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30538,
+      "fields": [
+        "phone",
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30384,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30567,
+      "fields": [
+        "phone",
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30541,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30415,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30444,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30471,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30461,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30478,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30480,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30288,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30303,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30522,
+      "fields": [
+        "phone",
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30547,
+      "fields": [
+        "phone",
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30402,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30362,
+      "fields": [
+        "email"
+      ]
+    },
+    {
+      "update_hospital": 30314,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30316,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30290,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30330,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30321,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30328,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30293,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30381,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30542,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30324,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30319,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30334,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30285,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30318,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30284,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30276,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30538,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30281,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30303,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30277,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30287,
+      "fields": [
+        "postal_code"
+      ]
+    },
+    {
+      "update_hospital": 30307,
+      "fields": [
+        "postal_code"
+      ]
+    }
+  ],
+  "errors": [],
+  "skipped": [],
+  "before": {
+    "hospitals": 291,
+    "facilities": 21,
+    "hospital_facilities": 0,
+    "insurers": 40,
+    "hospital_insurers": 0
+  },
+  "after": {
+    "hospitals": 429,
+    "facilities": 23,
+    "hospital_facilities": 510,
+    "insurers": 40,
+    "hospital_insurers": 224
+  },
+  "delta": {
+    "hospitals": 138,
+    "facilities": 2,
+    "hospital_facilities": 510,
+    "insurers": 0,
+    "hospital_insurers": 224
+  },
+  "finished_at": "2026-11-24T13:28:19.851676+00:00",
+  "stats": {
+    "hospital_updates_ok": 39,
+    "hospital_updates_fail": 0,
+    "hf_ok": 242,
+    "hf_skip": 0,
+    "hf_fail": 0,
+    "hi_ok": 88,
+    "hi_skip": 0,
+    "hi_fail": 0,
+    "inserts_ok": 138,
+    "inserts_skip": 2,
+    "inserts_fail": 0,
+    "inserted_ids_sample": [
+      30570,
+      30571,
+      30572,
+      30573,
+      30574,
+      30575,
+      30576,
+      30577,
+      30578,
+      30579,
+      30580,
+      30581,
+      30582,
+      30583,
+      30584,
+      30585,
+      30586,
+      30587,
+      30588,
+      30589
+    ],
+    "error_count": 0
+  },
+  "untouched_table_counts": {
+    "allergies": 0,
+    "emergency_contacts": 1,
+    "emergency_types": 7,
+    "health_profiles": 1,
+    "insurance_policies": 1,
+    "medications": 1,
+    "emergency_facilities": 35,
+    "surgeries": 0,
+    "medical_conditions": 0,
+    "emergency_share_tokens": 0
+  }
+}
