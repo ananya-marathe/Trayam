@@ -20,13 +20,16 @@ app = FastAPI(
     version="1.0.0",
 )
 
+_origins = {
+    settings.frontend_origin,
+    "https://trayamcare.in",
+    "https://www.trayamcare.in",
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+}
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        settings.frontend_origin,
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-    ],
+    allow_origins=sorted(o for o in _origins if o),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

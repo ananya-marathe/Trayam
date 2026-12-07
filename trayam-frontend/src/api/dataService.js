@@ -5,7 +5,16 @@
  * No Supabase secret keys are used here.
  */
 
-const API_URL = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
+// Prod/same-domain: leave VITE_API_URL empty so requests go to /api on this host.
+// Local dev: default to FastAPI on :8000 when unset.
+const _rawApi = import.meta.env.VITE_API_URL;
+const API_URL = (
+  _rawApi === undefined || _rawApi === null || String(_rawApi).trim() === ""
+    ? import.meta.env.PROD
+      ? ""
+      : "http://127.0.0.1:8000"
+    : String(_rawApi)
+).replace(/\/$/, "");
 
 async function api(path, options = {}) {
   const response = await fetch(`${API_URL}${path}`, {

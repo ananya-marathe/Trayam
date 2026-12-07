@@ -1,0 +1,144 @@
+name: Deploy Trayam to Hostinger
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "trayam-backend/**"
+      - "trayam-frontend/**"
+      - "deploy/**"
+      - ".github/workflows/deploy-hostinger.yml"
+
+concurrency:
+  group: deploy-trayam-hostinger
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Deploy on Hostinger
+        uses: appleboy/ssh-action@v1.2.5
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SUPABASE_KEY_MODE: ${{ secrets.SUPABASE_KEY_MODE }}
+          API_GMAPS: ${{ secrets.API_GMAPS }}
+          DOMAIN: ${{ secrets.DOMAIN }}
+          VITE_API_URL: ${{ secrets.VITE_API_URL }}
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: ${{ secrets.VPS_PORT }}
+          envs: SUPABASE_URL,SUPABASE_ANON_KEY,SUPABASE_SERVICE_ROLE_KEY,SUPABASE_KEY_MODE,API_GMAPS,DOMAIN,VITE_API_URL
+          script: |
+            set -euo pipefail
+
+            APP_DIR="/var/www/trayamcare"
+            REPO_URL="https://github.com/ananya-marathe/Trayam.git"
+            DOMAIN="${DOMAIN:-trayamcare.in}"
+            VITE_API_URL="${VITE_API_URL:-}"
+            KEY_MODE="${SUPABASE_KEY_MODE:-service_role}"
+            # Port 8000 is already used on this Hostinger VPS (SkinBB); Trayam uses 8010.
+            APP_PORT=8010
+
+            echo "Trayam Hostinger deploy started"
+            echo "Domain: ${DOMAIN}"
+
+            export DEBIAN_FRONTEND=noninteractive
+            if ! command -v nginx >/dev/null 2>&1; then
+              apt-get update -y
+              apt-get install -y nginx
+            fi
+            if ! command -v python3 >/dev/null 2>&1; then
+              apt-get update -y
+              apt-get install -y python3 python3-venv python3-pip
+            fi
+            if ! command -v npm >/dev/null 2>&1; then
+              curl -fsSL https://deb.nodesource.com/setup_20.x | bash -
+              apt-get install -y nodejs
+            fi
+            if ! command -v git >/dev/null 2>&1; then
+              apt-get install -y git
+            fi
+
+            if [ ! -d "${APP_DIR}/.git" ]; then
+              mkdir -p "$(dirname "${APP_DIR}")"
+              rm -rf "${APP_DIR}"
+              git clone "${REPO_URL}" "${APP_DIR}"
+            fi
+
+            cd "${APP_DIR}"
+            git remote set-url origin "${REPO_URL}" || true
+            git fetch origin
+            git checkout main
+            git reset --hard origin/main
+            echo "Deploying commit: $(git rev-parse --short HEAD)"
+
+            if [ -n "${SUPABASE_URL:-}" ] && [ -n "${SUPABASE_ANON_KEY:-}" ] && [ -n "${SUPABASE_SERVICE_ROLE_KEY:-}" ]; then
+              printf '%s\n' \
+                "SUPABASE_URL=${SUPABASE_URL}" \
+                "SUPABASE_ANON_KEY=${SUPABASE_ANON_KEY}" \
+                "SUPABASE_SERVICE_ROLE_KEY=${SUPABASE_SERVICE_ROLE_KEY}" \
+                "SUPABASE_KEY_MODE=${KEY_MODE}" \
+                "FRONTEND_ORIGIN=https://${DOMAIN}" \
+                "HOST=127.0.0.1" \
+                "PORT=${APP_PORT}" \
+                "API_GMAPS=${API_GMAPS:-}" \
+                > trayam-backend/.env
+              chmod 600 trayam-backend/.env
+              echo "Wrote trayam-backend/.env from GitHub secrets"
+            elif [ ! -f trayam-backend/.env ]; then
+              echo "ERROR: trayam-backend/.env missing and SUPABASE_* secrets not set in GitHub"
+              exit 1
+            else
+              echo "Keeping existing trayam-backend/.env on server"
+            fi
+
+            cd trayam-backend
+            if [ ! -f .venv/bin/activate ]; then
+              python3 -m venv .venv
+            fi
+            # shellcheck disable=SC1091
+            source .venv/bin/activate
+            python -m pip install --upgrade "pip<25"
+            pip install -r requirements.txt
+            deactivate
+            cd "${APP_DIR}"
+
+            cd trayam-frontend
+            npm ci
+            VITE_API_URL="${VITE_API_URL}" npm run build
+            cd "${APP_DIR}"
+
+            cp deploy/trayam.service /etc/systemd/system/trayam.service
+            systemctl daemon-reload
+            systemctl enable trayam
+            systemctl restart trayam
+            sleep 3
+            systemctl is-active --quiet trayam
+            echo "trayam service is active"
+
+            # Install nginx site only if missing, so Certbot SSL edits are not wiped
+            if [ ! -f /etc/nginx/sites-available/trayamcare ]; then
+              cp deploy/nginx-trayamcare.conf /etc/nginx/sites-available/trayamcare
+              ln -sfn /etc/nginx/sites-available/trayamcare /etc/nginx/sites-enabled/trayamcare
+              nginx -t
+              systemctl reload nginx
+              echo "nginx site installed (first time). Run certbot once on the VPS after DNS is live."
+            else
+              nginx -t
+              systemctl reload nginx
+              echo "nginx site already present — left unchanged (preserves SSL)"
+            fi
+
+            echo "Trayam Hostinger deploy finished"
+            echo "UI:  https://${DOMAIN}/"
+            echo "API: https://${DOMAIN}/api/health"
