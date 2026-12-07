@@ -2,6 +2,8 @@
 
 Live site: **https://trayamcare.in/**
 
+For the full first-time path (buy domain → DNS → VPS → SSH → SSL → publish), see **[`GO_LIVE.md`](./GO_LIVE.md)**.
+
 Stack:
 
 - Frontend: React (Vite) → `trayam-frontend/`
@@ -101,7 +103,7 @@ Tip: Chrome DevTools device mode around **360 × 640**.
 Important:
 
 - Secrets live only in server `.env` (and local `.env`).
-- Do **not** put keys in `deploy/bootstrap-vps.sh` or commit them to git.
+- Do **not** put keys in `deploy/deploy.sh` or commit them to git.
 - Production frontend builds with empty `VITE_API_URL` so the browser calls same-origin `/api`.
 
 ---
@@ -142,31 +144,19 @@ SSH:
 ssh root@93.127.194.42
 ```
 
-If code is already updated under `/var/www/trayamcare`:
+If code is already under `/var/www/trayamcare` (or after uploading `/tmp/trayam-deploy.tar`):
 
 ```bash
-# Frontend rebuild
-cd /var/www/trayamcare/trayam-frontend
-npm ci
-VITE_API_URL= npm run build
-
-# Backend deps (if requirements changed)
-cd /var/www/trayamcare/trayam-backend
-source .venv/bin/activate
-pip install -r requirements.txt
-deactivate
-
-# Restart API
-systemctl restart trayam
+bash /var/www/trayamcare/deploy/deploy.sh
 ```
 
-First-time / full bootstrap (only if app folder needs full reinstall):
+That single script:
 
-```bash
-bash /var/www/trayamcare/deploy/bootstrap-vps.sh
-```
-
-Note: bootstrap creates a **blank** `.env` only if missing. Existing production `.env` is kept.
+- extracts `/tmp/trayam-deploy.tar` if present
+- keeps existing `.env` (or creates a blank one if missing)
+- installs backend deps + builds frontend
+- restarts `trayam`
+- installs nginx only on first setup; never overwrites Certbot SSL config
 
 ### Option C — GitHub Actions
 
@@ -251,4 +241,5 @@ SSL was issued with Certbot for `trayamcare.in` + `www.trayamcare.in`. Renewal i
 | Live health | https://trayamcare.in/api/health |
 | Server app dir | `/var/www/trayamcare` |
 | Server env | `/var/www/trayamcare/trayam-backend/.env` |
+| Full VPS deploy | `bash /var/www/trayamcare/deploy/deploy.sh` |
 | Restart prod API | `systemctl restart trayam` |
